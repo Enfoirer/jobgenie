@@ -20,6 +20,7 @@ struct AttachmentsView: View {
     @State private var exportName = ""
     @State private var exportType = UTType.data
     @State private var loading = false
+    @State private var hasLoaded = false
     @State private var working = false
     @State private var error: UserMessage?
     var body: some View {
@@ -28,14 +29,25 @@ struct AttachmentsView: View {
             Section {
                 Text("账号附件库与网页版共用，可在申请详情中关联材料并保留版本。") .font(.footnote).foregroundStyle(.secondary)
                 Text("支持 PDF、DOCX、PNG、JPG/JPEG，每次一个文件，最大 4 MB。") .font(.footnote)
-                Button { importing = true } label: { Label("上传附件", systemImage: "arrow.up.doc") }
-                    .disabled(working || model.attachmentBusy).accessibilityIdentifier("attachments.upload")
+                if !hasLoaded || !model.attachments.isEmpty || error != nil {
+                    Button { importing = true } label: { Label("上传附件", systemImage: "arrow.up.doc") }
+                        .disabled(loading || working || model.attachmentBusy).accessibilityIdentifier("attachments.upload")
+                }
             }
             if loading || working || model.attachmentBusy { ProgressView("正在处理附件…") }
             if let error { ErrorBanner(message: error) { Task { await load() } } }
             if let notice = model.attachmentNotice { Text(notice.localized(locale: locale)) }
             Section("附件") {
-                if !loading && model.attachments.isEmpty && error == nil { Text("暂无附件").accessibilityIdentifier("attachments.empty") }
+                if hasLoaded && !loading && model.attachments.isEmpty && error == nil {
+                    ContentUnavailableView {
+                        Label("暂无附件", systemImage: "doc.badge.plus").accessibilityIdentifier("attachments.empty")
+                    } description: {
+                        Text("上传简历、求职信或作品集，再到申请详情中保存投递时使用的版本。")
+                    } actions: {
+                        Button { importing = true } label: { Text("上传第一份简历").frame(minHeight: 44) }.buttonStyle(.borderedProminent)
+                            .disabled(working || model.attachmentBusy).accessibilityIdentifier("attachments.upload")
+                    }
+                }
                 ForEach(model.attachments) { file in
                     VStack(alignment: .leading, spacing: 10) {
                         Text(verbatim: file.name).font(.headline)
@@ -73,7 +85,7 @@ struct AttachmentsView: View {
     private func load() async {
         guard !loading, !working, !model.attachmentBusy else { return }
         loading = true; error = nil; defer { loading = false }
-        do { try await model.loadAttachments() }
+        do { try await model.loadAttachments(); hasLoaded = true }
         catch is CancellationError { }
         catch { self.error = model.message(error) }
     }

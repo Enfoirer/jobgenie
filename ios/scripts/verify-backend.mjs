@@ -83,7 +83,30 @@ def visit(node):
 visit(data)
 with open(sys.argv[2],'wb') as f: plistlib.dump(data,f)
 `, join(products, files[0]), runFile, base]);
-  if (process.argv.includes('--feedback-only')) {
+  if (process.argv.includes('--onboarding-only')) {
+    const webFinished = new Date('2026-11-20T12:00:00Z');
+    await User.updateOne({ _id:user._id },{$set:{webOnboarding:{outcome:'completed',finishedAt:webFinished}}});
+    const second = await User.create({email:'ios-guide-second@example.test',password:await bcrypt.hash('ios-local-test-password',4)});
+    console.log('Running native onboarding API and independent platform persistence acceptance.');
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieTests/OnboardingTests/testRealIOSOnboardingAPI','-resultBundlePath',join(work,'onboarding-api.xcresult')]);
+    assert.equal((await User.findById(user._id)).iosOnboarding.outcome,'skipped');
+    await User.updateOne({_id:user._id},{$unset:{iosOnboarding:''}});
+    console.log('Running actual bilingual onboarding, restart, account switching and empty-page actions.');
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/OnboardingUITests/testRealOnboardingAndEmptyPages','-resultBundlePath',join(work,'onboarding-ui.xcresult')]);
+    const owner = await User.findById(user._id), other = await User.findById(second._id);
+    assert.equal(owner.iosOnboarding.outcome,'skipped'); assert.equal(owner.webOnboarding.outcome,'completed');
+    assert.equal(owner.webOnboarding.finishedAt.toISOString(),webFinished.toISOString());
+    assert.equal(other.iosOnboarding.outcome,'completed'); assert.equal(other.webOnboarding,undefined);
+    assert.equal((await User.findById(foreign._id)).iosOnboarding,undefined);
+    const created = await Job.findOne({userId:user._id}); assert.equal(created.company,'Native Guide');
+    const originalIOSDate = owner.iosOnboarding.finishedAt.toISOString();
+    await verifyHistoryWeb({base,jobID:String(created._id),foreignJobID:String(foreignJob._id),work,onboarding:true});
+    console.log('Running native read after the web update and repeated guide presentation.');
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/OnboardingUITests/testWebChangeVisibleAfterNativeRefresh','-resultBundlePath',join(work,'onboarding-web-to-native.xcresult')]);
+    assert.equal((await User.findById(user._id)).iosOnboarding.finishedAt.toISOString(),originalIOSDate);
+    await writeFile(join(work,'onboarding-api-example.json'),JSON.stringify({environment:'isolated NextAuth/MongoDB, Chrome and iPhone simulator',iosOutcome:owner.iosOnboarding.outcome,webOutcome:owner.webOnboarding.outcome,secondIOSOutcome:other.iosOnboarding.outcome,originalWebTimestampPreserved:true,replayedIOSTimestampPreserved:true,foreignPreferencesAbsent:true,nativeCreatedApplicationVisibleOnWeb:true,webUpdateVisibleAfterNativeRefresh:true},null,2));
+    console.log('PASS independent platform choices, bilingual onboarding/restart/account isolation, empty-page actions, native/web round trip and immutable terminal timestamps.');
+  } else if (process.argv.includes('--feedback-only')) {
     await Promise.all([FeedbackProfile.init(), ProductFeedback.init()]);
     console.log('Running real native feedback APIs and persistence acceptance.');
     await run('xcodebuild', ['test-without-building', '-xctestrun', runFile, '-destination', `platform=iOS Simulator,id=${device}`, '-parallel-testing-enabled', 'NO', '-only-testing:JobGenieTests/FeedbackTests/testRealFeedbackAPI', '-resultBundlePath', join(work, 'feedback-api.xcresult')]);

@@ -215,19 +215,7 @@ private struct FeedbackSurface: ViewModifier {
     @State private var visible = false
     @State private var keyboard = false
     private struct TaskKey: Equatable { let active: Bool; let blocked: Bool }
-    private var safe: Bool { visible && phase == .active && !blocked && !keyboard && !model.bulkBusy && !model.mailBusy && !model.remindersBusy && !model.attachmentBusy && model.historyMutations.isEmpty && !Self.hasPresentedController() }
-    private static func hasPresentedController() -> Bool {
-        func interacting(_ view: UIView) -> Bool {
-            if let scroll = view as? UIScrollView, scroll.isTracking || scroll.isDragging || scroll.isDecelerating { return true }
-            if let control = view as? UIControl, control.isTracking { return true }
-            return view.subviews.contains(where: interacting)
-        }
-        func presented(_ controller: UIViewController) -> Bool {
-            controller.presentedViewController != nil || controller.children.contains(where: presented)
-                || (controller.viewIfLoaded.map(interacting) ?? false)
-        }
-        return UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.flatMap(\.windows).filter(\.isKeyWindow).contains { $0.rootViewController.map(presented) ?? false }
-    }
+    private var safe: Bool { visible && phase == .active && !blocked && !keyboard && !model.bulkBusy && !model.mailBusy && !model.remindersBusy && !model.attachmentBusy && model.historyMutations.isEmpty && model.onboarding.presentation == nil && !PresentationSafety.isBlocked() }
     @ViewBuilder private func tracking(_ content: Content) -> some View {
         if #available(iOS 18, *) {
             content.onScrollPhaseChange { _, phase in if phase != .idle { feedback.interacted() } }

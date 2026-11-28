@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct ScheduleView: View {
+    var onOpenApplications: () -> Void = {}
     @EnvironmentObject private var model: AppModel
     @Environment(\.scenePhase) private var scenePhase
     @State private var editor: ScheduleEditorTarget?
@@ -18,8 +19,18 @@ struct ScheduleView: View {
                 }
                 if let error = model.scheduleError { Section { ErrorBanner(message: error) { Task { await model.refreshSchedule() } } } }
                 Section(LocalizedStringKey(bucket.title)) {
-                    if model.scheduleLoading && model.events.isEmpty { ProgressView("正在加载日程…") }
-                    else if filtered.isEmpty { ContentUnavailableView("暂无此类日程", systemImage: "calendar.badge.checkmark", description: Text("网页端更新的面试和笔试时间会显示在这里。")) }
+                    if model.events.isEmpty && (model.scheduleLoading || !model.scheduleLoaded) && model.scheduleError == nil { ProgressView("正在加载日程…") }
+                    else if model.events.isEmpty && model.scheduleError == nil {
+                        ContentUnavailableView {
+                            Label("添加面试或笔试时间", systemImage: "calendar.badge.plus")
+                        } description: {
+                            Text("在申请详情中补充面试时间或笔试截止时间，它们会显示在日程中。")
+                        } actions: {
+                            Button { onOpenApplications() } label: { Text("前往申请").frame(minHeight: 44) }.buttonStyle(.borderedProminent).accessibilityIdentifier("schedule.empty.applications")
+                        }
+                    } else if filtered.isEmpty && model.scheduleError == nil {
+                        ContentUnavailableView("暂无此类日程", systemImage: "calendar.badge.checkmark", description: Text("切换分类可查看即将到来、已过时间或时间待补充的日程。"))
+                    }
                     ForEach(filtered) { event in
                         VStack(alignment: .leading, spacing: 10) {
                             NavigationLink { JobDetailView(jobID: event.jobId) } label: {

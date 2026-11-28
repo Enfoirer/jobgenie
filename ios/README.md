@@ -153,3 +153,7 @@ IOS_SIMULATOR_ID="$IOS_SIMULATOR_ID" node ios/scripts/verify-backend.mjs --resou
 Open Account → Rate JobGenie for two five-star questions and optional suggestions. Real-account responses are saved through the authenticated shared backend; demo feedback stays local to the demo. Not now defers automatic invitations for at least 14 days, and Never show automatically again persists across devices after synchronization.
 
 Automatic invitations require seven days since first observed iOS use, three active UTC dates, two foreground minutes and a quiet root screen. See [feedback policy, storage and acceptance](../docs/ios-feedback-acceptance.md). After a local web build, run `IOS_SIMULATOR_ID=<device> IOS_DERIVED_DATA=/tmp/jobgenie-feedback-build node ios/scripts/verify-backend.mjs --feedback-only` for isolated API, real timing, UI and database checks.
+
+## Native onboarding and empty-page actions
+
+The optional Chinese/English three-step guide, Account → Help replay entry, account-scoped retry queue and application/schedule/attachment empty-page actions are documented in [iOS onboarding acceptance](../docs/ios-onboarding-acceptance.md). Web and native guide choices are stored independently. Run `node ios/scripts/verify-backend.mjs --onboarding-only` after the production web build to exercise isolated native/API/browser round trips.

@@ -36,6 +36,8 @@ final class AppModel: ObservableObject {
     @Published private(set) var historyMutations: Set<String> = []
     @Published var jobsLoading = false
     @Published var scheduleLoading = false
+    @Published private(set) var jobsLoaded = false
+    @Published private(set) var scheduleLoaded = false
     @Published var mailLoading = false
     @Published var jobsError: UserMessage?
     @Published var scheduleError: UserMessage?
@@ -50,6 +52,7 @@ final class AppModel: ObservableObject {
     var demoAttachmentData: [String: Data] = [:]
     let api: APIClient
     let feedback: FeedbackCoordinator
+    let onboarding: OnboardingCoordinator
     let push: PushCoordinator
     private var generation = UUID()
     var sessionGeneration: UUID { generation }
@@ -57,9 +60,10 @@ final class AppModel: ObservableObject {
     private var scheduleRequest = UUID()
     private var detailRequests: [String: UUID] = [:]
     init(api: APIClient = APIClient(baseURL: APIClient.configuredURL())) {
-        self.api = api; feedback = FeedbackCoordinator(api: api); push = PushCoordinator(api: api)
+        self.api = api; feedback = FeedbackCoordinator(api: api); push = PushCoordinator(api: api); onboarding = OnboardingCoordinator(api: api)
         feedback.onUnauthorized = { [weak self] in Task { await self?.signOut() } }
         push.onUnauthorized = { [weak self] in Task { await self?.signOut() } }
+        onboarding.onUnauthorized = { [weak self] in Task { await self?.signOut() } }
         api.onDiagnostic = { [weak self] reference in self?.lastErrorReference = reference }
     }
 
@@ -72,17 +76,19 @@ final class AppModel: ObservableObject {
         guard !isSigningIn else { return }
         isSigningIn = true; authMessage = nil
         defer { isSigningIn = false }
-        do { user = try await api.signIn(email: email, password: password, remember: remember); lastErrorReference = nil; generation = UUID(); resetResources(); resetReminders() }
+        do { user = try await api.signIn(email: email, password: password, remember: remember); lastErrorReference = nil; generation = UUID(); onboarding.reset(); jobsLoaded = false; scheduleLoaded = false; resetResources(); resetReminders() }
         catch { authMessage = message(error) }
     }
     func useDemo() {
         lastErrorReference = nil
         push.detach()
+        onboarding.reset()
         do { try api.clearLocalSession() }
         catch { authMessage = message(error); return }
         generation = UUID(); resetResources(); resetReminders(); isDemo = true; authMessage = nil
         user = SessionUser(id: "demo", name: "探索者", email: "demo@example.com")
         jobs = DemoData.jobs; events = DemoData.events; mailboxes = DemoData.mailboxes
+        jobsLoaded = true; scheduleLoaded = true
         histories = Dictionary(uniqueKeysWithValues: jobs.map { job in
             (job.id, [HistoryEntry(id: "initial-\(job.id)", status: job.status, date: job.dateApplied, notes: "演示状态记录",
                                   scheduledTime: job.id == "demo-1" ? events[0].time : nil,
@@ -100,6 +106,8 @@ final class AppModel: ObservableObject {
         push.detach()
         generation = UUID()
         feedback.reset()
+        onboarding.reset()
+        jobsLoaded = false; scheduleLoaded = false
         resetResources()
         resetReminders()
         do { try await api.signOut(); authMessage = nil } catch { authMessage = message(error) }
@@ -122,7 +130,7 @@ final class AppModel: ObservableObject {
         let request = UUID(); jobsRequest = request
         jobsLoading = true; jobsError = nil
         defer { if current == generation && request == jobsRequest { jobsLoading = false } }
-        do { let response = try await api.allJobs(); if current == generation && request == jobsRequest { jobs = response.jobs } }
+        do { let response = try await api.allJobs(); if current == generation && request == jobsRequest { jobs = response.jobs; jobsLoaded = true } }
         catch { if current == generation && request == jobsRequest { jobsError = await handle(error) } }
     }
     func refreshSchedule(force: Bool = false) async {
@@ -133,7 +141,7 @@ final class AppModel: ObservableObject {
         defer { if current == generation && request == scheduleRequest { scheduleLoading = false } }
         do {
             let response: ScheduleResponse = try await api.get("api/schedule")
-            if current == generation && request == scheduleRequest { events = response.events.sorted { ($0.time ?? .distantFuture) < ($1.time ?? .distantFuture) } }
+            if current == generation && request == scheduleRequest { events = response.events.sorted { ($0.time ?? .distantFuture) < ($1.time ?? .distantFuture) }; scheduleLoaded = true }
         } catch { if current == generation && request == scheduleRequest { scheduleError = await handle(error) } }
         if current == generation && remindersStarted { await refreshReminders(force: true) }
     }

@@ -3,6 +3,7 @@ import SwiftUI
 struct AccountView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var feedback: FeedbackCoordinator
+    @EnvironmentObject private var onboarding: OnboardingCoordinator
     @Environment(\.locale) private var locale
     @State private var confirmingSignOut = false
     private var accountName: Text {
@@ -26,6 +27,13 @@ struct AccountView: View {
                 LanguagePicker()
                 NavigationLink { RemindersView() } label: { Label("提醒", systemImage: "bell") }
                     .accessibilityIdentifier("reminders.open")
+            }
+            Section("使用帮助") {
+                Button {
+                    onboarding.start(userID: model.user?.id, demo: model.isDemo)
+                    if feedback.presentation == nil && model.push.destination == nil && !PresentationSafety.isBlocked() { onboarding.openManual() }
+                } label: { Label("使用引导", systemImage: "questionmark.circle") }
+                    .accessibilityIdentifier("onboarding.open")
             }
             Section("帮助我们改进") {
                 Button { feedback.start(userID: model.user?.id, demo: model.isDemo); Task { await feedback.openManual(locale: locale.identifier) } } label: {

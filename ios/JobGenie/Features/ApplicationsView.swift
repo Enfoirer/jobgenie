@@ -44,9 +44,29 @@ struct ApplicationsView: View {
             }
             if let error = model.jobsError { Section { ErrorBanner(message: error) { Task { await model.refreshJobs() } } } }
             Section("申请记录 · \(filtered.count)") {
-                if model.jobsLoading && model.jobs.isEmpty { ProgressView("正在加载申请…") }
-                else if filtered.isEmpty {
-                    ContentUnavailableView(LocalizedStringKey(search.isEmpty && filter == nil ? "还没有申请记录" : "没有匹配的申请"), systemImage: "tray", description: Text("点击右上角添加，或调整搜索条件。"))
+                if model.jobs.isEmpty && (model.jobsLoading || !model.jobsLoaded) && model.jobsError == nil { ProgressView("正在加载申请…") }
+                else if filtered.isEmpty && model.jobsError == nil {
+                    if model.jobs.isEmpty {
+                        ContentUnavailableView {
+                            Label("还没有申请记录", systemImage: "tray")
+                        } description: {
+                            Text("添加公司和职位后，即可记录状态、安排面试并关联投递材料。")
+                        } actions: {
+                            Button { creating = true } label: { Text("创建第一份申请").frame(minHeight: 44) }.buttonStyle(.borderedProminent).accessibilityIdentifier("jobs.empty.create")
+                        }
+                    } else if !search.isEmpty || filter != nil {
+                        ContentUnavailableView {
+                            Label("没有匹配的申请", systemImage: "magnifyingglass")
+                        } description: { Text("调整搜索或状态筛选以查看已有申请。") } actions: {
+                            Button { search = ""; filter = nil; selected = [] } label: { Text("清除筛选条件").frame(minHeight: 44) }.accessibilityIdentifier("jobs.empty.clearFilters")
+                        }
+                    } else {
+                        ContentUnavailableView {
+                            Label(LocalizedStringKey(archived ? "暂无已归档申请" : "申请均已归档"), systemImage: "archivebox")
+                        } description: { Text("切换申请视图，查看并恢复需要继续跟进的申请。") } actions: {
+                            Button { archived.toggle(); selected = [] } label: { Text(LocalizedStringKey(archived ? "查看活跃申请" : "查看已归档申请")).frame(minHeight: 44) }.accessibilityIdentifier("jobs.empty.switchArchive")
+                        }
+                    }
                 } else {
                     ForEach(filtered) { job in
                         HStack {
@@ -78,6 +98,7 @@ struct ApplicationsView: View {
         .refreshable { await model.refreshJobs() }
         .task { await model.refreshJobs() }
         .feedbackSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading)
+        .onboardingSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading || !model.jobsLoaded || model.jobsError != nil)
     }
     private func metric(_ title: LocalizedStringKey, count: Int) -> some View {
         VStack(alignment: .leading, spacing: 4) { Text(count, format: .number).font(.title.bold()).foregroundStyle(Brand.teal); Text(title).font(.caption).foregroundStyle(.secondary) }

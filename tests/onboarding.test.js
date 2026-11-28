@@ -77,3 +77,28 @@ test('rate limits and database failures return bounded safe errors', async () =>
   const failed = await handler(owner._id, { connect: async () => { throw new Error('private-token-body'); } })(request());
   assert.equal(failed.status, 503); assert.equal((await failed.text()).includes('private-token-body'), false);
 });
+
+test('iOS and web outcomes are independent and retain their first timestamps', async () => {
+  const web = handler(owner._id), ios = handler(owner._id, { platform: 'ios' });
+  await web(request({ action: 'skipped' }));
+  assert.deepEqual(await (await ios(request())).json(), { eligible: true, outcome: null });
+  const before = (await User.findById(owner._id)).webOnboarding.toObject();
+  await ios(request({ action: 'completed' }));
+  const first = (await User.findById(owner._id)).iosOnboarding.finishedAt;
+  await Promise.all(Array.from({ length: 8 }, () => ios(request({ action: 'skipped' }))));
+  const saved = await User.findById(owner._id);
+  assert.deepEqual(saved.webOnboarding.toObject(), before);
+  assert.equal(saved.iosOnboarding.outcome, 'completed');
+  assert.equal(saved.iosOnboarding.finishedAt.getTime(), first.getTime());
+});
+test('native onboarding reuses authentication, ownership and empty-account eligibility', async () => {
+  assert.equal((await handler(null, { platform: 'ios' })(request())).status, 401);
+  await Job.create({ userId: owner._id, company: 'Existing', position: 'Engineer', archivedAt: new Date() });
+  const ios = handler(owner._id, { platform: 'ios' });
+  assert.deepEqual(await (await ios(request())).json(), { eligible: false, outcome: null });
+  assert.equal((await ios(request({ action: 'skipped', userId: String(other._id) }))).status, 400);
+  assert.equal((await ios(request({ action: 'skipped' }, { origin: 'https://attacker.test' }))).status, 403);
+  await ios(request({ action: 'skipped' }));
+  assert.equal((await User.findById(other._id)).iosOnboarding, undefined);
+  assert.equal((await User.findById(owner._id)).webOnboarding, undefined);
+});

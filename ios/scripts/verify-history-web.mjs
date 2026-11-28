@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
-export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources }) {
+export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding }) {
   const profile = await mkdtemp(join(tmpdir(), 'jobgenie-native-web-'));
   let chrome, socket;
   const pending = new Map();
@@ -55,6 +55,22 @@ export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHisto
     await send('Page.navigate', { url: `${base}/login` });
     await wait(`(() => { const f=document.querySelector('form'); return f && Object.keys(f).some(k => k.startsWith('__reactProps') && typeof f[k].onSubmit === 'function'); })()`, 'login hydration');
     await fill('#email', 'ios-acceptance@example.test'); await fill('#password', 'ios-local-test-password'); await click('Sign in');
+    if (onboarding) {
+      const card = `document.querySelector('[data-rfd-draggable-id="${jobID}"]')`;
+      await wait(`!!${card}`, 'native onboarding-created application on web');
+      assert((await evaluate(`${card}.textContent`)).includes('Native Guide'));
+      assert.deepEqual(await evaluate("fetch('/api/onboarding').then(r=>r.json())"),{eligible:false,outcome:'completed'});
+      assert.deepEqual(await evaluate("fetch('/api/onboarding/ios').then(r=>r.json())"),{eligible:false,outcome:'skipped'});
+      assert.equal(await evaluate(`fetch('/api/jobs/${foreignJobID}').then(r=>r.status)`),404);
+      assert.equal(await evaluate(`fetch('/api/jobs/${jobID}',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({company:'Native Guide Web'})}).then(r=>r.status)`),200);
+      await send('Page.reload'); await wait(`${card}?.textContent.includes('Native Guide Web')`,'web update persists after reload');
+      await evaluate(`${card}.scrollIntoView({block:'center'})`);
+      await evaluate('new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))');
+      const screenshot = await send('Page.captureScreenshot',{format:'png'});
+      await writeFile(join(work,'web-onboarding-round-trip.png'),Buffer.from(screenshot.data,'base64'));
+      console.log('PASS native-created application appears on web, independent guide states and foreign isolation, then a persisted web edit.');
+      return;
+    }
     if (resources) {
       await wait(`location.pathname === '/dashboard/jobs'`, 'login redirect');
       const stats = await evaluate(`fetch('/api/stats?days=30&timeZone=Asia%2FShanghai').then(r=>r.json())`);
