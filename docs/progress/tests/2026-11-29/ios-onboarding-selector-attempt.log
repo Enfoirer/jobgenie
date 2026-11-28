@@ -1,0 +1,170 @@
+(node:39779) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/lib/models/UploadedFile.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Running native onboarding API and independent platform persistence acceptance.
+Running actual bilingual onboarding, restart, account switching and empty-page actions.
+Acceptance failed. Logs: /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-ZFZm1E
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:58800
+   - Network:      http://127.0.0.1:58800
+
+ ✓ Starting...
+ ✓ Ready in 195ms
+MongoDB connected successfully
+New MongoDB connection established
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]:                Image, 0x10912cde0, {{34.7, 41.7}, {19.0, 24.7}}, identifier: 'square.and.arrow.down', label: '下载'
+                                                StaticText, 0x10912cf00, {{34.7, 41.7}, {121.7, 24.7}}, label: '分享的岗位'
+                                                Image, 0x10912d020, {{360.7, 48.0}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                      Other, 0x10912d140, {{-16.0, 97.7}, {434.0, 207.3}}
+                                      Cell, 0x10912d260, {{16.0, 115.0}, {370.0, 172.3}}
+                                        Other, 0x10912d380, {{16.0, 115.0}, {370.0, 172.3}}
+                                          Other, 0x10912d4a0, {{16.0, 115.0}, {370.0, 172.3}}
+                                        Other, 0x10912d5c0, {{16.0, 115.0}, {370.0, 172.3}}
+                                          Other, 0x10912d6e0, {{16.0, 115.0}, {370.0, 172.3}}
+                                            Other, 0x10912d800, {{16.0, 115.0}, {370.0, 172.3}}
+                                              StaticText, 0x10912d920, {{32.0, 138.0}, {158.0, 26.3}}, label: '每一步，都算数。'
+                                              StaticText, 0x10912da40, {{32.0, 176.3}, {231.3, 18.0}}, label: '记录进展，把精力留给下一个机会。'
+                                              StaticText, 0x10912db60, {{32.0, 212.3}, {19.0, 33.7}}, label: '0'
+                                              StaticText, 0x10912dc80, {{32.0, 250.0}, {48.0, 14.3}}, label: '全部申请'
+                                              StaticText, 0x10912dda0, {{151.3, 212.3}, {19.0, 33.7}}, label: '0'
+                                              StaticText, 0x10912dec0, {{151.3, 250.0}, {36.0, 14.3}}, label: '面试中'
+                                              StaticText, 0x10912dfe0, {{270.7, 212.3}, {19.0, 33.7}}, label: '0'
+                                              StaticText, 0x10912e100, {{270.7, 250.0}, {29.3, 14.3}}, label: 'Offer'
+                                      Other, 0x10912e220, {{-16.0, 305.0}, {434.0, 191.0}}
+                                      Cell, 0x10912e340, {{16.0, 322.3}, {370.0, 52.0}}
+                                        Other, 0x10912e460, {{16.0, 322.3}, {370.0, 52.0}}
+                                          Other, 0x10912e580, {{16.0, 322.3}, {370.0, 52.0}}
+                                        Other, 0x10912e6a0, {{16.0, 322.3}, {370.0, 52.0}}
+                                          Other, 0x10912e7c0, {{16.0, 322.3}, {370.0, 52.0}}
+                                            Other, 0x10912e8e0, {{16.0, 322.3}, {370.0, 52.0}}
+                                              Switch, 0x10912ea00, {{16.0, 322.3}, {370.0, 52.0}}, identifier: 'jobs.archived', label: '查看已归档申请', value: 1
+                                                StaticText, 0x10912eb20, {{32.0, 338.2}, {118.0, 20.3}}, label: '查看已归档申请'
+                                                Switch, 0x10912ec40, {{309.0, 334.3}, {63.0, 28.0}}, value: 1
+                                      Cell, 0x10912ed60, {{16.0, 374.3}, {370.0, 52.0}}
+                                        Other, 0x10912ee80, {{16.0, 374.3}, {370.0, 52.0}}
+                                          Other, 0x10912efa0, {{16.0, 374.3}, {370.0, 52.0}}
+                                        Other, 0x10912f0c0, {{16.0, 374.3}, {370.0, 52.0}}
+                                          Other, 0x10912f1e0, {{16.0, 374.3}, {370.0, 52.0}}
+                                            Other, 0x10912f300, {{16.0, 374.3}, {370.0, 52.0}}
+                                              Switch, 0x10912f420, {{16.0, 374.3}, {370.0, 52.0}}, identifier: 'jobs.bulkMode', label: '批量选择', value: 0
+                                                StaticText, 0x10912f540, {{32.0, 390.2}, {67.7, 20.3}}, label: '批量选择'
+                                                Switch, 0x10912f660, {{309.0, 386.3}, {63.0, 28.0}}, value: 0
+                                      Other, 0x10912f780, {{32.0, 373.3}, {338.0, 1.0}}
+                                      Cell, 0x10912f8a0, {{16.0, 426.3}, {370.0, 52.0}}
+                                        Other, 0x10912f9c0, {{16.0, 426.3}, {370.0, 52.0}}
+                                          Other, 0x10912fae0, {{16.0, 426.3}, {370.0, 52.0}}
+                                        Other, 0x10912fc00, {{16.0, 426.3}, {370.0, 52.0}}
+                                          Other, 0x10912fd20, {{16.0, 426.3}, {370.0, 52.0}}
+                                            Other, 0x10912fe40, {{16.0, 426.3}, {370.0, 52.0}}
+                                              StaticText, 0x10912ff60, {{32.0, 442.2}, {34.0, 20.3}}, label: '状态'
+                                              Button, 0x109130080, {{32.0, 435.3}, {338.0, 34.3}}, identifier: 'jobs.filter', label: '状态、全部状态'
+                                                StaticText, 0x1091301a0, {{286.0, 442.3}, {67.7, 20.3}}, label: '全部状态'
+                                      Other, 0x10583b6e0, {{32.0, 425.3}, {338.0, 1.0}}
+                                      Other, 0x10583c890, {{-16.0, 496.0}, {434.0, 2043.0}}
+                                      Cell, 0x10583ce10, {{16.0, 496.0}, {370.0, 40.3}}
+                                        Other, 0x10583da10, {{16.0, 496.0}, {370.0, 40.3}}
+                                        Other, 0x10583de30, {{16.0, 496.0}, {370.0, 40.3}}
+                                          Other, 0x10583df50, {{16.0, 496.0}, {370.0, 40.3}}
+                                            Other, 0x10583e070, {{16.0, 496.0}, {370.0, 40.3}}
+                                              StaticText, 0x10583e190, {{16.0, 496.0}, {370.0, 40.3}}, label: '申请记录 · 0'
+                                      Cell, 0x10583e2b0, {{16.0, 536.3}, {370.0, 234.7}}
+                                        Other, 0x10583e3d0, {{16.0, 536.3}, {370.0, 234.7}}
+                                          Other, 0x105a2b820, {{16.0, 536.3}, {370.0, 234.7}}
+                                        Other, 0x10583e4f0, {{16.0, 536.3}, {370.0, 234.7}}
+                                          Other, 0x1091302c0, {{16.0, 536.3}, {370.0, 234.7}}
+                                            Other, 0x1091303e0, {{16.0, 536.3}, {370.0, 234.7}}
+                                              Image, 0x109130500, {{177.7, 570.7}, {47.0, 43.3}}, identifier: 'archivebox', label: '归档'
+                                              StaticText, 0x109130620, {{127.7, 570.7}, {146.7, 88.0}}, label: '暂无已归档申请'
+                                              StaticText, 0x109130740, {{67.0, 661.7}, {268.0, 38.0}}, label: '切换申请视图，查看并恢复需要继续跟进的申请。'
+                                              Button, 0x10583e610, {{150.3, 719.7}, {101.3, 20.3}}, identifier: 'jobs.empty.switchArchive', label: '查看活跃申请'
+                                      Other, 0x10583e730, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 100%
+                                        Other, 0x10583e850, {{396.0, 180.3}, {3.0, 607.7}}
+                                      Other, 0x10583e970, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 100%
+                                        Other, 0x10943af30, {{396.0, 180.3}, {3.0, 607.7}}
+                            Other, 0x10943b2b0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x10943b3d0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x10943b4f0, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x10943b610, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x109130860, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+                      Other, 0x109130980, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x10583ea90, {{21.0, 791.0}, {98.0, 54.0}}
+                        Other, 0x10e8057d0, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x10943b730, {{25.0, 795.0}, {98.0, 54.0}}, identifier: 'square.stack.3d.up', label: '申请', Selected
+                            Image, 0x10943b850, {{60.0, 797.7}, {28.7, 32.0}}, identifier: 'square.stack.3d.up.fill', label: 'hdr'
+                          Button, 0x10943b970, {{109.7, 795.0}, {98.0, 54.0}}, identifier: 'calendar', label: '日程'
+                            Image, 0x10943ba90, {{144.7, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar'
+                          Button, 0x10943bbb0, {{194.3, 795.0}, {98.0, 54.0}}, identifier: 'envelope', label: '邮箱'
+                            Image, 0x10943bcd0, {{226.3, 803.0}, {33.7, 23.7}}, identifier: 'envelope.fill', label: 'get mail'
+                          Button, 0x10943bdf0, {{279.0, 795.0}, {98.0, 54.0}}, identifier: 'person.crop.circle', label: '我的'
+                            Image, 0x105a2b940, {{314.0, 801.3}, {27.3, 27.3}}, identifier: 'person.crop.circle.fill', label: 'account'
+                        Other, 0x105a2ba60, {{25.0, 795.0}, {98.0, 54.0}}
+                          Other, 0x105e42d90, {{25.0, 795.0}, {98.0, 54.0}}
+                            Other, 0x105e41080, {{25.0, 795.0}, {98.0, 54.0}}
+                              Other, 0x105e435b0, {{25.0, 795.0}, {98.0, 54.0}}
+                            Other, 0x105e45350, {{25.0, 795.0}, {98.0, 54.0}}
+                              Other, 0x105e45470, {{25.0, 795.0}, {98.0, 54.0}}
+                                Other, 0x105e45590, {{25.0, 795.0}, {98.0, 54.0}}
+                                  Other, 0x105e456b0, {{25.0, 795.0}, {98.0, 54.0}}
+                                Other, 0x105e457d0, {{25.0, 795.0}, {98.0, 54.0}}
+                              Other, 0x105e458f0, {{25.0, 795.0}, {98.0, 54.0}}
+                  Other, 0x105e45a10, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x105e45b30, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x105e45c50, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x105e45d70, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x105e45e90, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x105e45fb0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x105e460d0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x105e461f0, {{0.0, 791.0}, {402.0, 83.0}}
+    Window, 0x105e46310, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x105e46430, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x105e46550, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x109127790, pid: 41006, label: 'JobGenie'
+Query chain:
+ →Find: Target Application 'com.enfoirer.jobgenie'
+  Output: {
+    Application, 0x10943c130, pid: 41006, label: 'JobGenie'
+  }
+
+    t =   112.84s Tear Down
+Test Case '-[JobGenieUITests.OnboardingUITests testRealOnboardingAndEmptyPages]' failed (113.137 seconds).
+Test Suite 'OnboardingUITests' failed at 2026-11-28 23:49:38.497.
+	 Executed 1 test, with 1 failure (0 unexpected) in 113.137 (113.138) seconds
+Test Suite 'JobGenieUITests.xctest' failed at 2026-11-28 23:49:38.498.
+	 Executed 1 test, with 1 failure (0 unexpected) in 113.137 (113.139) seconds
+Test Suite 'Selected tests' failed at 2026-11-28 23:49:38.500.
+	 Executed 1 test, with 1 failure (0 unexpected) in 113.137 (113.142) seconds
+2026-11-28 23:49:39.000 xcodebuild[40366:1362116]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-11-28 23:49:39.023 xcodebuild[40366:1362074] [MT] IDETestOperationsObserverDebug: 126.697 elapsed -- Testing started completed.
+2026-11-28 23:49:39.023 xcodebuild[40366:1362074] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-28 23:49:39.023 xcodebuild[40366:1362074] [MT] IDETestOperationsObserverDebug: 126.697 sec, +126.697 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-ZFZm1E/onboarding-ui.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started
+
+
+65 !== 0
+
+    at run (file://[REPOSITORY]/ios/scripts/verify-backend.mjs:39:10)
+    at async file://[REPOSITORY]/ios/scripts/verify-backend.mjs:95:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 65,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v25.2.1

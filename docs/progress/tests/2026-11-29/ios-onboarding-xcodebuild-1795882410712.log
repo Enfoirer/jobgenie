@@ -1,0 +1,114 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /private/tmp/jobgenie-ios-guide-build/Build/Products/native-1795882291449.xctestrun -destination "platform=iOS Simulator,id=62A13C6B-C168-47E9-AA89-1922ED491512" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/OnboardingUITests/testWebChangeVisibleAfterNativeRefresh" -resultBundlePath /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-IVYU5H/onboarding-web-to-native.xcresult
+
+2026-11-29 00:13:09.423 xcodebuild[58212:1451934] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-IVYU5H/onboarding-web-to-native.xcresult
+
+2026-11-29 00:13:09.426 xcodebuild[58212:1451934] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-11-29 00:13:09.620 xcodebuild[58212:1451934] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-11-29 00:13:10.595372+0800 JobGenieUITests-Runner[58352:1452458] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-11-29 00:13:11.608.
+Test Suite 'JobGenieUITests.xctest' started at 2026-11-29 00:13:11.608.
+Test Suite 'OnboardingUITests' started at 2026-11-29 00:13:11.608.
+Test Case '-[JobGenieUITests.OnboardingUITests testWebChangeVisibleAfterNativeRefresh]' started.
+    t =     0.00s Start Test at 2026-11-29 00:13:11.609
+    t =     0.02s Set Up
+    t =     0.02s Open com.enfoirer.jobgenie
+    t =     0.02s     Launch com.enfoirer.jobgenie
+    t =     2.46s         Setting up automation session
+    t =     3.08s         Wait for com.enfoirer.jobgenie to idle
+    t =     4.39s Waiting 15.0s for "login.email" TextField to exist
+    t =     5.42s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     5.42s         Checking existence of `"login.email" TextField`
+    t =     5.51s Tap "login.email" TextField
+    t =     5.51s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.51s     Find the "login.email" TextField
+    t =     5.53s     Check for interrupting elements affecting "login.email" TextField
+    t =     5.55s     Synthesize event
+    t =     5.84s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.20s Type 'ios-acceptance@exa...' into "login.email" TextField
+    t =     6.20s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.21s     Find the "login.email" TextField
+    t =     6.25s     Check for interrupting elements affecting "login.email" TextField
+    t =     6.28s     Synthesize event
+    t =     6.93s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.93s Tap "login.password" SecureTextField
+    t =     6.93s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.94s     Find the "login.password" SecureTextField
+    t =     6.98s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     7.00s     Synthesize event
+    t =     7.29s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.67s Type 'ios-local-test-pas...' into "login.password" SecureTextField
+    t =     7.67s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.67s     Find the "login.password" SecureTextField
+    t =     7.70s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     7.72s     Synthesize event
+    t =     8.31s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.31s Tap "login.submit" Button
+    t =     8.31s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.32s     Find the "login.submit" Button
+    t =     8.35s     Check for interrupting elements affecting "login.submit" Button
+    t =     8.37s     Synthesize event
+    t =     8.38s         Scroll element to visible
+    t =     8.38s         Find the "login.submit" Button
+    t =     8.42s         Computed hit point {201, 375.83333333333331} after scrolling to visible
+    t =     8.70s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.63s Checking existence of `"jobs.add" Button`
+    t =    10.71s Waiting 15.0s for "Native Guide Web" StaticText to exist
+    t =    11.75s     Checking `Expect predicate `existsNoRetry == 1` for object "Native Guide Web" StaticText`
+    t =    11.75s         Checking existence of `"Native Guide Web" StaticText`
+    t =    11.79s Checking existence of `"onboarding.next" Button`
+    t =    11.83s Checking existence of `"Native Guide Web" StaticText`
+    t =    11.86s Find the "Native Guide Web" StaticText
+    t =    11.90s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    12.00s Added attachment named 'Web update visible in App'
+    t =    12.00s Tap "Account" Button
+    t =    12.00s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.00s     Find the "Account" Button
+    t =    12.04s     Check for interrupting elements affecting "person.crop.circle" Button
+    t =    12.07s     Synthesize event
+    t =    12.36s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.70s Checking existence of `"account.signout" Button`
+    t =    13.76s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    13.76s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.77s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    13.79s     Check for interrupting elements affecting "JobGenie" Application
+    t =    13.82s     Synthesize event
+    t =    14.24s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.71s Checking existence of `"account.signout" Button`
+    t =    15.77s Find the "account.signout" Button
+    t =    15.81s Tap "account.signout" Button
+    t =    15.81s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.81s     Find the "account.signout" Button
+    t =    15.85s     Check for interrupting elements affecting "account.signout" Button
+    t =    15.88s     Synthesize event
+    t =    16.17s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.57s Tap "Confirm sign out" Button
+    t =    16.57s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.58s     Find the "Confirm sign out" Button
+    t =    16.63s     Check for interrupting elements affecting "Confirm sign out" Button
+    t =    16.67s     Synthesize event
+    t =    16.96s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.33s Waiting 15.0s for "login.submit" Button to exist
+    t =    18.37s     Checking `Expect predicate `existsNoRetry == 1` for object "login.submit" Button`
+    t =    18.37s         Checking existence of `"login.submit" Button`
+    t =    18.42s Tear Down
+Test Case '-[JobGenieUITests.OnboardingUITests testWebChangeVisibleAfterNativeRefresh]' passed (18.682 seconds).
+Test Suite 'OnboardingUITests' passed at 2026-11-29 00:13:30.292.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.682 (18.684) seconds
+Test Suite 'JobGenieUITests.xctest' passed at 2026-11-29 00:13:30.293.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.682 (18.685) seconds
+Test Suite 'Selected tests' passed at 2026-11-29 00:13:30.294.
+	 Executed 1 test, with 0 failures (0 unexpected) in 18.682 (18.686) seconds
+2026-11-29 00:13:30.624 xcodebuild[58212:1451934] [MT] IDETestOperationsObserverDebug: 20.974 elapsed -- Testing started completed.
+2026-11-29 00:13:30.624 xcodebuild[58212:1451934] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-29 00:13:30.624 xcodebuild[58212:1451934] [MT] IDETestOperationsObserverDebug: 20.974 sec, +20.974 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-IVYU5H/onboarding-web-to-native.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

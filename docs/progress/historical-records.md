@@ -60,3 +60,5 @@ The [deployment responses](deployments/2026-11-04-observed-statuses.json) retain
 [JG-031 Web empty-page guidance](records/2026-11-22-JG-031.md) adds actionable empty applications/calendar/uploads and contextual filter recovery on 2026-11-22. The original workbook contains 31 scoped milestones.
 
 [JG-032 Web getting-started replay](records/2026-11-28-JG-032.md) adds account-safe manual guide viewing from navigation on 2026-11-28. The original workbook contains 32 scoped milestones.
+
+[JG-033 iOS onboarding and empty-page actions](records/2026-11-29-JG-033.md) records the bilingual native guide, manual replay and routed empty pages delivered on November 29, 2026. The original workbook contains 33 scoped milestones.

@@ -1,0 +1,11 @@
+{
+  "environment": "isolated NextAuth/MongoDB, Chrome and iPhone simulator",
+  "iosOutcome": "skipped",
+  "webOutcome": "completed",
+  "secondIOSOutcome": "completed",
+  "originalWebTimestampPreserved": true,
+  "replayedIOSTimestampPreserved": true,
+  "foreignPreferencesAbsent": true,
+  "nativeCreatedApplicationVisibleOnWeb": true,
+  "webUpdateVisibleAfterNativeRefresh": true
+}

@@ -1,0 +1,217 @@
+(node:47059) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/lib/models/UploadedFile.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Running native onboarding API and independent platform persistence acceptance.
+Running actual bilingual onboarding, restart, account switching and empty-page actions.
+Acceptance failed. Logs: /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-oPZaKI
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:60610
+   - Network:      http://127.0.0.1:60610
+
+ ✓ Starting...
+ ✓ Ready in 201ms
+MongoDB connected successfully
+New MongoDB connection established
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: t for com.enfoirer.jobgenie to idle
+    t =    31.83s Waiting 10.0s for "editor.company" TextField to exist
+    t =    32.87s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.company" TextField`
+    t =    32.87s         Checking existence of `"editor.company" TextField`
+    t =    32.95s Tap "editor.company" TextField
+    t =    32.95s     Wait for com.enfoirer.jobgenie to idle
+    t =    32.96s     Find the "editor.company" TextField
+    t =    33.01s     Check for interrupting elements affecting "editor.company" TextField
+    t =    33.06s     Synthesize event
+    t =    33.35s     Wait for com.enfoirer.jobgenie to idle
+    t =    33.36s Type 'Native Guide' into "editor.company" TextField
+    t =    33.36s     Wait for com.enfoirer.jobgenie to idle
+    t =    33.75s     Find the "editor.company" TextField
+    t =    33.83s     Check for interrupting elements affecting "editor.company" TextField
+    t =    33.89s     Synthesize event
+    t =    34.29s     Wait for com.enfoirer.jobgenie to idle
+    t =    34.30s Tap "editor.position" TextField
+    t =    34.30s     Wait for com.enfoirer.jobgenie to idle
+    t =    34.30s     Find the "editor.position" TextField
+    t =    34.38s     Check for interrupting elements affecting "editor.position" TextField
+    t =    34.43s     Synthesize event
+    t =    34.72s     Wait for com.enfoirer.jobgenie to idle
+    t =    34.73s Type 'Engineer' into "editor.position" TextField
+    t =    34.73s     Wait for com.enfoirer.jobgenie to idle
+    t =    34.73s     Find the "editor.position" TextField
+    t =    34.80s     Check for interrupting elements affecting "editor.position" TextField
+    t =    34.86s     Synthesize event
+    t =    35.19s     Wait for com.enfoirer.jobgenie to idle
+    t =    35.20s Tap "editor.save" Button
+    t =    35.20s     Wait for com.enfoirer.jobgenie to idle
+    t =    35.20s     Find the "editor.save" Button
+    t =    35.27s     Check for interrupting elements affecting "editor.save" Button
+    t =    35.33s     Synthesize event
+    t =    35.62s     Wait for com.enfoirer.jobgenie to idle
+    t =    36.42s Waiting 15.0s for "editor.save" Button to not exist
+    t =    37.44s     Checking `Expect predicate `existsNoRetry == 0` for object "editor.save" Button`
+    t =    37.44s         Checking existence of `"editor.save" Button`
+    t =    37.50s Checking existence of `"jobs.empty.create" Button`
+    t =    37.54s Checking existence of `"jobs.archived" Switch`
+    t =    37.57s Find the "jobs.archived" Switch
+    t =    37.61s Tap "jobs.archived" Switch[0.93, 0.50]
+    t =    37.61s     Wait for com.enfoirer.jobgenie to idle
+    t =    37.62s     Find the "jobs.archived" Switch
+    t =    37.65s     Check for interrupting elements affecting "jobs.archived" Switch
+    t =    37.68s     Synthesize event
+    t =    37.69s         Find the "jobs.archived" Switch
+    t =    37.72s         Find the "jobs.archived" Switch
+    t =    37.76s         Find the "jobs.archived" Switch
+    t =    38.09s     Wait for com.enfoirer.jobgenie to idle
+    t =    39.40s Checking existence of `"jobs.empty.switchArchive" Button`
+    t =    39.44s Find the "jobs.empty.switchArchive" Button
+    t =    39.50s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    39.50s     Wait for com.enfoirer.jobgenie to idle
+    t =    39.50s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    39.53s     Check for interrupting elements affecting "JobGenie" Application
+    t =    39.56s     Synthesize event
+    t =    39.98s     Wait for com.enfoirer.jobgenie to idle
+    t =    40.75s Checking existence of `"jobs.empty.switchArchive" Button`
+    t =    40.79s Find the "jobs.empty.switchArchive" Button
+    t =    40.84s Tap "jobs.empty.switchArchive" Button
+    t =    40.84s     Wait for com.enfoirer.jobgenie to idle
+    t =    40.84s     Find the "jobs.empty.switchArchive" Button
+    t =    40.88s     Check for interrupting elements affecting "jobs.empty.switchArchive" Button
+    t =    40.91s     Synthesize event
+    t =    41.20s     Wait for com.enfoirer.jobgenie to idle
+    t =    41.45s Checking existence of `"jobs.filter" Button`
+    t =    41.49s Find the "jobs.filter" Button
+    t =    41.54s Tap "jobs.filter" Button
+    t =    41.54s     Wait for com.enfoirer.jobgenie to idle
+    t =    41.54s     Find the "jobs.filter" Button
+    t =    41.58s     Check for interrupting elements affecting "jobs.filter" Button
+    t =    41.61s     Synthesize event
+    t =    41.90s     Wait for com.enfoirer.jobgenie to idle
+    t =    42.77s Tap "未通过" Button
+    t =    42.77s     Wait for com.enfoirer.jobgenie to idle
+    t =    42.77s     Find the "未通过" Button
+    t =    42.83s     Check for interrupting elements affecting "未通过" Button
+    t =    42.87s     Synthesize event
+    t =    43.17s     Wait for com.enfoirer.jobgenie to idle
+    t =    44.03s Checking existence of `"jobs.empty.clearFilters" Button`
+    t =    44.09s Find the "jobs.empty.clearFilters" Button
+    t =    44.14s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    44.14s     Wait for com.enfoirer.jobgenie to idle
+    t =    44.15s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    44.17s     Check for interrupting elements affecting "JobGenie" Application
+    t =    44.20s     Synthesize event
+    t =    44.62s     Wait for com.enfoirer.jobgenie to idle
+    t =    45.39s Checking existence of `"jobs.empty.clearFilters" Button`
+    t =    45.42s Find the "jobs.empty.clearFilters" Button
+    t =    45.47s Tap "jobs.empty.clearFilters" Button
+    t =    45.47s     Wait for com.enfoirer.jobgenie to idle
+    t =    45.47s     Find the "jobs.empty.clearFilters" Button
+    t =    45.51s     Check for interrupting elements affecting "jobs.empty.clearFilters" Button
+    t =    45.54s     Synthesize event
+    t =    45.83s     Wait for com.enfoirer.jobgenie to idle
+    t =    46.09s Tap "日程" Button
+    t =    46.09s     Wait for com.enfoirer.jobgenie to idle
+    t =    46.09s     Find the "日程" Button
+    t =    46.13s     Check for interrupting elements affecting "calendar" Button
+    t =    46.16s     Synthesize event
+    t =    46.45s     Wait for com.enfoirer.jobgenie to idle
+    t =    47.52s Checking existence of `"schedule.empty.applications" Button`
+    t =    47.55s Find the "schedule.empty.applications" Button
+    t =    47.59s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    47.67s Added attachment named 'Schedule empty Chinese'
+    t =    47.67s Tap "schedule.empty.applications" Button
+    t =    47.67s     Wait for com.enfoirer.jobgenie to idle
+    t =    47.67s     Find the "schedule.empty.applications" Button
+    t =    47.70s     Check for interrupting elements affecting "schedule.empty.applications" Button
+    t =    47.72s     Synthesize event
+    t =    48.01s     Wait for com.enfoirer.jobgenie to idle
+    t =    48.77s Find the "申请" Button
+    t =    48.83s Tap "我的" Button
+    t =    48.83s     Wait for com.enfoirer.jobgenie to idle
+    t =    48.83s     Find the "我的" Button
+    t =    48.87s     Check for interrupting elements affecting "person.crop.circle" Button
+    t =    48.90s     Synthesize event
+    t =    49.19s     Wait for com.enfoirer.jobgenie to idle
+    t =    50.68s Checking existence of `"attachments.open" Button`
+    t =    50.74s Find the "attachments.open" Button
+    t =    50.79s Tap "attachments.open" Button
+    t =    50.80s     Wait for com.enfoirer.jobgenie to idle
+    t =    50.80s     Find the "attachments.open" Button
+    t =    50.83s     Check for interrupting elements affecting "attachments.open" Button
+    t =    50.86s     Synthesize event
+    t =    51.15s     Wait for com.enfoirer.jobgenie to idle
+    t =    51.99s Waiting 10.0s for Button (First Match) to exist
+    t =    53.01s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    53.01s         Checking existence of `Button (First Match)`
+    t =    53.08s         Capturing element debug description
+    t =    54.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    54.00s         Checking existence of `Button (First Match)`
+    t =    54.07s         Capturing element debug description
+    t =    55.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    55.00s         Checking existence of `Button (First Match)`
+    t =    55.06s         Capturing element debug description
+    t =    55.99s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    55.99s         Checking existence of `Button (First Match)`
+    t =    56.06s         Capturing element debug description
+    t =    57.08s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    57.08s         Checking existence of `Button (First Match)`
+    t =    57.12s         Capturing element debug description
+    t =    58.05s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    58.05s         Checking existence of `Button (First Match)`
+    t =    58.09s         Capturing element debug description
+    t =    59.01s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    59.01s         Checking existence of `Button (First Match)`
+    t =    59.08s         Capturing element debug description
+    t =    60.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    60.00s         Checking existence of `Button (First Match)`
+    t =    60.07s         Capturing element debug description
+    t =    60.99s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    60.99s         Checking existence of `Button (First Match)`
+    t =    61.06s         Capturing element debug description
+    t =    61.99s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    61.99s         Checking existence of `Button (First Match)`
+    t =    62.05s         Capturing element debug description
+    t =    62.05s     Checking existence of `Button (First Match)`
+    t =    62.10s Collecting debug information to assist test failure triage
+    t =    62.10s     Requesting snapshot of accessibility hierarchy for app with pid 48059
+[REPOSITORY]/ios/JobGenieUITests/OnboardingUITests.swift:71: error: -[JobGenieUITests.OnboardingUITests testRealOnboardingAndEmptyPages] : XCTAssertTrue failed
+    t =    62.41s Tear Down
+Test Case '-[JobGenieUITests.OnboardingUITests testRealOnboardingAndEmptyPages]' failed (62.712 seconds).
+Test Suite 'OnboardingUITests' failed at 2026-11-29 00:05:20.034.
+	 Executed 1 test, with 1 failure (0 unexpected) in 62.712 (62.713) seconds
+Test Suite 'JobGenieUITests.xctest' failed at 2026-11-29 00:05:20.034.
+	 Executed 1 test, with 1 failure (0 unexpected) in 62.712 (62.714) seconds
+Test Suite 'Selected tests' failed at 2026-11-29 00:05:20.035.
+	 Executed 1 test, with 1 failure (0 unexpected) in 62.712 (62.715) seconds
+2026-11-29 00:05:20.431 xcodebuild[47825:1408732]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-11-29 00:05:20.439 xcodebuild[47825:1408704] [MT] IDETestOperationsObserverDebug: 66.167 elapsed -- Testing started completed.
+2026-11-29 00:05:20.439 xcodebuild[47825:1408704] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-29 00:05:20.439 xcodebuild[47825:1408704] [MT] IDETestOperationsObserverDebug: 66.167 sec, +66.167 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-oPZaKI/onboarding-ui.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started
+
+
+65 !== 0
+
+    at run (file://[REPOSITORY]/ios/scripts/verify-backend.mjs:39:10)
+    at async file://[REPOSITORY]/ios/scripts/verify-backend.mjs:95:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 65,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v25.2.1

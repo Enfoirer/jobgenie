@@ -1823,6 +1823,421 @@
       "sha256": "5b38fa075979ce41c39b3bb597d6d3891188309a9806f1a60327dcaa8ad8b073",
       "redactions": [],
       "association": "Actual JG-032 local checks with disposable synthetic accounts/data. Failed attempts precede corrected successful acceptance."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-backend.log",
+      "outcome": "passed",
+      "description": "371 backend tests passed",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T15:44:05.628931+00:00",
+      "originalSha256": "36a7627e7b9f2e51931c4b1293e3bbc56c16f3191f174e9f4f813e2cbf09f3aa",
+      "sha256": "8b1c50013c2a5322f76069157654821cb040b374f8411d2aa25e05de74ac236f",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-native-initial.log",
+      "outcome": "passed",
+      "description": "118 native unit cases passed with four environment skips before final localization corrections",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T15:43:53.204915+00:00",
+      "originalSha256": "4d80bafdc2f1eaf5c152fa1bb523728fcb524f63f70bcbddcfc30966c1ad56bf",
+      "sha256": "73dd8a2ba686f565bdeb405dcc1c7b309256d8158a392342b7f1395a73e6590e",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-native-final.log",
+      "outcome": "passed",
+      "description": "Final native unit suite after visual and localization corrections",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:08:31.938404+00:00",
+      "originalSha256": "9c075072d154e947e8cf127443d016dda437ab7c9ec8c27b0fbfb81d412a5bfd",
+      "sha256": "730521e01a9233e0495dbbc56d2b5b455bd2fd28023ed23d9e0b43b0b1429893",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-selector-attempt.log",
+      "outcome": "failed",
+      "description": "Initial UI attempt used obsolete archive/filter action identifiers",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T15:49:42.433143+00:00",
+      "originalSha256": "6998bac0f5212b89c92934003d9d95b57e54b8bec68ee5782e84979f78d9790a",
+      "sha256": "8e00042d2acb767f6b071a520d4f496214eb04e987e60f7aae22c06e86ce57aa",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-simulator-start-attempt.log",
+      "outcome": "failed",
+      "description": "Simulator runner failed to launch with Mach IPC server-died error; recovered by a clean boot",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:02:51.965271+00:00",
+      "originalSha256": "71d9ccf3b6c2f7166949e7fd02af5b2f573c20d76646cb5e0ffaf0e875210046",
+      "sha256": "3af4098dd45f53c389ad0995aeef1c131c21cbd1225d9b6bb2a962212eba569f",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-attachment-identifier-attempt.log",
+      "outcome": "failed",
+      "description": "UI run reached the attachment page but parent accessibility identifier masked its upload action",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:05:20.644211+00:00",
+      "originalSha256": "4f24ce85c14ede0c7b90982c115e0c360690e0c42e1478dc3a218baae79941c9",
+      "sha256": "d73016848bbda8c9c57bddbb775f5adff84a82d6009b576188cd6916f3a3e9e0",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-acceptance.log",
+      "outcome": "passed",
+      "description": "Final actual native/API/browser persistence and empty-page actions",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:08:04.255315+00:00",
+      "originalSha256": "928f9899f14fd3ecd219a6d57849dc1b8522220bfee5a3b65a0b372b5f630de6",
+      "sha256": "0a319577bc9cf44f6b50f2e0c4db93edfacf8a430a70e8d3533fe103f59fbad7",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-acceptance-capture-review.log",
+      "outcome": "passed",
+      "description": "Passing native/web flow repeated with the web application card scrolled fully into view",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:11:04.670665+00:00",
+      "originalSha256": "c4c89d63ddf64f40a13329f0ad4579a625c0156919e4cb61221afae3bf41977f",
+      "sha256": "674258873c3781afe8b7d9c5552f91cc8c97612a4dfbb4a56744866f21d98558",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-acceptance-final-gating.log",
+      "outcome": "passed",
+      "description": "Final native guide acceptance after explicit successful-load presentation gate",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:13:30.713919+00:00",
+      "originalSha256": "4e199a1dc07d14e369f5ab32132b108f9581af93fb43a83780dda4ca7c2a8a30",
+      "sha256": "d54281d9a9c541bb4e00a5ff9d6455475791400ff3bb84cd57dcaaf4ed652262",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-web-build.log",
+      "outcome": "passed",
+      "description": "Production Next.js build including native onboarding API",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T15:46:26.994982+00:00",
+      "originalSha256": "753782e805292f4b24ef8f31ce0081c514f9268ae4abb92606a32e19c40f3e6b",
+      "sha256": "753782e805292f4b24ef8f31ce0081c514f9268ae4abb92606a32e19c40f3e6b",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-lint.log",
+      "outcome": "passed",
+      "description": "Scoped JavaScript ESLint with no diagnostics",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:09:09.063100+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-web-regression.log",
+      "outcome": "passed",
+      "description": "Existing automatic web onboarding actual-browser regression",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:01:24.572961+00:00",
+      "originalSha256": "f74fd2b3610abc4b94b3422281a9f0acc95200b22df8b9c76f64aa30a32191f5",
+      "sha256": "ef56c4f6957f590e8084b1d3829cdac04f3dffec03698bd299a8fec4deb53e5f",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-release.log",
+      "outcome": "passed",
+      "description": "Final unsigned arm64 iPhone Release build",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:10:09.107946+00:00",
+      "originalSha256": "80455c8390b72b5e25873a062c6170bcc3f8c647cb9a9313ff18651a4c321b2a",
+      "sha256": "7fdd71cfecf168771caa25cda2ecc82b333f9df1cb204bda05badd56666ac702",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-workbook.log",
+      "outcome": "passed",
+      "description": "Original tracker recalculation and historical-cell assertions",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:14:20.865770+00:00",
+      "originalSha256": "14e3ac93501d1e2b65ca970cf09f2a767c795bddb47b4f3fb242b055338c1c11",
+      "sha256": "28167a3bb440e471268fbaebea693e589074817814899c73a94749b3445d11e4",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-workbook-preservation.log",
+      "outcome": "passed",
+      "description": "Saved tracker feature and prior cell/formula preservation",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:14:33.501044+00:00",
+      "originalSha256": "39164c82f2ae48dec21efeeb50aed61fdc4f9952ae76aa61715a8c5228446c25",
+      "sha256": "39164c82f2ae48dec21efeeb50aed61fdc4f9952ae76aa61715a8c5228446c25",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-xcodebuild-1795882289740.log",
+      "outcome": "passed",
+      "description": "Final isolated native build/API/UI run output",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:11:29.740918+00:00",
+      "originalSha256": "fa81ab0abab36ccbd99a4483d74b9b6d97736fad68157921b3e8457b337c541c",
+      "sha256": "965fc9e53d29e95d84c94507a57019a9df7a96d7b0514ff38d2caef2b6c404ab",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-xcodebuild-1795882295554.log",
+      "outcome": "passed",
+      "description": "Final isolated native build/API/UI run output",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:11:35.555062+00:00",
+      "originalSha256": "11c97347b3e1687e7b2b4c828e33c4d30535b686dcab7dadb5e7fac7de6e3b7f",
+      "sha256": "11c97347b3e1687e7b2b4c828e33c4d30535b686dcab7dadb5e7fac7de6e3b7f",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-xcodebuild-1795882387420.log",
+      "outcome": "passed",
+      "description": "Final isolated native build/API/UI run output",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:13:07.421014+00:00",
+      "originalSha256": "82e251ef4209034b169600b3a0c8712a6b2c4f8a23776c974f5e52bd2d3d875f",
+      "sha256": "82e251ef4209034b169600b3a0c8712a6b2c4f8a23776c974f5e52bd2d3d875f",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "test_log",
+      "file": "tests/2026-11-29/ios-onboarding-xcodebuild-1795882410712.log",
+      "outcome": "passed",
+      "description": "Final isolated native build/API/UI run output",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:13:30.712308+00:00",
+      "originalSha256": "35dd946ca90b6d5d07413f46c6ea4471c08ce5d2650b92d7e790c6082ed2285e",
+      "sha256": "35dd946ca90b6d5d07413f46c6ea4471c08ce5d2650b92d7e790c6082ed2285e",
+      "redactions": [
+        "Repository/home paths and credential assignments, including the disposable test password"
+      ],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-applications-empty-english.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator onboarding or empty-page capture; synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:11:52.074000+00:00",
+      "originalSha256": "718f4d51f1bcb7db87c89a36a004ff9eda31628de5adf4137623e611817efbd5",
+      "sha256": "718f4d51f1bcb7db87c89a36a004ff9eda31628de5adf4137623e611817efbd5",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-attachments-empty-chinese.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator onboarding or empty-page capture; synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:12:30.836000+00:00",
+      "originalSha256": "802872526965913f20cd8a04a7b064e368bb8cf6934566d1139c54d911faa7f2",
+      "sha256": "802872526965913f20cd8a04a7b064e368bb8cf6934566d1139c54d911faa7f2",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-onboarding-automatic-chinese.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator onboarding or empty-page capture; synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:12:47.288000+00:00",
+      "originalSha256": "ad94941c213a710877849df8cd331d9a91e6d5cd93c454d7331ad55cb232cfc2",
+      "sha256": "ad94941c213a710877849df8cd331d9a91e6d5cd93c454d7331ad55cb232cfc2",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-onboarding-automatic-english.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator onboarding or empty-page capture; synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:11:47.820000+00:00",
+      "originalSha256": "e6a998e9f25cc17a7c8ae78d26896d8d9e5fae0b674668cd6d2b74449d3dac2c",
+      "sha256": "e6a998e9f25cc17a7c8ae78d26896d8d9e5fae0b674668cd6d2b74449d3dac2c",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-onboarding-manual-chinese.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator onboarding or empty-page capture; synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:12:03.671000+00:00",
+      "originalSha256": "efc62a2912340d0e6ef99f9b810b7ae5315bb6361c5e9df4b2ce36d3aac76dd6",
+      "sha256": "efc62a2912340d0e6ef99f9b810b7ae5315bb6361c5e9df4b2ce36d3aac76dd6",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-schedule-empty-chinese.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator onboarding or empty-page capture; synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:12:25.292000+00:00",
+      "originalSha256": "dfa5e2fa5c1efcce8970d1e4f5834eb637c7e4d0eda118fdf94a469a8dfbd624",
+      "sha256": "dfa5e2fa5c1efcce8970d1e4f5834eb637c7e4d0eda118fdf94a469a8dfbd624",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "api_example",
+      "file": "visuals/2026-11-29/ios-onboarding-api-example.json",
+      "outcome": "passed",
+      "description": "Actual native/web round trip with independent platform outcomes and synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:13:30.713854+00:00",
+      "originalSha256": "bd025181108a22158bd79a818eb9fcbff1ed8d13341baf00e055de89a842f015",
+      "sha256": "bd025181108a22158bd79a818eb9fcbff1ed8d13341baf00e055de89a842f015",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-web-onboarding-round-trip.png",
+      "outcome": "passed",
+      "description": "Actual native/web round trip with independent platform outcomes and synthetic data",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:13:08.562140+00:00",
+      "originalSha256": "674e4aa715a2d9b96ffd01459155c556fb7be5fccc2cdba5b415cb90abb21720",
+      "sha256": "674e4aa715a2d9b96ffd01459155c556fb7be5fccc2cdba5b415cb90abb21720",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-onboarding-progress-after.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-033 delivery, dates or update row",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:14:20.467902+00:00",
+      "originalSha256": "57c233079ed8a3676fb8441f9e9edb3db2bd784f8b7dfcfbd645727d2664e01d",
+      "sha256": "57c233079ed8a3676fb8441f9e9edb3db2bd784f8b7dfcfbd645727d2664e01d",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-033",
+      "kind": "screenshot",
+      "file": "visuals/2026-11-29/ios-onboarding-progress-log.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-033 delivery, dates or update row",
+      "collectedAt": "2026-11-28T16:15:06.298285+00:00",
+      "observedSourceMtime": "2026-11-28T16:14:20.567573+00:00",
+      "originalSha256": "9d7f5b139d7a4a8a8ddf3ca300240d6d4103a3d7f028f223e69c9de8b1cc5fb4",
+      "sha256": "9d7f5b139d7a4a8a8ddf3ca300240d6d4103a3d7f028f223e69c9de8b1cc5fb4",
+      "redactions": [],
+      "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
     }
   ],
   "records": [
@@ -2748,6 +3163,61 @@
         }
       ],
       "deploymentObservation": "deployments/2026-11-28-guide-replay-f943187.json"
+    },
+    {
+      "id": "JG-033",
+      "title": "iOS: onboarding and empty-page actions",
+      "scope": "Bilingual three-step native guide, account replay, independent native/web choices, retry queue and application/schedule/attachment actions.",
+      "tests": "371 backend tests and 118 native unit tests passed; four native environment skips. The isolated native API case and two UI cases passed, along with real Chrome interoperability, web onboarding regression, production and unsigned Release builds, lint and workbook checks.",
+      "boundary": "Backend deployment is distinct from native distribution. Signed physical-device/TestFlight, real mail consent and APNs delivery remain outstanding. Native and web guide choices are independent.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/aff6f5579b1d63f59c1a33e42605abc424c71fc1",
+      "document": "https://github.com/Enfoirer/jobgenie/blob/aff6f5579b1d63f59c1a33e42605abc424c71fc1/docs/ios-onboarding-acceptance.md",
+      "commitSha": "aff6f5579b1d63f59c1a33e42605abc424c71fc1",
+      "commitAt": "2026-11-29T00:13:50+08:00",
+      "preparedAt": "2026-11-28T16:15:06.298285+00:00",
+      "record": "records/2026-11-29-JG-033.md",
+      "sourceDocumentExistsAtCommit": true,
+      "rawLogs": [
+        "tests/2026-11-29/ios-onboarding-backend.log",
+        "tests/2026-11-29/ios-onboarding-native-initial.log",
+        "tests/2026-11-29/ios-onboarding-native-final.log",
+        "tests/2026-11-29/ios-onboarding-selector-attempt.log",
+        "tests/2026-11-29/ios-onboarding-simulator-start-attempt.log",
+        "tests/2026-11-29/ios-onboarding-attachment-identifier-attempt.log",
+        "tests/2026-11-29/ios-onboarding-acceptance.log",
+        "tests/2026-11-29/ios-onboarding-acceptance-capture-review.log",
+        "tests/2026-11-29/ios-onboarding-acceptance-final-gating.log",
+        "tests/2026-11-29/ios-onboarding-web-build.log",
+        "tests/2026-11-29/ios-onboarding-lint.log",
+        "tests/2026-11-29/ios-onboarding-web-regression.log",
+        "tests/2026-11-29/ios-onboarding-release.log",
+        "tests/2026-11-29/ios-onboarding-workbook.log",
+        "tests/2026-11-29/ios-onboarding-workbook-preservation.log",
+        "tests/2026-11-29/ios-onboarding-xcodebuild-1795882289740.log",
+        "tests/2026-11-29/ios-onboarding-xcodebuild-1795882295554.log",
+        "tests/2026-11-29/ios-onboarding-xcodebuild-1795882387420.log",
+        "tests/2026-11-29/ios-onboarding-xcodebuild-1795882410712.log"
+      ],
+      "visuals": [
+        "visuals/2026-11-29/ios-applications-empty-english.png",
+        "visuals/2026-11-29/ios-attachments-empty-chinese.png",
+        "visuals/2026-11-29/ios-onboarding-automatic-chinese.png",
+        "visuals/2026-11-29/ios-onboarding-automatic-english.png",
+        "visuals/2026-11-29/ios-onboarding-manual-chinese.png",
+        "visuals/2026-11-29/ios-schedule-empty-chinese.png",
+        "visuals/2026-11-29/ios-onboarding-api-example.json",
+        "visuals/2026-11-29/ios-web-onboarding-round-trip.png",
+        "visuals/2026-11-29/ios-onboarding-progress-after.png",
+        "visuals/2026-11-29/ios-onboarding-progress-log.png"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/3DwUFX4EF9Neat9Wnq88P2UaxrNy"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-11-29-ios-onboarding-aff6f55.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -2757,5 +3227,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-11-27T17:28:44.272699+00:00"
+  "lastUpdatedAt": "2026-11-28T16:16:04Z"
 }

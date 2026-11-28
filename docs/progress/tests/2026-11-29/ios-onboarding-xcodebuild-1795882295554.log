@@ -1,0 +1,52 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /private/tmp/jobgenie-ios-guide-build/Build/Products/native-1795882291449.xctestrun -destination "platform=iOS Simulator,id=62A13C6B-C168-47E9-AA89-1922ED491512" -parallel-testing-enabled NO "-only-testing:JobGenieTests/OnboardingTests/testRealIOSOnboardingAPI" -resultBundlePath /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-IVYU5H/onboarding-api.xcresult
+
+2026-11-29 00:11:31.964 xcodebuild[56466:1445050] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-IVYU5H/onboarding-api.xcresult
+
+2026-11-29 00:11:31.967 xcodebuild[56466:1445050] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-11-29 00:11:32.137 xcodebuild[56466:1445050] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Test Suite 'Selected tests' started at 2026-11-29 00:11:34.774.
+Test Suite 'JobGenieTests.xctest' started at 2026-11-29 00:11:34.775.
+Test Suite 'OnboardingTests' started at 2026-11-29 00:11:34.775.
+Test Case '-[JobGenieTests.OnboardingTests testRealIOSOnboardingAPI]' started.
+2026-11-29 00:11:34.798153+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:34.798234+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:34.800554+0800 JobGenie[56469:1445403] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:34.800734+0800 JobGenie[56469:1445403] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.141603+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.141858+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.146698+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.146963+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.154949+0800 JobGenie[56469:1445403] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.155155+0800 JobGenie[56469:1445403] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.163667+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.163864+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.171326+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.171620+0800 JobGenie[56469:1445417] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.173888+0800 JobGenie[56469:1445413] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.174059+0800 JobGenie[56469:1445413] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.191581+0800 JobGenie[56469:1445413] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.191827+0800 JobGenie[56469:1445413] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.193177+0800 JobGenie[56469:1445413] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.193394+0800 JobGenie[56469:1445413] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.202991+0800 JobGenie[56469:1445419] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-11-29 00:11:35.203114+0800 JobGenie[56469:1445419] [connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[JobGenieTests.OnboardingTests testRealIOSOnboardingAPI]' passed (0.429 seconds).
+Test Suite 'OnboardingTests' passed at 2026-11-29 00:11:35.205.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.429 (0.430) seconds
+Test Suite 'JobGenieTests.xctest' passed at 2026-11-29 00:11:35.205.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.429 (0.430) seconds
+Test Suite 'Selected tests' passed at 2026-11-29 00:11:35.205.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.429 (0.431) seconds
+2026-11-29 00:11:35.494 xcodebuild[56466:1445050] [MT] IDETestOperationsObserverDebug: 3.327 elapsed -- Testing started completed.
+2026-11-29 00:11:35.494 xcodebuild[56466:1445050] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-29 00:11:35.494 xcodebuild[56466:1445050] [MT] IDETestOperationsObserverDebug: 3.327 sec, +3.327 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-IVYU5H/onboarding-api.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

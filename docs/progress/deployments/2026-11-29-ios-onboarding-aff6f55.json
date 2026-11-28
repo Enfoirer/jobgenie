@@ -1,0 +1,36 @@
+{
+  "task": "JG-033",
+  "implementationCommit": "aff6f5579b1d63f59c1a33e42605abc424c71fc1",
+  "observedAt": "2026-11-28T16:16:04Z",
+  "timezone": "Asia/Shanghai",
+  "source": "GitHub combined commit status and verified git ls-remote",
+  "verifiedRemoteMain": "aff6f5579b1d63f59c1a33e42605abc424c71fc1",
+  "statuses": [
+    {
+      "context": "Vercel",
+      "state": "success",
+      "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/3DwUFX4EF9Neat9Wnq88P2UaxrNy"
+    }
+  ],
+  "productionDataAccessed": false,
+  "productionUsersCreated": false,
+  "nativeDistribution": "Simulator and unsigned arm64 Release accepted; signed physical-device/TestFlight delivery remains pending.",
+  "initialStatuses": [
+    {
+      "context": "Vercel",
+      "state": "pending",
+      "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/3DwUFX4EF9Neat9Wnq88P2UaxrNy"
+    }
+  ],
+  "initialObservedAt": "2026-11-28 16:15:06 UTC",
+  "productionProbe": {
+    "method": "GET",
+    "url": "https://jobgenie-six.vercel.app/api/onboarding/ios",
+    "authenticated": false,
+    "status": 401,
+    "body": {
+      "error": "Not authenticated"
+    },
+    "observedAt": "2026-11-28T16:16:04Z"
+  }
+}
