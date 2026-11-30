@@ -6,6 +6,9 @@ import mongoose from 'mongoose';
 import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import User from '../lib/models/User.js';
 import Job from '../lib/models/Job.js';
+import { randomUUID } from 'node:crypto';
+import FollowUpTask from '../lib/models/FollowUpTask.js';
+import { createTask, changeTask } from '../lib/tasks/tasks.js';
 import StatusHistory from '../lib/models/StatusHistory.js';
 import PushDevice from '../lib/models/PushDevice.js';
 import PushDelivery from '../lib/models/PushDelivery.js';
@@ -27,7 +30,7 @@ const config = apnsConfig(env);
 const key = 'a'.repeat(64), token = 'b'.repeat(64);
 const body = (overrides = {}) => ({ installationKey: key, sequence: 1, token, environment: 'sandbox', locale: 'en', ...overrides });
 let replica, user, other, job, entry, identity;
-const models = [User, Job, StatusHistory, PushDevice, PushDelivery, PushWorker];
+const models = [User, Job, StatusHistory, FollowUpTask, PushDevice, PushDelivery, PushWorker];
 before(async () => {
   process.env.MONGOMS_DOWNLOAD_DIR ||= '/private/tmp/jobgenie-mongodb-binaries';
   replica = await MongoMemoryReplSet.create({ replSet: { count: 1, storageEngine: 'wiredTiger' } });
@@ -240,4 +243,26 @@ test('HTTP handlers enforce auth, origin, bounded JSON, cron secret and safe fai
   assert.equal((await handler('cron', { env: () => ({ ...env, PUSH_ENABLED: '' }) })(new Request('https://example.test/api/push/cron', { headers: { Authorization: `Bearer ${env.CRON_SECRET}` } }))).status, 503);
   const failed = await handler('register', { connect: async () => { throw new Error(token); } })(request(body()));
   assert.equal(failed.status, 503); assert.ok(!(await failed.text()).includes(token));
+});
+
+
+test('task pushes deduplicate independently and completion/rescheduling invalidate old notifications', async () => {
+  await changeHistory(user._id,job._id,entry._id,{scheduledTime:null});
+  const {task}=await createTask(user._id,{jobId:String(job._id),title:'Contact HR',dueAt:at(30),requestId:randomUUID()});
+  await register();assert.equal((await run()).sent,1);assert.equal((await run()).attempted,0);
+  const first=await PushDelivery.findOne({taskId:task._id}).lean();
+  assert.equal((await resolveNotification(identity,{installationKey:key,sequence:1,deliveryId:first._id},now)).jobId,String(job._id));
+  await changeTask(user._id,task._id,{completed:true,version:0});
+  await assert.rejects(resolveNotification(identity,{installationKey:key,sequence:1,deliveryId:first._id},now),status(409));
+  assert.equal((await run()).attempted,0);
+  await changeTask(user._id,task._id,{completed:false,version:1});assert.equal((await run()).sent,1);
+  await changeTask(user._id,task._id,{dueAt:at(40),version:2});assert.equal((await run()).sent,1);
+  await changeTask(user._id,task._id,{version:3},true);assert.equal((await run()).attempted,0);
+});
+test('two follow-up tasks retain separate push identities and foreign resolution is forbidden', async () => {
+  await changeHistory(user._id,job._id,entry._id,{scheduledTime:null});
+  for(const title of ['Contact HR','Prepare interview'])await createTask(user._id,{jobId:String(job._id),title,dueAt:at(30),requestId:randomUUID()});
+  await register();assert.equal((await run()).sent,2);assert.equal((await run()).attempted,0);
+  const delivery=await PushDelivery.findOne().lean();
+  await assert.rejects(resolveNotification({...identity,userId:String(other._id)},{installationKey:key,sequence:1,deliveryId:delivery._id},now),status(409));
 });

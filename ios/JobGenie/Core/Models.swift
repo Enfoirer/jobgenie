@@ -57,6 +57,7 @@ struct JobDraft: Encodable {
 }
 struct ScheduleEvent: Decodable, Identifiable {
     var historyId: String? = nil
+    var taskId: String? = nil
     let id: String
     let jobId: String
     let company: String
@@ -65,7 +66,7 @@ struct ScheduleEvent: Decodable, Identifiable {
     let time: Date?
     let label: String
     func bucket(at now: Date) -> ScheduleBucket { guard let time else { return .unscheduled }; return time < now ? .past : .upcoming }
-    var title: String { kind == "deadline" ? "截止时间" : "面试 / 笔试" }
+    var title: String { if kind == "task" { return "跟进任务" }; return kind == "deadline" ? "截止时间" : "面试 / 笔试" }
 }
 enum ScheduleBucket: String, CaseIterable, Identifiable {
     case upcoming, past, unscheduled

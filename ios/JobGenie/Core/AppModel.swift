@@ -50,6 +50,12 @@ final class AppModel: ObservableObject {
     var attachmentsRequest = UUID()
     let attachmentCache = AttachmentCache()
     var demoAttachmentData: [String: Data] = [:]
+    @Published var followUpTasks: [FollowUpTask] = []
+    @Published var tasksLoading = false
+    @Published var tasksLoaded = false
+    @Published var tasksBusy = false
+    @Published var tasksError: UserMessage?
+    var tasksRequest = UUID()
     let api: APIClient
     let feedback: FeedbackCoordinator
     let onboarding: OnboardingCoordinator
@@ -251,13 +257,14 @@ final class AppModel: ObservableObject {
         }
         demoReminderTimes = currentTimes
         reminders = events.compactMap { event in
-            guard settings.enabled, let time = event.time, let historyID = event.historyId,
-                  let job = jobs.first(where: { $0.id == event.jobId }), job.status != .offer, job.status != .rejected,
+            guard settings.enabled, let time = event.time, (event.historyId != nil || event.taskId != nil),
+                  let job = jobs.first(where: { $0.id == event.jobId }), (event.kind == "task" || (job.status != .offer && job.status != .rejected)),
+                  event.taskId == nil || followUpTasks.first(where: { $0.id == event.taskId })?.reminderEnabled == true,
                   now >= time.addingTimeInterval(-Double(settings.leadMinutes) * 60), now < time else { return nil }
             let revision = demoReminderRevisions[event.id, default: 0], id = "\(event.id):\(revision)"
             let saved = demoReminderStates[id]
             let status: ReminderStatus = saved?.0 == .snoozed && (saved?.1 ?? .distantPast) <= now ? .unread : saved?.0 ?? .unread
-            return ReminderItem(id: id, historyId: historyID, jobId: event.jobId, kind: event.kind, revision: revision,
+            return ReminderItem(id: id, historyId: event.historyId, taskId: event.taskId, jobId: event.jobId, kind: event.kind, revision: revision,
                                 company: event.company, position: event.position, label: event.label, time: time,
                                 dueAt: time.addingTimeInterval(-Double(settings.leadMinutes) * 60), status: status,
                                 snoozedUntil: status == .snoozed ? saved?.1 : nil, canSnooze: now.addingTimeInterval(600) < time)
@@ -483,9 +490,17 @@ final class AppModel: ObservableObject {
         }
         rebuildDemoSchedule()
     }
-    private func rebuildDemoSchedule() {
+    func resetDemoTaskReminder(_ id: String) {
+        let eventID = "\(id):task"
+        demoReminderRevisions[eventID, default: 0] += 1
+    }
+    func rebuildDemoSchedule() {
         events = jobs.flatMap { job in
             (histories[job.id] ?? []).flatMap { ScheduleEvent.project($0, job: job) }
+        }
+        events += followUpTasks.filter { $0.completedAt == nil }.compactMap { task in
+            guard let job = jobs.first(where: { $0.id == task.jobId }), job.archivedAt == nil else { return nil }
+            return ScheduleEvent(taskId: task.id, id: "\(task.id):task", jobId: task.jobId, company: job.company, position: job.position, kind: "task", time: task.dueAt, label: task.title)
         }
         rebuildDemoReminders()
     }

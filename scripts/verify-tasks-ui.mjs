@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+import FollowUpTask from '../lib/models/FollowUpTask.js';
+
+export async function verifyTasks({user,job,foreignJob,send,evaluate,wait,click,fill,base}) {
+  await send('Page.navigate',{url:`${base}/dashboard/todo`});await wait('!!document.querySelector("[data-follow-up-tasks]")','task panel');
+  await wait('!document.querySelector("[data-follow-up-tasks]").textContent.includes("Loading tasks...")','tasks loaded');
+  await click('Add task');await fill('[name=taskJob]',String(job._id));await fill('[name=taskTitle]','Contact HR');await fill('[name=taskNotes]','Ask about next steps');
+  const due=await evaluate(`(()=>{const d=new Date(Date.now()+1800000);return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,16)})()`);
+  await fill('[name=taskDue]',due);await click('Save task');
+  await wait('!!document.querySelector("[data-task-id]") && !document.querySelector("[data-task-editor]")','task saved');
+  let task=await FollowUpTask.findOne({userId:user._id,title:'Contact HR'}).lean();assert(task);
+  const row=`document.querySelector('[data-task-id="${task._id}"]')`;
+  assert.equal((await evaluate("fetch('/api/reminders').then(r=>r.json())")).reminders.filter(r=>r.taskId===String(task._id)).length,1);
+  await click('Complete task',row);await wait(`!${row}`,'complete hides open task');await fill('[name=taskFilter]','completed');await wait(`!!${row}`,'completed task visible');
+  await click('Reopen task',row);await fill('[name=taskFilter]','open');await wait(`!!${row}`,'reopen visible');
+  assert.equal((await FollowUpTask.findById(task._id)).completedAt,null);
+  const preciseAt=new Date(Date.now()+1800123).toISOString(),live=await FollowUpTask.findById(task._id);
+  assert.equal(await evaluate(`fetch('/api/tasks/${task._id}',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({version:${live.version},dueAt:${JSON.stringify(preciseAt)}})}).then(r=>r.status)`),200);
+  await click('Refresh tasks');await wait('!document.querySelector("[data-follow-up-tasks]").textContent.includes("Loading tasks...")','precision refresh');
+  const reminderRevision=(await FollowUpTask.findById(task._id)).reminderRevision;
+  await click('Edit task',row);await fill('[name=taskTitle]','Prepare interview');await click('Save task');await wait(`${row}?.textContent.includes('Prepare interview')&&!document.querySelector('[data-task-editor]')`,'edited title persisted');
+  assert.equal((await FollowUpTask.findById(task._id)).dueAt.toISOString(),preciseAt);assert.equal((await FollowUpTask.findById(task._id)).reminderRevision,reminderRevision);
+  await send('Page.reload');await wait(`${row}?.textContent.includes('Prepare interview')`,'reload persists');
+  await click('Edit task',row);
+  const version=(await FollowUpTask.findById(task._id)).version;
+  assert.equal(await evaluate(`fetch('/api/tasks/${task._id}',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({version:${version},notes:'Changed on another device'})}).then(r=>r.status)`),200);
+  await fill('[name=taskNotes]','Stale edit');await click('Save task');await wait(`!!document.querySelector('[data-follow-up-tasks] [role=alert]')`,'conflict visible');
+  assert.equal(await evaluate("document.querySelector('[name=taskNotes]').value"),'Stale edit');
+  await click('Cancel task editing');await click('Refresh tasks');await wait(`${row}?.textContent.includes('Changed on another device')`,'authoritative conflict recovery');
+  assert.equal(await evaluate(`fetch('/api/tasks?jobId=${foreignJob._id}').then(r=>r.status)`),404);
+  await click('Edit task',row);await fill('[name=taskDue]','');await click('Save task');await wait(`!document.querySelector('[data-task-editor]')&&${row}?.textContent.includes('Deadline not set')`,'cleared deadline');
+  assert.equal((await evaluate("fetch('/api/reminders').then(r=>r.json())")).reminders.filter(r=>r.taskId===String(task._id)).length,0);
+  await fill('[name=taskFilter]','unscheduled');await wait(`!!${row}`,'undated view');
+  await evaluate("window.tasksOriginalFetch=window.fetch;window.fetch=(url,options)=>String(url).startsWith('/api/tasks')&&(!options?.method||options.method==='GET')?Promise.resolve(new Response('{}',{status:503,headers:{'Content-Type':'application/json'}})):window.tasksOriginalFetch(url,options)");
+  await click('Refresh tasks');await wait(`!!document.querySelector('[data-follow-up-tasks] [role=alert]')`,'load error visible');assert(await evaluate(`!!${row}`));
+  await evaluate('window.fetch=window.tasksOriginalFetch');await click('Refresh tasks');await wait(`!document.querySelector('[data-follow-up-tasks] [role=alert]')`,'retry recovered');
+  await mkdir('/private/tmp/jobgenie-tasks-captures',{recursive:true});
+  await evaluate("document.querySelector('[data-follow-up-tasks]').scrollIntoView({block:'start'})");
+  const shot=await send('Page.captureScreenshot',{format:'png'});await writeFile('/private/tmp/jobgenie-tasks-captures/tasks-desktop.png',Buffer.from(shot.data,'base64'));
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  await wait('document.documentElement.scrollWidth <= 391','mobile no horizontal overflow');
+  const mobile=await send('Page.captureScreenshot',{format:'png'});await writeFile('/private/tmp/jobgenie-tasks-captures/tasks-mobile.png',Buffer.from(mobile.data,'base64'));
+  await click('Delete task',row);await click('Keep task',row);assert(await evaluate(`!!${row}`));
+  await click('Delete task',row);await click('Confirm delete task',row);await wait(`!${row}`,'deleted task hidden');
+  assert.ok((await FollowUpTask.findById(task._id)).deletedAt);
+  console.log('PASS actual web task create/edit/complete/reopen/clear/delete, reload, conflict draft recovery, failed-load retry, ownership and desktop/mobile layouts.');
+}

@@ -50,7 +50,7 @@ export default function RemindersPage() {
     setBusy(item.id); setActionError('');
     try {
       const response = await fetch('/api/reminders', { method: 'PATCH', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ historyId: item.historyId, kind: item.kind, revision: item.revision, action }) });
+        body: JSON.stringify({ ...(item.taskId?{taskId:item.taskId}:{historyId:item.historyId}), kind: item.kind, revision: item.revision, action }) });
       const result = await response.json();
       if (!response.ok) {
         if ([404, 409].includes(response.status)) await refresh();
@@ -64,7 +64,7 @@ export default function RemindersPage() {
   const rows = all.filter((item) => tab === 'active' ? ['unread', 'snoozed'].includes(item.status) : ['read', 'cancelled'].includes(item.status));
   return <div className="space-y-6">
     <div className="flex flex-wrap items-start justify-between gap-3">
-      <div><h1 className="text-2xl font-bold text-gray-900">Reminders</h1><p className="mt-1 text-sm text-gray-600">Interview and assessment reminders from your calendar, in your local time zone.</p></div>
+      <div><h1 className="text-2xl font-bold text-gray-900">Reminders</h1><p className="mt-1 text-sm text-gray-600">Interview, assessment and follow-up task reminders, in your local time zone.</p></div>
       <div className="flex gap-3"><Link href="/dashboard/todo" className="rounded border px-3 py-2 text-sm text-blue-700">Calendar & To-do</Link>
         <button onClick={refresh} disabled={loading || !!busy} className="rounded border px-3 py-2 text-sm disabled:opacity-50">{loading ? 'Refreshing...' : 'Refresh reminders'}</button></div>
     </div>
@@ -72,8 +72,8 @@ export default function RemindersPage() {
     {data && <Settings key={`${data.settings.enabled}:${data.settings.leadMinutes}`} settings={data.settings} refresh={refresh} />}
     <details className="rounded-lg bg-blue-50 p-4 text-sm text-blue-900">
       <summary className="cursor-pointer font-medium">Reminder timing, repeats and cancellation</summary>
-      <p className="mt-3">One reminder per appointment or deadline. Marking it read stops repeats. Snooze brings it back once after 10 minutes; you can snooze again while more than 10 minutes remain.</p>
-      <p className="mt-2">Cancel stops this occurrence only. Rescheduling cancels the old reminder and starts a new one. Clearing the time, deleting the history/application, or moving the application to Offer/Rejected stops reminders. Reopening an application resumes eligible, unhandled reminders.</p>
+      <p className="mt-3">One reminder per appointment, deadline or task occurrence. Marking it read stops repeats. Snooze brings it back once after 10 minutes; you can snooze again while more than 10 minutes remain.</p>
+      <p className="mt-2">Cancel stops this occurrence only. Rescheduling cancels the old reminder and starts a new one. Clearing the time or deleting the source/application stops reminders. Interview and assessment reminders also stop when the application moves to Offer/Rejected. Reopening an application resumes eligible, unhandled reminders. Follow-up tasks stay independent of application status. Completing/deleting a task stops its reminder; reopening or rescheduling creates a new occurrence.</p>
       <p className="mt-2">Reminders refresh every 30 seconds while the app is visible and when you return. No email or browser push is sent while the app is closed. Missing times never trigger reminders. After the appointment or deadline, check Calendar & To-do.</p>
       <p className="mt-2">Changing the lead time or switching reminders off and back on keeps read/cancelled choices. Handled items are shown only while their current reminder window is open.</p>
     </details>

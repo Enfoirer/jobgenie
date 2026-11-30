@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
+import FollowUpTasks from '@/components/FollowUpTasks';
 import EditStatusHistoryModal from '@/components/EditStatusHistoryModal';
 import { COLUMN_NAMES } from '@/lib/mockData';
 import { dayKey, monthDays, scheduleBucket } from '@/lib/schedule/events';
@@ -44,10 +45,12 @@ export default function TodoPage() {
     const refresh = () => { if (document.visibilityState === 'visible') reload(); };
     const tick = setInterval(() => { setNow(Date.now()); refresh(); }, 60000);
     window.addEventListener('focus', refresh);
+    window.addEventListener('jobgenie:schedule-changed', refresh);
     document.addEventListener('visibilitychange', refresh);
     return () => {
       pending.current?.abort(); clearInterval(tick);
       window.removeEventListener('focus', refresh);
+      window.removeEventListener('jobgenie:schedule-changed', refresh);
       document.removeEventListener('visibilitychange', refresh);
     };
   }, [reload]);
@@ -67,6 +70,7 @@ export default function TodoPage() {
   const visible = selectedDay ? byDay.get(selectedDay) || [] : events.filter((event) => scheduleBucket(event, now) === filter);
   // Nearest future events first; most recently elapsed events first.
   const rows = !selectedDay && filter === 'overdue' ? [...visible].reverse() : visible;
+  const openEvent = event => { if (event.taskId) { window.dispatchEvent(new CustomEvent('jobgenie:edit-task',{detail:event.taskId})); document.querySelector('[data-follow-up-tasks]')?.scrollIntoView({block:'start'}); } else setEditing(event); };
   const changeMonth = (offset) => { setMonth(new Date(month.getFullYear(), month.getMonth() + offset, 1, 12)); setSelectedDay(null); };
 
   return (
@@ -74,7 +78,7 @@ export default function TodoPage() {
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Calendar & To-do</h1>
-          <p className="mt-1 text-sm text-gray-600">Interview appointments and assessment deadlines, including applications that have moved to Offer or Rejected.</p>
+          <p className="mt-1 text-sm text-gray-600">Interviews, assessment deadlines and your follow-up tasks in one calendar.</p>
           {now && <p className="mt-1 text-xs text-gray-500">All times in {Intl.DateTimeFormat().resolvedOptions().timeZone}. Missing dates stay in Needs a time.</p>}
         </div>
         <div className="flex gap-3">
@@ -82,6 +86,7 @@ export default function TodoPage() {
           <button onClick={reload} disabled={loading} className="rounded border px-3 py-2 text-sm disabled:opacity-50">{loading ? 'Refreshing...' : 'Refresh'}</button>
         </div>
       </div>
+      <FollowUpTasks />
       {error && <p role="alert" className="rounded bg-red-50 p-3 text-sm text-red-700">{error} Previously loaded items may be out of date.</p>}
       {!loading && !error && events.length === 0 && <section aria-labelledby="schedule-empty-title" data-empty-state="schedule" className="rounded-lg border bg-white p-6 sm:p-8">
         <h2 id="schedule-empty-title" className="text-xl font-semibold text-gray-900">Add your first interview or deadline</h2>
@@ -120,7 +125,7 @@ export default function TodoPage() {
                 {date.getDate()}<span className="ml-1 text-[10px] text-gray-500 sm:hidden">{items.length > 0 ? `(${items.length})` : ''}</span>
               </button>
               <div className="min-h-4 space-y-1 sm:min-h-16">
-                {items.slice(0, 2).map((event) => <button key={event.id} onClick={() => setEditing(event)}
+                {items.slice(0, 2).map((event) => <button key={event.id} onClick={() => openEvent(event)}
                   title={`${event.company} · ${event.label} · ${timeLabel(event.time)}`} aria-label={`${event.company}, ${event.label}, ${timeLabel(event.time)}`}
                   className={`hidden w-full truncate rounded p-1 text-left text-xs sm:block ${event.kind === 'deadline' ? 'bg-amber-50 text-amber-900' : 'bg-blue-50 text-blue-800'}`}>
                   {new Date(event.time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} {event.company}
@@ -137,7 +142,7 @@ export default function TodoPage() {
           {selectedDay && <button onClick={() => setSelectedDay(null)} className="text-sm text-blue-700">Clear day filter</button>}
         </div>
         <p className="mt-1 text-xs text-gray-500">Overdue / past means the time has passed; it does not indicate whether an interview or assessment was completed. Both times on one history entry appear separately.</p>
-        <p className="mt-1 text-xs text-gray-500">Editing updates the shared history entry. Deleting it removes all of its calendar items.</p>
+        <p className="mt-1 text-xs text-gray-500">Edit interviews and assessments through their history entries. Follow-up tasks have separate editing and completion controls.</p>
         {loading && events.length === 0 ? <p className="py-6 text-sm text-gray-500">Loading schedule...</p> : rows.length === 0 ?
           <p className="py-6 text-sm text-gray-500">{error ? 'Schedule unavailable. Use Refresh to retry.' : selectedDay ? 'No scheduled events on this day.' : filter === 'unscheduled' ? 'No events need a time.' : filter === 'upcoming' ? 'No upcoming events.' : 'No past events.'}</p> :
           <ul className="mt-4 divide-y">
@@ -149,7 +154,7 @@ export default function TodoPage() {
                 <p className="mt-1 text-xs text-gray-500">Application: {COLUMN_NAMES[event.applicationStatus]}{event.location && ` · ${event.location}`}</p>
                 {event.history.notes && <p className="mt-2 whitespace-pre-wrap text-sm text-gray-600">{event.history.notes}</p>}
               </div>
-              <button onClick={() => setEditing(event)} className="rounded border px-3 py-2 text-sm text-blue-700">Edit / delete</button>
+              <button onClick={() => openEvent(event)} className="rounded border px-3 py-2 text-sm text-blue-700">{event.taskId?'Edit task':'Edit / delete'}</button>
             </li>)}
           </ul>}
       </section>}

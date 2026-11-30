@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
-export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding }) {
+export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks }) {
   const profile = await mkdtemp(join(tmpdir(), 'jobgenie-native-web-'));
   let chrome, socket;
   const pending = new Map();
@@ -55,6 +55,20 @@ export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHisto
     await send('Page.navigate', { url: `${base}/login` });
     await wait(`(() => { const f=document.querySelector('form'); return f && Object.keys(f).some(k => k.startsWith('__reactProps') && typeof f[k].onSubmit === 'function'); })()`, 'login hydration');
     await fill('#email', 'ios-acceptance@example.test'); await fill('#password', 'ios-local-test-password'); await click('Sign in');
+    if (tasks) {
+      await wait(`location.pathname === '/dashboard/jobs'`,'credential login completed');
+      await send('Page.navigate',{url:`${base}/dashboard/todo`});
+      const row=`document.querySelector('[data-task-id="${tasks.id}"]')`;
+      await wait(`${row}?.textContent.includes('Native follow-up')`,'native task visible on web');
+      assert.equal(await evaluate(`fetch('/api/tasks?jobId=${foreignJobID}').then(r=>r.status)`),404);
+      const before=await evaluate(`fetch('/api/tasks').then(r=>r.json())`);
+      const task=before.tasks.find(t=>t._id===tasks.id);assert.equal(task.dueAt,null);assert.equal(task.completedAt,null);
+      assert.equal(await evaluate(`fetch('/api/tasks/${tasks.id}',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({version:${task.version},title:'Web changed follow-up',dueAt:new Date(Date.now()+1800000).toISOString()})}).then(r=>r.status)`),200);
+      await send('Page.reload');await wait(`${row}?.textContent.includes('Web changed follow-up')`,'web task edit survives reload');
+      await evaluate(`${row}.scrollIntoView({block:'center'})`);
+      const screenshot=await send('Page.captureScreenshot',{format:'png'});await writeFile(join(work,'web-task-round-trip.png'),Buffer.from(screenshot.data,'base64'));
+      console.log('PASS native-created task appears on web, web edit persists and foreign application access is rejected.');return;
+    }
     if (onboarding) {
       const card = `document.querySelector('[data-rfd-draggable-id="${jobID}"]')`;
       await wait(`!!${card}`, 'native onboarding-created application on web');

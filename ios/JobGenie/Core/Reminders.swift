@@ -21,7 +21,8 @@ enum ReminderFilter: String, CaseIterable, Identifiable {
 }
 struct ReminderItem: Decodable, Identifiable, Equatable {
     let id: String
-    let historyId: String
+    let historyId: String?
+    var taskId: String? = nil
     let jobId: String
     let kind: String
     let revision: Int
@@ -43,7 +44,8 @@ struct RemindersResponse: Decodable {
     let serverTime: Date
 }
 struct ReminderActionBody: Encodable {
-    let historyId: String
+    let historyId: String?
+    var taskId: String? = nil
     let kind: String
     let revision: Int
     let action: ReminderAction
@@ -51,7 +53,7 @@ struct ReminderActionBody: Encodable {
 extension APIClient {
     func actOnReminder(_ item: ReminderItem, action: ReminderAction) async throws {
         struct Result: Decodable { let success: Bool }
-        let body = ReminderActionBody(historyId: item.historyId, kind: item.kind, revision: item.revision, action: action)
+        let body = ReminderActionBody(historyId: item.historyId, taskId: item.taskId, kind: item.kind, revision: item.revision, action: action)
         let data = try await send("api/reminders", method: "PATCH", body: JSONEncoder().encode(body))
         guard try JSONDecoder().decode(Result.self, from: data).success else { throw APIError.invalidResponse }
     }

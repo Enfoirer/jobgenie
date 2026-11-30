@@ -47,6 +47,7 @@ struct RemindersView: View {
                             }.accessibilityIdentifier("reminder.detail.\(item.id)")
                             Label(LocalizedStringKey(item.title), systemImage: item.kind == "deadline" ? "hourglass" : "video")
                                 .font(.subheadline)
+                            if item.kind == "task" { Text(verbatim: item.label) }
                             Text(item.time, format: .dateTime.year().month().day().hour().minute())
                             Text(LocalizedStringKey(item.statusTitle)).font(.caption).foregroundStyle(.secondary)
                             if let time = item.snoozedUntil {

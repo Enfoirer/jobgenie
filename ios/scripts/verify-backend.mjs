@@ -12,6 +12,8 @@ import mongoose from 'mongoose';
 import bcrypt from 'bcrypt';
 import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import UploadedFile from '../../lib/models/UploadedFile.js';
+import FollowUpTask from '../../lib/models/FollowUpTask.js';
+import { listReminders } from '../../lib/reminders/reminders.js';
 import User from '../../lib/models/User.js';
 import Job from '../../lib/models/Job.js';
 import JobDocument from '../../lib/models/JobDocument.js';
@@ -83,7 +85,23 @@ def visit(node):
 visit(data)
 with open(sys.argv[2],'wb') as f: plistlib.dump(data,f)
 `, join(products, files[0]), runFile, base]);
-  if (process.argv.includes('--onboarding-only')) {
+  if (process.argv.includes('--tasks-only')) {
+    await FollowUpTask.init();
+    const {job:nativeJob}=await createJob(user._id,{company:'Native Task Application',position:'Engineer'});
+    const before=await StatusHistory.find({userId:user._id}).lean();
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/FollowUpUITests/testRealTaskLifecycleAndRelaunch','-resultBundlePath',join(work,'tasks-native.xcresult')]);
+    const task=await FollowUpTask.findOne({userId:user._id});assert.equal(task.title,'Native follow-up');assert.equal(task.completedAt,null);assert.equal(task.dueAt,null);
+    assert.equal(await FollowUpTask.countDocuments({userId:user._id}),1);
+    await verifyHistoryWeb({base,jobID:String(nativeJob._id),foreignJobID:String(foreignJob._id),work,tasks:{id:String(task._id)}});
+    assert.equal((await listReminders(user._id)).reminders.filter(r=>r.taskId===String(task._id)).length,1);
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/FollowUpUITests/testWebTaskEditAndNativeDelete','-resultBundlePath',join(work,'tasks-web-to-native.xcresult')]);
+    assert.ok((await FollowUpTask.findById(task._id)).deletedAt);
+    assert.equal((await listReminders(user._id)).reminders.filter(r=>r.taskId===String(task._id)).length,0);
+    assert.deepEqual(await StatusHistory.find({userId:user._id}).lean(),before);
+    assert.equal((await Job.findById(nativeJob._id)).status,'applied');
+    await writeFile(join(work,'tasks-api-example.json'),JSON.stringify({environment:'isolated native, NextAuth/MongoDB and Chrome',nativeCreateRelaunchCompleteReopenClear:true,webReadAndEdit:true,nativeReadAndDelete:true,taskCountAfterDuplicateChecks:1,applicationStatusUnchanged:true,historyUnchanged:true,foreignApplicationRejected:true,reminderActiveAfterWebReschedule:true,reminderRemovedAfterNativeDelete:true},null,2));
+    console.log('PASS native task lifecycle, restart, completion/reopen, cleared deadline, global and application entries, native/web round trip, delete and reminder cleanup.');
+  } else if (process.argv.includes('--onboarding-only')) {
     const webFinished = new Date('2026-11-20T12:00:00Z');
     await User.updateOne({ _id:user._id },{$set:{webOnboarding:{outcome:'completed',finishedAt:webFinished}}});
     const second = await User.create({email:'ios-guide-second@example.test',password:await bcrypt.hash('ios-local-test-password',4)});

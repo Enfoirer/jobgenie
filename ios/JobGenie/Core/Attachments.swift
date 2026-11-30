@@ -67,6 +67,7 @@ extension APIClient {
 }
 extension AppModel {
     func resetResources() {
+        resetTasks()
         analytics = nil; analyticsRequest = UUID(); attachments = []; attachmentsRequest = UUID()
         attachmentNotice = nil; attachmentBusy = false; demoAttachmentData = [:]; attachmentCache.clear()
     }

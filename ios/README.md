@@ -157,3 +157,7 @@ Automatic invitations require seven days since first observed iOS use, three act
 ## Native onboarding and empty-page actions
 
 The optional Chinese/English three-step guide, Account → Help replay entry, account-scoped retry queue and application/schedule/attachment empty-page actions are documented in [iOS onboarding acceptance](../docs/ios-onboarding-acceptance.md). Web and native guide choices are stored independently. Run `node ios/scripts/verify-backend.mjs --onboarding-only` after the production web build to exercise isolated native/API/browser round trips.
+
+## Follow-up tasks
+
+Create, edit, complete, reopen and delete application-linked tasks from Schedule or application detail. Deadlines share calendar and reminder rules with the web, while task completion leaves application status/history unchanged. See [follow-up task acceptance](../docs/follow-up-tasks-acceptance.md). Run `node ios/scripts/verify-backend.mjs --tasks-only` for isolated native/web acceptance.
