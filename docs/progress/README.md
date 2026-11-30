@@ -1,6 +1,6 @@
 # Project progress and development evidence
 
-Updated: 2026-11-29 (Asia/Shanghai).
+Updated: 2026-12-01 (Asia/Shanghai).
 
 [Project progress and Gantt chart](project-progress.xlsx) is the single maintained workbook, with **Progress Gantt** and **Update Log** sheets. This is the original workbook translated and renamed in place, not a second tracker. Task IDs, historical dates, results and source references are retained. The language conversion is recorded separately. The iOS app continues to support Chinese and English.
 
@@ -84,3 +84,7 @@ The JG-024 implementation Vercel check was subsequently observed as **success**.
 ## iOS onboarding and empty-page actions
 
 [JG-033](records/2026-11-29-JG-033.md) adds the bilingual three-step guide, Account help replay and application/schedule/attachment actions. Native and web guide choices are independent; retryable writes and account isolation preserve first outcomes. The full backend suite passed 371 tests; final native units passed 118 with four environment skips. The isolated API case and two simulator UI cases passed with a Chrome round trip. Existing web onboarding, production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 33 scoped milestones. The implementation Vercel check reported success and the anonymous production route returned 401. Signed physical-device/TestFlight acceptance remains pending. See the [deployment observation](deployments/2026-11-29-ios-onboarding-aff6f55.json).
+
+## Follow-up tasks across web and iOS
+
+[JG-034](records/2026-12-01-JG-034.md) adds application-linked tasks with notes, optional deadlines, completion/reopening and deletion. Web and bilingual iOS share task records, calendar projection and occurrence-based reminders. Creation retry identities, stale-version conflicts and account ownership protect data; application status/history remain unchanged. All 385 backend cases and 127 native units passed, with four native environment skips. Real browser and two simulator UI cases passed, including cross-client edits and reminder cleanup. Production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 34 scoped milestones. The implementation Vercel check reported success and the anonymous production task route returned 401. Signed physical-device/TestFlight and real APNs prerequisites remain pending. See the [implementation deployment observation](deployments/2026-12-01-tasks-345b026.json).

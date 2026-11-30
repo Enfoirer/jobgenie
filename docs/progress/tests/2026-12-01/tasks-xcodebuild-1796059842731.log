@@ -1,0 +1,149 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /private/tmp/jobgenie-tasks-build/Build/Products/native-1796059721502.xctestrun -destination "platform=iOS Simulator,id=62A13C6B-C168-47E9-AA89-1922ED491512" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/FollowUpUITests/testWebTaskEditAndNativeDelete" -resultBundlePath /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-wZLKOY/tasks-web-to-native.xcresult
+
+2026-12-01 01:30:01.774 xcodebuild[12153:4609668] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-wZLKOY/tasks-web-to-native.xcresult
+
+2026-12-01 01:30:01.777 xcodebuild[12153:4609668] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:30:01.952 xcodebuild[12153:4609668] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:30:02.557 xcodebuild[12153:4609668] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:30:02.701 xcodebuild[12153:4609668] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:30:11.838285+0800 JobGenieUITests-Runner[12394:4611816] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-01 01:30:14.090.
+Test Suite 'JobGenieUITests.xctest' started at 2026-12-01 01:30:14.090.
+Test Suite 'FollowUpUITests' started at 2026-12-01 01:30:14.090.
+Test Case '-[JobGenieUITests.FollowUpUITests testWebTaskEditAndNativeDelete]' started.
+    t =     0.00s Start Test at 2026-12-01 01:30:14.091
+    t =     0.09s Set Up
+    t =     0.09s Open com.enfoirer.jobgenie
+    t =     0.09s     Launch com.enfoirer.jobgenie
+    t =     2.59s         Setting up automation session
+    t =     3.21s         Wait for com.enfoirer.jobgenie to idle
+    t =     4.34s Waiting 5.0s for "login.email" TextField to exist
+    t =     5.40s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     5.40s         Checking existence of `"login.email" TextField`
+    t =     5.46s Tap "login.email" TextField
+    t =     5.46s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.46s     Find the "login.email" TextField
+    t =     5.48s     Check for interrupting elements affecting "login.email" TextField
+    t =     5.50s     Synthesize event
+    t =     5.90s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.16s Type 'ios-acceptance@exa...' into "login.email" TextField
+    t =     6.16s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.71s     Find the "login.email" TextField
+    t =     6.75s     Check for interrupting elements affecting "login.email" TextField
+    t =     6.77s     Synthesize event
+    t =     7.42s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.43s Tap "login.password" SecureTextField
+    t =     7.43s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.43s     Find the "login.password" SecureTextField
+    t =     7.46s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     7.48s     Synthesize event
+    t =     7.77s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.13s Type 'ios-local-test-pas...' into "login.password" SecureTextField
+    t =     8.13s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.14s     Find the "login.password" SecureTextField
+    t =     8.16s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     8.19s     Synthesize event
+    t =     8.77s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.77s Tap "login.submit" Button
+    t =     8.77s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.77s     Find the "login.submit" Button
+    t =     8.80s     Check for interrupting elements affecting "login.submit" Button
+    t =     8.82s     Synthesize event
+    t =     8.83s         Scroll element to visible
+    t =     8.83s         Find the "login.submit" Button
+    t =     8.87s         Computed hit point {201, 375.83333333333331} after scrolling to visible
+    t =     9.15s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.04s Waiting 20.0s for "jobs.add" Button to exist
+    t =    11.09s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =    11.09s         Checking existence of `"jobs.add" Button`
+    t =    11.17s Tap Button (First Match)
+    t =    11.17s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.17s     Find the Button (First Match)
+    t =    11.22s     Check for interrupting elements affecting "job.6b0db249bc745bcff7c7c3d3" Button
+    t =    11.25s     Synthesize event
+    t =    11.54s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.36s Checking existence of `"job.tasks" Button`
+    t =    12.43s Find the "job.tasks" Button
+    t =    12.48s Tap "job.tasks" Button
+    t =    12.48s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.49s     Find the "job.tasks" Button
+    t =    12.53s     Check for interrupting elements affecting "job.tasks" Button
+    t =    12.57s     Synthesize event
+    t =    12.86s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.42s Waiting 10.0s for "tasks.add" Button to exist
+    t =    14.47s     Checking `Expect predicate `existsNoRetry == 1` for object "tasks.add" Button`
+    t =    14.47s         Checking existence of `"tasks.add" Button`
+    t =    14.54s Waiting 15.0s for "Web changed follow-up" StaticText to exist
+    t =    15.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Web changed follow-up" StaticText`
+    t =    15.59s         Checking existence of `"Web changed follow-up" StaticText`
+    t =    15.62s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    15.72s Added attachment named 'Web task update in App'
+    t =    15.72s Checking existence of `Button (First Match)`
+    t =    15.77s Find the Button (First Match)
+    t =    15.83s Tap "task.delete.6b0db26af3b43fed73688440" Button
+    t =    15.83s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.83s     Find the "task.delete.6b0db26af3b43fed73688440" Button
+    t =    15.89s     Check for interrupting elements affecting "task.delete.6b0db26af3b43fed73688440" Button
+    t =    15.92s     Synthesize event
+    t =    16.21s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.62s Tap "Confirm delete task" Button
+    t =    16.62s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.62s     Find the "Confirm delete task" Button
+    t =    16.68s     Check for interrupting elements affecting "Confirm delete task" Button
+    t =    16.72s     Synthesize event
+    t =    17.01s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.38s Waiting 15.0s for "tasks.empty" StaticText to exist
+    t =    18.45s     Checking `Expect predicate `existsNoRetry == 1` for object "tasks.empty" StaticText`
+    t =    18.45s         Checking existence of `"tasks.empty" StaticText`
+    t =    18.50s Tap "Account" Button
+    t =    18.50s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.50s     Find the "Account" Button
+    t =    18.52s     Check for interrupting elements affecting "person.crop.circle" Button
+    t =    18.55s     Synthesize event
+    t =    18.84s     Wait for com.enfoirer.jobgenie to idle
+    t =    20.17s Checking existence of `"account.signout" Button`
+    t =    20.24s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    20.24s     Wait for com.enfoirer.jobgenie to idle
+    t =    20.24s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    20.27s     Check for interrupting elements affecting "JobGenie" Application
+    t =    20.30s     Synthesize event
+    t =    20.71s     Wait for com.enfoirer.jobgenie to idle
+    t =    22.22s Checking existence of `"account.signout" Button`
+    t =    22.28s Find the "account.signout" Button
+    t =    22.32s Tap "account.signout" Button
+    t =    22.32s     Wait for com.enfoirer.jobgenie to idle
+    t =    22.32s     Find the "account.signout" Button
+    t =    22.36s     Check for interrupting elements affecting "account.signout" Button
+    t =    22.39s     Synthesize event
+    t =    22.68s     Wait for com.enfoirer.jobgenie to idle
+    t =    23.04s Tap "Confirm sign out" Button
+    t =    23.04s     Wait for com.enfoirer.jobgenie to idle
+    t =    23.05s     Find the "Confirm sign out" Button
+    t =    23.10s     Check for interrupting elements affecting "Confirm sign out" Button
+    t =    23.14s     Synthesize event
+    t =    23.43s     Wait for com.enfoirer.jobgenie to idle
+    t =    23.78s Waiting 15.0s for "login.submit" Button to exist
+    t =    24.86s     Checking `Expect predicate `existsNoRetry == 1` for object "login.submit" Button`
+    t =    24.86s         Checking existence of `"login.submit" Button`
+    t =    24.91s Tear Down
+Test Case '-[JobGenieUITests.FollowUpUITests testWebTaskEditAndNativeDelete]' passed (25.194 seconds).
+Test Suite 'FollowUpUITests' passed at 2026-12-01 01:30:39.285.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.194 (25.195) seconds
+Test Suite 'JobGenieUITests.xctest' passed at 2026-12-01 01:30:39.285.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.194 (25.195) seconds
+Test Suite 'Selected tests' passed at 2026-12-01 01:30:39.286.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.194 (25.196) seconds
+2026-12-01 01:30:39.614 xcodebuild[12153:4609668] [MT] IDETestOperationsObserverDebug: 37.634 elapsed -- Testing started completed.
+2026-12-01 01:30:39.614 xcodebuild[12153:4609668] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-01 01:30:39.614 xcodebuild[12153:4609668] [MT] IDETestOperationsObserverDebug: 37.634 sec, +37.634 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-wZLKOY/tasks-web-to-native.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

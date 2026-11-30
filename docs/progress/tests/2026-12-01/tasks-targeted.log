@@ -1,0 +1,71 @@
+(node:5364) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/reminders.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ legacy preferences default to enabled with a one-hour lead time (2448.910292ms)
+✔ reminders open at the lead-time boundary and expire at the scheduled instant (54.548166ms)
+✔ missing, expired and far-future times do not become reminders (81.064417ms)
+✔ an appointment and assessment deadline have independent stable reminders (61.657917ms)
+✔ repeated and concurrent reads never create delivery rows or duplicate reminders (63.768792ms)
+✔ read survives fresh reads, repeat requests and preference changes without becoming unread (110.479542ms)
+✔ snooze returns once after 10 minutes, and retrying it does not extend the delay (102.665ms)
+✔ snooze is rejected when it would reach or exceed the appointment (57.853625ms)
+✔ cancel is persistent and stale read/snooze cannot reactivate it (109.86825ms)
+✔ reschedule cancels old actions and A-to-B-to-A creates a genuinely new occurrence (120.880458ms)
+✔ notes and equivalent timestamps preserve read state; moving one field does not reset the other (102.230625ms)
+✔ clearing a time removes its reminder and rejects stale actions (82.104334ms)
+✔ deleted history and application cannot leave an orphan reminder (86.584375ms)
+✔ Offer/Rejected stops reminders while preserving the calendar and reopening respects handled state (93.579667ms)
+✔ expired and disabled reminders reject actions even from a previously open tab (66.865666ms)
+✔ lead settings persist, widen/narrow the window, and reject invalid/protected input (92.902584ms)
+✔ reminder actions validate all fields and cannot write hidden state through history editing (46.084084ms)
+✔ another user cannot see or act on a reminder, including mismatched parent ownership (85.039792ms)
+✔ concurrent read/snooze cannot re-open a handled reminder (80.756458ms)
+✔ concurrent reschedule and old read preserve the new occurrence as unread (85.315875ms)
+✔ failed reminder write rolls back and can be retried without changing job/history ordering (49.2775ms)
+✔ reminder API adapter rejects unauthenticated access before DB work and malformed JSON (35.318375ms)
+(node:5365) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/schedule.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ schedule uses appointment and deadline, never received or status-event dates (2432.000833ms)
+✔ interview with no time is unscheduled even when history.date is present (49.188417ms)
+✔ assessment requires its deadline and does not invent an interview (46.501ms)
+✔ assessment appointment without deadline retains a separate missing-deadline task (56.904166ms)
+✔ old email assessment with no stage uses preserved provenance; manual stage can correct it (63.193042ms)
+✔ applied/offer/rejected history without a schedule is absent (82.438375ms)
+✔ terminal applications and history-only emails retain their appointments (90.223083ms)
+✔ edits move schedules between days and queues without changing status-event ordering (97.527292ms)
+✔ stale AI needsScheduling flags do not hide filled or cleared schedules (82.134125ms)
+✔ deleting one history removes both of its schedule items without deleting another round (88.493833ms)
+✔ application edits refresh event labels and application deletion removes schedule (90.933042ms)
+✔ query excludes other users, orphaned histories and mismatched application ownership (79.193667ms)
+✔ repeated schedule reads have stable IDs, ordering and no database writes (76.797791ms)
+✔ exact-time boundary moves from upcoming to elapsed without relying on a server day (50.64025ms)
+✔ calendar keys respect local midnight and daylight-saving boundaries (79.076875ms)
+✔ invalid legacy times remain unscheduled rather than becoming invalid calendar dates (35.903334ms)
+✔ schedule route adapter authenticates before reading any schedule data (54.061333ms)
+(node:5366) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/tasks.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ task creation, metadata edits, completion and reopening preserve application/history (2506.738834ms)
+✔ concurrent duplicate creation requests return one task and tombstones prevent recreation (125.435958ms)
+✔ foreign records, task reassignment and protected fields are rejected (71.338042ms)
+✔ invalid dates, blank titles, huge notes, booleans and request identities are rejected (43.033125ms)
+✔ optimistic versions reject concurrent edits and stale deletion (65.189333ms)
+✔ undated and completed tasks project correctly in the shared calendar (67.657042ms)
+✔ read, snooze and cancellation reuse reminder rules without duplicates (94.342375ms)
+✔ rescheduling A-B-A invalidates handled reminders and stale task actions (112.045542ms)
+✔ completion, deletion, clearing and opt-out stop alerts; reopening creates a fresh occurrence (164.29625ms)
+✔ archiving pauses tasks and reminders; deleting the application removes its tasks (90.485541ms)
+✔ explicit tasks remain active at Offer/Rejected; deadline and global settings govern alerts (89.382542ms)
+✔ task APIs authenticate before connecting and bound JSON, origin, method and rate (65.183292ms)
+ℹ tests 51
+ℹ suites 0
+ℹ pass 51
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4703.508042

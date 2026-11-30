@@ -1,0 +1,12 @@
+{
+  "environment": "isolated native, NextAuth/MongoDB and Chrome",
+  "nativeCreateRelaunchCompleteReopenClear": true,
+  "webReadAndEdit": true,
+  "nativeReadAndDelete": true,
+  "taskCountAfterDuplicateChecks": 1,
+  "applicationStatusUnchanged": true,
+  "historyUnchanged": true,
+  "foreignApplicationRejected": true,
+  "reminderActiveAfterWebReschedule": true,
+  "reminderRemovedAfterNativeDelete": true
+}

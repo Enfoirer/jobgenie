@@ -2238,6 +2238,365 @@
       "sha256": "9d7f5b139d7a4a8a8ddf3ca300240d6d4103a3d7f028f223e69c9de8b1cc5fb4",
       "redactions": [],
       "association": "Actual JG-033 checks collected November 29, with original run timestamps retained. Local accounts and application data are synthetic."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-targeted.log",
+      "outcome": "passed",
+      "description": "51 task, schedule and reminder cases passed",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:20:40.625565+00:00",
+      "originalSha256": "1d587e5b841b6f5af95a108f987e4fd0bf63e57c4504afc98963e43667defce3",
+      "sha256": "d8acdde07ccc2ee869bc5baf47eaa46035cca8397e9e3a02a96e63bad547aad6",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-backend.log",
+      "outcome": "passed",
+      "description": "385 full backend cases passed, including two new task APNs worker cases",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:22:18.089867+00:00",
+      "originalSha256": "c04b7f9886a5d2904418c913e791193abc1fafc667df149822a3240f72786c47",
+      "sha256": "c908028e4c9d1a185df056586d2e45ccddba461ae8af825346eb01835da00440",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-native-build.log",
+      "outcome": "failed",
+      "description": "Initial native compile required explicit unwrapping in history-only reminder test fixtures after history IDs became optional",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:21:10.812987+00:00",
+      "originalSha256": "4623b769fdc9c0e55dd6940a60d7a2cc5655bfa6d6ae2d1851c9679267f9960e",
+      "sha256": "6eea8617ba71e0f6a28b60897f4d6498d5117ebf0f0b41e4d29a036d561bb4e1",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-native-tests-final.log",
+      "outcome": "passed",
+      "description": "131 native unit cases executed: 127 passed and four environment skips",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:27:39.970120+00:00",
+      "originalSha256": "60451783dc1b4b75ef0174c0e4a69d0ab16f4d5e0c2a2f7ca3ae6daba83ae5bd",
+      "sha256": "a95ee4189a649cb943ad8283f520a649d158c785a4ccbff717c56fd092bf441d",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-native-acceptance.log",
+      "outcome": "failed",
+      "description": "Native lifecycle UI passed; the browser round trip navigated before asynchronous login completed",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:26:32.986578+00:00",
+      "originalSha256": "c2c1d6ed6eb65cb6098446852f5a16a6023526243689bfe363996db9185b32a2",
+      "sha256": "fea09185ac06beb43403a002fadda944ec5dd69258c2d7857e012de946add29a",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-native-acceptance-final.log",
+      "outcome": "passed",
+      "description": "Both real-backend native UI cases and the browser round trip passed after waiting for login",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:30:42.736171+00:00",
+      "originalSha256": "6b04001432fe689fb16f0f2f963e6ea2c8d7aef7239912d1206c40d63fd54935",
+      "sha256": "06a6fec6b001cef917e11b9bbfaac9431985c457571699d244b75fbfbcf1e94b",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-browser.log",
+      "outcome": "passed",
+      "description": "Initial actual task browser lifecycle, recovery and desktop/mobile acceptance",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:23:23.771610+00:00",
+      "originalSha256": "5174851858e1cdc6bd018bca27846cce6aac7c74a3e96a1eaa685ee53f052137",
+      "sha256": "ca6ef2b741905e2eb1ea1a965f68fab951029709164593a11a02fc713cccabb4",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-browser-final.log",
+      "outcome": "passed",
+      "description": "Added exact deadline precision and reminder-identity acceptance",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:28:38.225430+00:00",
+      "originalSha256": "d0a0c0dba5b6e21c44974809d9a87acd894925bdb316d1db6454207efd99d88f",
+      "sha256": "cd445dfa90287e16a229fa7992785eecc97314b1c08281d7ec0c6192b798cbf0",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-browser-verified.log",
+      "outcome": "passed",
+      "description": "Final production-build browser lifecycle/precision/conflict/recovery/mobile acceptance",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:33:32.519296+00:00",
+      "originalSha256": "fb18382f04237e04c95b95092f298ddb80c17df3ef9062348bb246c9289725e2",
+      "sha256": "9878ae708cefed199d6c87954849c3b119bcb74097a304a94b05f1c6cce27e44",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-web-build-verified.log",
+      "outcome": "passed",
+      "description": "Final production Next.js build with task APIs and UI",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:32:53.348796+00:00",
+      "originalSha256": "2202b7b9550dc1e0ed8050cc7e1b8622e12f3156fefa5d256a5644369546402b",
+      "sha256": "2202b7b9550dc1e0ed8050cc7e1b8622e12f3156fefa5d256a5644369546402b",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-release-final.log",
+      "outcome": "passed",
+      "description": "Final unsigned arm64 iPhone Release build",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:28:56.926031+00:00",
+      "originalSha256": "3e05735b49e13e3ce7c50db69235b2646473e42e9527b793f3e1f9ce9031dc27",
+      "sha256": "6847e8c5c0231963dce02fadffafce7a5248afcfd7f9a6bc78831f9ff77cc48a",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-lint-verified-final.log",
+      "outcome": "passed",
+      "description": "Final JavaScript and JSX ESLint with no diagnostics",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:32:42.099111+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-workbook.log",
+      "outcome": "passed",
+      "description": "Original workbook historical-row and recalculation checks",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:34:54.196803+00:00",
+      "originalSha256": "6786e2cb196a7313a8458064c282955337276d01cf41f797cbc7964e674c8796",
+      "sha256": "6d6bff8f50e4cb2d8d0140e93be2d2893e3eba3f417c11ab3a0c890f6103fdbd",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-workbook-preservation.log",
+      "outcome": "passed",
+      "description": "Saved workbook prior cell/formula and native-feature preservation",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:35:38.270837+00:00",
+      "originalSha256": "18c940403bc74a80efd434a46e3e80d4df7358bd39844efa9866650ad902d88c",
+      "sha256": "18c940403bc74a80efd434a46e3e80d4df7358bd39844efa9866650ad902d88c",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-xcodebuild-1796059719823.log",
+      "outcome": "passed",
+      "description": "Final isolated simulator build or UI acceptance output",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:28:39.824215+00:00",
+      "originalSha256": "cc0ff0d4cf6555e022d1dab2d4fbad7f0161f31983675b8da15bfb47c90fd136",
+      "sha256": "d01a42c548892f658a2cb7282dce235f7e8a0317b87d82621c59d2fb0038b507",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-xcodebuild-1796059799764.log",
+      "outcome": "passed",
+      "description": "Final isolated simulator build or UI acceptance output",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:29:59.765291+00:00",
+      "originalSha256": "8e5b4046589f2a9cf5ebed8e4f30b9ff4c7d276578a92d4d9b350e11967f4ebc",
+      "sha256": "8e5b4046589f2a9cf5ebed8e4f30b9ff4c7d276578a92d4d9b350e11967f4ebc",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "test_log",
+      "file": "tests/2026-12-01/tasks-xcodebuild-1796059842731.log",
+      "outcome": "passed",
+      "description": "Final isolated simulator build or UI acceptance output",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:30:42.731576+00:00",
+      "originalSha256": "a4101926a784773acef9a6a5a0d1916f0a9e458c9ce205e97ad85178e4ed3306",
+      "sha256": "a4101926a784773acef9a6a5a0d1916f0a9e458c9ce205e97ad85178e4ed3306",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/ios-native-task-english.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser/iPhone task view with disposable data",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:29:17.516000+00:00",
+      "originalSha256": "bd855e4be70b3c10b1ca4018bc1c474f2f730aac9d9dda3904f309b9ba53f92e",
+      "sha256": "bd855e4be70b3c10b1ca4018bc1c474f2f730aac9d9dda3904f309b9ba53f92e",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/ios-web-task-update-in-app.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser/iPhone task view with disposable data",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:30:29.813000+00:00",
+      "originalSha256": "3dd697481d1fdb42f581cf00a42a22eefd69d519ee8d7880224d9220ee25a7bb",
+      "sha256": "3dd697481d1fdb42f581cf00a42a22eefd69d519ee8d7880224d9220ee25a7bb",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/tasks-desktop.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser/iPhone task view with disposable data",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:33:32.299220+00:00",
+      "originalSha256": "9a396c0509a1bd48a6228cf60f5705873cfbd832fbed636bf13498dfe31aa162",
+      "sha256": "9a396c0509a1bd48a6228cf60f5705873cfbd832fbed636bf13498dfe31aa162",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/tasks-mobile.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser/iPhone task view with disposable data",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:33:32.361671+00:00",
+      "originalSha256": "44ea1f5f688a11a716f5feee645d104d0b1cd81bcac7833f405efae1488c049b",
+      "sha256": "44ea1f5f688a11a716f5feee645d104d0b1cd81bcac7833f405efae1488c049b",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/web-task-round-trip.png",
+      "outcome": "passed",
+      "description": "Actual native/web task round trip with status/history and reminder assertions",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:30:01.132498+00:00",
+      "originalSha256": "8f89d62e9b1a1619e6feb84ffe9f4f3d93f9185447d37966c22779146fd37423",
+      "sha256": "8f89d62e9b1a1619e6feb84ffe9f4f3d93f9185447d37966c22779146fd37423",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "api_example",
+      "file": "visuals/2026-12-01/tasks-api-example.json",
+      "outcome": "passed",
+      "description": "Actual native/web task round trip with status/history and reminder assertions",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:30:42.735988+00:00",
+      "originalSha256": "014e30f867def63c9ba455eb3ac97ad3c2da8a61984182f9146d631729e02e8f",
+      "sha256": "014e30f867def63c9ba455eb3ac97ad3c2da8a61984182f9146d631729e02e8f",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/tasks-progress-after.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-034 delivery/update row",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:34:53.827318+00:00",
+      "originalSha256": "42ee5a89f5740b6bec39c98af313a7e433ac23bc8d40890edf3dd9e83bc2baf2",
+      "sha256": "42ee5a89f5740b6bec39c98af313a7e433ac23bc8d40890edf3dd9e83bc2baf2",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-034",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-01/tasks-progress-log.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-034 delivery/update row",
+      "collectedAt": "2026-11-30T17:35:59.128903+00:00",
+      "observedSourceMtime": "2026-11-30T17:34:53.895253+00:00",
+      "originalSha256": "e2ece028aa88b6e91449c81f9e28cef1a93de516b167e976af3e0d3ea0314360",
+      "sha256": "e2ece028aa88b6e91449c81f9e28cef1a93de516b167e976af3e0d3ea0314360",
+      "redactions": [],
+      "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
     }
   ],
   "records": [
@@ -3218,6 +3577,57 @@
         }
       ],
       "deploymentObservation": "deployments/2026-11-29-ios-onboarding-aff6f55.json"
+    },
+    {
+      "id": "JG-034",
+      "title": "Follow-up tasks across web and iOS",
+      "scope": "Application-linked tasks with deadlines, completion/reopening, shared calendar and versioned reminders on both clients.",
+      "tests": "385 backend tests and 127 native units passed; four environment skips. Actual browser and two real-backend simulator UI cases passed, including native/web round trips, precision, conflicts, recovery and ownership. Production/unsigned Release builds, lint and workbook checks passed.",
+      "boundary": "Refresh-based synchronization. Existing Apple/APNs configuration, scheduler and signed physical-device/TestFlight acceptance remain outstanding; APNs task delivery was exercised only with fake transport.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/345b026704641c107cb568f11b91d925ec7f5e36",
+      "commitSha": "345b026704641c107cb568f11b91d925ec7f5e36",
+      "commitAt": "2026-12-01T01:34:40+08:00",
+      "document": "https://github.com/Enfoirer/jobgenie/blob/345b026704641c107cb568f11b91d925ec7f5e36/docs/follow-up-tasks-acceptance.md",
+      "sourceDocumentExistsAtCommit": true,
+      "preparedAt": "2026-11-30T17:35:59.128903+00:00",
+      "record": "records/2026-12-01-JG-034.md",
+      "rawLogs": [
+        "tests/2026-12-01/tasks-targeted.log",
+        "tests/2026-12-01/tasks-backend.log",
+        "tests/2026-12-01/tasks-native-build.log",
+        "tests/2026-12-01/tasks-native-tests-final.log",
+        "tests/2026-12-01/tasks-native-acceptance.log",
+        "tests/2026-12-01/tasks-native-acceptance-final.log",
+        "tests/2026-12-01/tasks-browser.log",
+        "tests/2026-12-01/tasks-browser-final.log",
+        "tests/2026-12-01/tasks-browser-verified.log",
+        "tests/2026-12-01/tasks-web-build-verified.log",
+        "tests/2026-12-01/tasks-release-final.log",
+        "tests/2026-12-01/tasks-lint-verified-final.log",
+        "tests/2026-12-01/tasks-workbook.log",
+        "tests/2026-12-01/tasks-workbook-preservation.log",
+        "tests/2026-12-01/tasks-xcodebuild-1796059719823.log",
+        "tests/2026-12-01/tasks-xcodebuild-1796059799764.log",
+        "tests/2026-12-01/tasks-xcodebuild-1796059842731.log"
+      ],
+      "visuals": [
+        "visuals/2026-12-01/ios-native-task-english.png",
+        "visuals/2026-12-01/ios-web-task-update-in-app.png",
+        "visuals/2026-12-01/tasks-desktop.png",
+        "visuals/2026-12-01/tasks-mobile.png",
+        "visuals/2026-12-01/web-task-round-trip.png",
+        "visuals/2026-12-01/tasks-api-example.json",
+        "visuals/2026-12-01/tasks-progress-after.png",
+        "visuals/2026-12-01/tasks-progress-log.png"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/8kxrmniXEfVgZRrcVBJbs2urEzVk"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-12-01-tasks-345b026.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -3227,5 +3637,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-11-28T16:16:04Z"
+  "lastUpdatedAt": "2026-11-30T17:35:59.128903+00:00"
 }

@@ -1,0 +1,326 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /private/tmp/jobgenie-tasks-build/Build/Products/native-1796059721502.xctestrun -destination "platform=iOS Simulator,id=62A13C6B-C168-47E9-AA89-1922ED491512" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/FollowUpUITests/testRealTaskLifecycleAndRelaunch" -resultBundlePath /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-wZLKOY/tasks-native.xcresult
+
+2026-12-01 01:28:42.013 xcodebuild[11221:4603425] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-wZLKOY/tasks-native.xcresult
+
+2026-12-01 01:28:42.016 xcodebuild[11221:4603425] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:28:42.201 xcodebuild[11221:4603425] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:28:42.794 xcodebuild[11221:4603425] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:28:42.943 xcodebuild[11221:4603425] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-01 01:28:52.507533+0800 JobGenieUITests-Runner[11472:4605544] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-01 01:28:54.941.
+Test Suite 'JobGenieUITests.xctest' started at 2026-12-01 01:28:54.941.
+Test Suite 'FollowUpUITests' started at 2026-12-01 01:28:54.941.
+Test Case '-[JobGenieUITests.FollowUpUITests testRealTaskLifecycleAndRelaunch]' started.
+    t =     0.00s Start Test at 2026-12-01 01:28:54.942
+    t =     0.11s Set Up
+    t =     0.12s Open com.enfoirer.jobgenie
+    t =     0.12s     Launch com.enfoirer.jobgenie
+    t =     0.95s         Setting up automation session
+    t =     1.52s         Wait for com.enfoirer.jobgenie to idle
+    t =     2.66s Waiting 5.0s for "login.email" TextField to exist
+    t =     3.73s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     3.73s         Checking existence of `"login.email" TextField`
+    t =     3.81s Tap "login.email" TextField
+    t =     3.81s     Wait for com.enfoirer.jobgenie to idle
+    t =     3.81s     Find the "login.email" TextField
+    t =     3.83s     Check for interrupting elements affecting "login.email" TextField
+    t =     3.84s     Synthesize event
+    t =     4.24s     Wait for com.enfoirer.jobgenie to idle
+    t =     4.55s Type 'ios-acceptance@exa...' into "login.email" TextField
+    t =     4.55s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.11s     Find the "login.email" TextField
+    t =     5.15s     Check for interrupting elements affecting "login.email" TextField
+    t =     5.17s     Synthesize event
+    t =     5.82s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.82s Tap "login.password" SecureTextField
+    t =     5.82s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.83s     Find the "login.password" SecureTextField
+    t =     5.86s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     5.89s     Synthesize event
+    t =     6.18s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.53s Type 'ios-local-test-pas...' into "login.password" SecureTextField
+    t =     6.53s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.53s     Find the "login.password" SecureTextField
+    t =     6.57s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     6.60s     Synthesize event
+    t =     7.18s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.18s Tap "login.submit" Button
+    t =     7.18s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.19s     Find the "login.submit" Button
+    t =     7.21s     Check for interrupting elements affecting "login.submit" Button
+    t =     7.24s     Synthesize event
+    t =     7.24s         Scroll element to visible
+    t =     7.25s         Find the "login.submit" Button
+    t =     7.28s         Computed hit point {201, 375.83333333333331} after scrolling to visible
+    t =     7.56s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.07s Waiting 20.0s for "jobs.add" Button to exist
+    t =     9.13s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =     9.13s         Checking existence of `"jobs.add" Button`
+    t =     9.19s Tap Button (First Match)
+    t =     9.19s     Wait for com.enfoirer.jobgenie to idle
+    t =     9.20s     Find the Button (First Match)
+    t =     9.27s     Check for interrupting elements affecting "job.6b0db249bc745bcff7c7c3d3" Button
+    t =     9.30s     Synthesize event
+    t =     9.59s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.45s Checking existence of `"job.tasks" Button`
+    t =    10.51s Find the "job.tasks" Button
+    t =    10.56s Tap "job.tasks" Button
+    t =    10.56s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.56s     Find the "job.tasks" Button
+    t =    10.61s     Check for interrupting elements affecting "job.tasks" Button
+    t =    10.65s     Synthesize event
+    t =    10.93s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.52s Waiting 10.0s for "tasks.add" Button to exist
+    t =    12.58s     Checking `Expect predicate `existsNoRetry == 1` for object "tasks.add" Button`
+    t =    12.58s         Checking existence of `"tasks.add" Button`
+    t =    12.63s Tap "tasks.add" Button
+    t =    12.63s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.63s     Find the "tasks.add" Button
+    t =    12.66s     Check for interrupting elements affecting "tasks.add" Button
+    t =    12.68s     Synthesize event
+    t =    12.98s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.80s Waiting 10.0s for "taskEditor.title" TextField to exist
+    t =    14.86s     Checking `Expect predicate `existsNoRetry == 1` for object "taskEditor.title" TextField`
+    t =    14.86s         Checking existence of `"taskEditor.title" TextField`
+    t =    14.94s Tap "taskEditor.title" TextField
+    t =    14.94s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.94s     Find the "taskEditor.title" TextField
+    t =    14.99s     Check for interrupting elements affecting "taskEditor.title" TextField
+    t =    15.03s     Synthesize event
+    t =    15.32s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.60s Type 'Native follow-up' into "taskEditor.title" TextField
+    t =    15.60s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.60s     Find the "taskEditor.title" TextField
+    t =    15.65s     Check for interrupting elements affecting "taskEditor.title" TextField
+    t =    15.70s     Synthesize event
+    t =    16.17s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.17s Tap "taskEditor.notes" TextField
+    t =    16.17s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.17s     Find the "taskEditor.notes" TextField
+    t =    16.23s     Check for interrupting elements affecting "taskEditor.notes" TextField
+    t =    16.28s     Synthesize event
+    t =    16.57s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.57s Type 'Ask about next ste...' into "taskEditor.notes" TextField
+    t =    16.57s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.57s     Find the "taskEditor.notes" TextField
+    t =    16.62s     Check for interrupting elements affecting "taskEditor.notes" TextField
+    t =    16.67s     Synthesize event
+    t =    17.20s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.20s Checking existence of `"taskEditor.hasTime" Switch`
+    t =    17.25s Find the "taskEditor.hasTime" Switch
+    t =    17.31s Tap "taskEditor.hasTime" Switch[0.93, 0.50]
+    t =    17.31s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.32s     Find the "taskEditor.hasTime" Switch
+    t =    17.37s     Check for interrupting elements affecting "taskEditor.hasTime" Switch
+    t =    17.42s     Synthesize event
+    t =    17.42s         Find the "taskEditor.hasTime" Switch
+    t =    17.47s         Find the "taskEditor.hasTime" Switch
+    t =    17.52s         Find the "taskEditor.hasTime" Switch
+    t =    17.85s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.15s Tap "taskEditor.save" Button
+    t =    19.15s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.16s     Find the "taskEditor.save" Button
+    t =    19.24s     Check for interrupting elements affecting "taskEditor.save" Button
+    t =    19.28s     Synthesize event
+    t =    19.58s     Wait for com.enfoirer.jobgenie to idle
+    t =    20.26s Waiting 20.0s for "taskEditor.save" Button to not exist
+    t =    21.33s     Checking `Expect predicate `existsNoRetry == 0` for object "taskEditor.save" Button`
+    t =    21.33s         Checking existence of `"taskEditor.save" Button`
+    t =    21.38s Waiting 10.0s for "Native follow-up" StaticText to exist
+    t =    22.42s     Checking `Expect predicate `existsNoRetry == 1` for object "Native follow-up" StaticText`
+    t =    22.42s         Checking existence of `"Native follow-up" StaticText`
+    t =    22.47s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    22.57s Added attachment named 'Native task English'
+    t =    22.58s Terminate com.enfoirer.jobgenie:11539
+    t =    23.67s Open com.enfoirer.jobgenie
+    t =    23.67s     Launch com.enfoirer.jobgenie
+    t =    23.89s         Setting up automation session
+    t =    24.46s         Wait for com.enfoirer.jobgenie to idle
+    t =    25.60s Waiting 20.0s for "jobs.add" Button to exist
+    t =    26.67s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =    26.67s         Checking existence of `"jobs.add" Button`
+    t =    26.79s Tap Button (First Match)
+    t =    26.79s     Wait for com.enfoirer.jobgenie to idle
+    t =    26.79s     Find the Button (First Match)
+    t =    26.84s     Check for interrupting elements affecting "job.6b0db249bc745bcff7c7c3d3" Button
+    t =    26.87s     Synthesize event
+    t =    27.16s     Wait for com.enfoirer.jobgenie to idle
+    t =    27.99s Checking existence of `"job.tasks" Button`
+    t =    28.07s Find the "job.tasks" Button
+    t =    28.12s Tap "job.tasks" Button
+    t =    28.12s     Wait for com.enfoirer.jobgenie to idle
+    t =    28.12s     Find the "job.tasks" Button
+    t =    28.16s     Check for interrupting elements affecting "job.tasks" Button
+    t =    28.20s     Synthesize event
+    t =    28.49s     Wait for com.enfoirer.jobgenie to idle
+    t =    29.07s Waiting 10.0s for "tasks.add" Button to exist
+    t =    30.14s     Checking `Expect predicate `existsNoRetry == 1` for object "tasks.add" Button`
+    t =    30.14s         Checking existence of `"tasks.add" Button`
+    t =    30.20s Waiting 10.0s for "Native follow-up" StaticText to exist
+    t =    31.26s     Checking `Expect predicate `existsNoRetry == 1` for object "Native follow-up" StaticText`
+    t =    31.26s         Checking existence of `"Native follow-up" StaticText`
+    t =    31.32s Checking existence of `Button (First Match)`
+    t =    31.37s Find the Button (First Match)
+    t =    31.43s Tap "task.complete.6b0db26af3b43fed73688440" Button
+    t =    31.43s     Wait for com.enfoirer.jobgenie to idle
+    t =    31.43s     Find the "task.complete.6b0db26af3b43fed73688440" Button
+    t =    31.49s     Check for interrupting elements affecting "task.complete.6b0db26af3b43fed73688440" Button
+    t =    31.52s     Synthesize event
+    t =    31.81s     Wait for com.enfoirer.jobgenie to idle
+    t =    32.06s Waiting 15.0s for "tasks.empty" StaticText to exist
+    t =    33.14s     Checking `Expect predicate `existsNoRetry == 1` for object "tasks.empty" StaticText`
+    t =    33.14s         Checking existence of `"tasks.empty" StaticText`
+    t =    33.19s Tap "tasks.filter" Button
+    t =    33.19s     Wait for com.enfoirer.jobgenie to idle
+    t =    33.19s     Find the "tasks.filter" Button
+    t =    33.22s     Check for interrupting elements affecting "tasks.filter" Button
+    t =    33.24s     Synthesize event
+    t =    33.53s     Wait for com.enfoirer.jobgenie to idle
+    t =    34.41s Tap "Completed tasks" Button
+    t =    34.41s     Wait for com.enfoirer.jobgenie to idle
+    t =    34.41s     Find the "Completed tasks" Button
+    t =    34.46s     Check for interrupting elements affecting "Completed tasks" Button
+    t =    34.49s     Synthesize event
+    t =    34.78s     Wait for com.enfoirer.jobgenie to idle
+    t =    35.61s Waiting 10.0s for "Native follow-up" StaticText to exist
+    t =    36.66s     Checking `Expect predicate `existsNoRetry == 1` for object "Native follow-up" StaticText`
+    t =    36.66s         Checking existence of `"Native follow-up" StaticText`
+    t =    36.72s Checking existence of `"task.complete.6b0db26af3b43fed73688440" Button`
+    t =    36.78s Find the "task.complete.6b0db26af3b43fed73688440" Button
+    t =    36.84s Tap "task.complete.6b0db26af3b43fed73688440" Button
+    t =    36.84s     Wait for com.enfoirer.jobgenie to idle
+    t =    36.84s     Find the "task.complete.6b0db26af3b43fed73688440" Button
+    t =    36.90s     Check for interrupting elements affecting "task.complete.6b0db26af3b43fed73688440" Button
+    t =    36.93s     Synthesize event
+    t =    37.22s     Wait for com.enfoirer.jobgenie to idle
+    t =    37.48s Tap "tasks.filter" Button
+    t =    37.48s     Wait for com.enfoirer.jobgenie to idle
+    t =    37.49s     Find the "tasks.filter" Button
+    t =    37.53s     Check for interrupting elements affecting "tasks.filter" Button
+    t =    37.55s     Synthesize event
+    t =    37.84s     Wait for com.enfoirer.jobgenie to idle
+    t =    38.71s Tap "Open tasks" Button
+    t =    38.71s     Wait for com.enfoirer.jobgenie to idle
+    t =    38.71s     Find the "Open tasks" Button
+    t =    38.75s     Check for interrupting elements affecting "Open tasks" Button
+    t =    38.78s     Synthesize event
+    t =    39.07s     Wait for com.enfoirer.jobgenie to idle
+    t =    39.90s Waiting 10.0s for "Native follow-up" StaticText to exist
+    t =    40.96s     Checking `Expect predicate `existsNoRetry == 1` for object "Native follow-up" StaticText`
+    t =    40.96s         Checking existence of `"Native follow-up" StaticText`
+    t =    41.00s Checking existence of `Button (First Match)`
+    t =    41.05s Find the Button (First Match)
+    t =    41.11s Tap "task.edit.6b0db26af3b43fed73688440" Button
+    t =    41.11s     Wait for com.enfoirer.jobgenie to idle
+    t =    41.11s     Find the "task.edit.6b0db26af3b43fed73688440" Button
+    t =    41.17s     Check for interrupting elements affecting "task.edit.6b0db26af3b43fed73688440" Button
+    t =    41.20s     Synthesize event
+    t =    41.48s     Wait for com.enfoirer.jobgenie to idle
+    t =    42.07s Waiting 10.0s for "taskEditor.save" Button to exist
+    t =    43.12s     Checking `Expect predicate `existsNoRetry == 1` for object "taskEditor.save" Button`
+    t =    43.12s         Checking existence of `"taskEditor.save" Button`
+    t =    43.22s Checking existence of `"taskEditor.hasTime" Switch`
+    t =    43.26s Find the "taskEditor.hasTime" Switch
+    t =    43.32s Tap "taskEditor.hasTime" Switch[0.93, 0.50]
+    t =    43.32s     Wait for com.enfoirer.jobgenie to idle
+    t =    43.32s     Find the "taskEditor.hasTime" Switch
+    t =    43.37s     Check for interrupting elements affecting "taskEditor.hasTime" Switch
+    t =    43.41s     Synthesize event
+    t =    43.41s         Find the "taskEditor.hasTime" Switch
+    t =    43.46s         Find the "taskEditor.hasTime" Switch
+    t =    43.51s         Find the "taskEditor.hasTime" Switch
+    t =    43.85s     Wait for com.enfoirer.jobgenie to idle
+    t =    45.15s Tap "taskEditor.save" Button
+    t =    45.15s     Wait for com.enfoirer.jobgenie to idle
+    t =    45.16s     Find the "taskEditor.save" Button
+    t =    45.23s     Check for interrupting elements affecting "taskEditor.save" Button
+    t =    45.28s     Synthesize event
+    t =    45.57s     Wait for com.enfoirer.jobgenie to idle
+    t =    46.22s Waiting 20.0s for "taskEditor.save" Button to not exist
+    t =    47.25s     Checking `Expect predicate `existsNoRetry == 0` for object "taskEditor.save" Button`
+    t =    47.25s         Checking existence of `"taskEditor.save" Button`
+    t =    47.31s Checking existence of `"Needs a deadline" StaticText`
+    t =    47.34s Tap "Schedule" Button
+    t =    47.34s     Wait for com.enfoirer.jobgenie to idle
+    t =    47.34s     Find the "Schedule" Button
+    t =    47.37s     Check for interrupting elements affecting "Schedule" Button
+    t =    47.40s     Synthesize event
+    t =    47.68s     Wait for com.enfoirer.jobgenie to idle
+    t =    48.67s Checking existence of `"tasks.open" Button`
+    t =    48.73s Find the "tasks.open" Button
+    t =    48.76s Tap "tasks.open" Button
+    t =    48.76s     Wait for com.enfoirer.jobgenie to idle
+    t =    48.76s     Find the "tasks.open" Button
+    t =    48.78s     Check for interrupting elements affecting "tasks.open" Button
+    t =    48.81s     Synthesize event
+    t =    49.10s     Wait for com.enfoirer.jobgenie to idle
+    t =    49.85s Waiting 10.0s for "Native follow-up" StaticText to exist
+    t =    50.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Native follow-up" StaticText`
+    t =    50.93s         Checking existence of `"Native follow-up" StaticText`
+    t =    50.99s Tap "tasks.add" Button
+    t =    50.99s     Wait for com.enfoirer.jobgenie to idle
+    t =    50.99s     Find the "tasks.add" Button
+    t =    51.03s     Check for interrupting elements affecting "tasks.add" Button
+    t =    51.06s     Synthesize event
+    t =    51.35s     Wait for com.enfoirer.jobgenie to idle
+    t =    52.19s Waiting 10.0s for "taskEditor.job" Button to exist
+    t =    53.23s     Checking `Expect predicate `existsNoRetry == 1` for object "taskEditor.job" Button`
+    t =    53.23s         Checking existence of `"taskEditor.job" Button`
+    t =    53.32s Tap "Cancel" Button
+    t =    53.32s     Wait for com.enfoirer.jobgenie to idle
+    t =    53.33s     Find the "Cancel" Button
+    t =    53.37s     Check for interrupting elements affecting "Cancel" Button
+    t =    53.42s     Synthesize event
+    t =    53.71s     Wait for com.enfoirer.jobgenie to idle
+    t =    54.47s Tap "Account" Button
+    t =    54.47s     Wait for com.enfoirer.jobgenie to idle
+    t =    54.47s     Find the "Account" Button
+    t =    54.51s     Check for interrupting elements affecting "Account" Button
+    t =    54.54s     Synthesize event
+    t =    54.83s     Wait for com.enfoirer.jobgenie to idle
+    t =    56.29s Checking existence of `"account.signout" Button`
+    t =    56.36s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    56.36s     Wait for com.enfoirer.jobgenie to idle
+    t =    56.36s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    56.38s     Check for interrupting elements affecting "JobGenie" Application
+    t =    56.41s     Synthesize event
+    t =    56.83s     Wait for com.enfoirer.jobgenie to idle
+    t =    58.35s Checking existence of `"account.signout" Button`
+    t =    58.41s Find the "account.signout" Button
+    t =    58.46s Tap "account.signout" Button
+    t =    58.46s     Wait for com.enfoirer.jobgenie to idle
+    t =    58.46s     Find the "account.signout" Button
+    t =    58.49s     Check for interrupting elements affecting "account.signout" Button
+    t =    58.52s     Synthesize event
+    t =    58.81s     Wait for com.enfoirer.jobgenie to idle
+    t =    59.23s Tap "Confirm sign out" Button
+    t =    59.23s     Wait for com.enfoirer.jobgenie to idle
+    t =    59.23s     Find the "Confirm sign out" Button
+    t =    59.29s     Check for interrupting elements affecting "Confirm sign out" Button
+    t =    59.33s     Synthesize event
+    t =    59.62s     Wait for com.enfoirer.jobgenie to idle
+    t =    59.97s Waiting 15.0s for "login.submit" Button to exist
+    t =    61.01s     Checking `Expect predicate `existsNoRetry == 1` for object "login.submit" Button`
+    t =    61.01s         Checking existence of `"login.submit" Button`
+    t =    61.06s Tear Down
+Test Case '-[JobGenieUITests.FollowUpUITests testRealTaskLifecycleAndRelaunch]' passed (61.380 seconds).
+Test Suite 'FollowUpUITests' passed at 2026-12-01 01:29:56.321.
+	 Executed 1 test, with 0 failures (0 unexpected) in 61.380 (61.380) seconds
+Test Suite 'JobGenieUITests.xctest' passed at 2026-12-01 01:29:56.322.
+	 Executed 1 test, with 0 failures (0 unexpected) in 61.380 (61.381) seconds
+Test Suite 'Selected tests' passed at 2026-12-01 01:29:56.322.
+	 Executed 1 test, with 0 failures (0 unexpected) in 61.380 (61.381) seconds
+2026-12-01 01:29:56.636 xcodebuild[11221:4603425] [MT] IDETestOperationsObserverDebug: 74.406 elapsed -- Testing started completed.
+2026-12-01 01:29:56.636 xcodebuild[11221:4603425] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-01 01:29:56.636 xcodebuild[11221:4603425] [MT] IDETestOperationsObserverDebug: 74.406 sec, +74.406 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-wZLKOY/tasks-native.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

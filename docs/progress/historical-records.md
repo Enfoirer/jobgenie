@@ -62,3 +62,5 @@ The [deployment responses](deployments/2026-11-04-observed-statuses.json) retain
 [JG-032 Web getting-started replay](records/2026-11-28-JG-032.md) adds account-safe manual guide viewing from navigation on 2026-11-28. The original workbook contains 32 scoped milestones.
 
 [JG-033 iOS onboarding and empty-page actions](records/2026-11-29-JG-033.md) records the bilingual native guide, manual replay and routed empty pages delivered on November 29, 2026. The original workbook contains 33 scoped milestones.
+
+[JG-034 Follow-up tasks across web and iOS](records/2026-12-01-JG-034.md) records independent application-linked tasks, shared deadlines/reminders and cross-client acceptance on December 1, 2026. The original workbook contains 34 scoped milestones.

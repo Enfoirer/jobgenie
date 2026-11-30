@@ -1,0 +1,3 @@
+PASS xl/worksheets/sheet1.xml prior cells/formulas, panes, merges, hyperlinks and conditional rules retained.
+PASS xl/worksheets/sheet2.xml prior cells/formulas, panes, merges, hyperlinks and conditional rules retained.
+PASS saved workbook contains JG-034, its December 1 date bar, status validation and 34 completed/total milestones.
