@@ -148,8 +148,8 @@ final class APIClient {
     private func decode<T: Decodable>(_ type: T.Type, _ data: Data) throws -> T {
         do { return try JSONDecoder.jobGenie.decode(type, from: data) } catch { throw APIError.invalidResponse }
     }
-    func send(_ path: String, method: String = "GET", body: Data? = nil, contentType: String = "application/json", query: [URLQueryItem] = [], binary: Bool = false) async throws -> Data {
-        guard !path.contains(".."), !path.contains("://"), !path.hasPrefix("/"),
+    func send(_ path: String, method: String = "GET", body: Data? = nil, contentType: String = "application/json", query: [URLQueryItem] = [], binary: Bool = false, csv: Bool = false) async throws -> Data {
+        guard !(csv && binary), !path.contains(".."), !path.contains("://"), !path.hasPrefix("/"),
               baseURL.scheme == "https" || ["127.0.0.1", "localhost"].contains(baseURL.host ?? "") else { throw APIError.configuration }
         var components = URLComponents(url: baseURL.appendingPathComponent(path), resolvingAgainstBaseURL: false)!
         if !query.isEmpty { components.queryItems = query }
@@ -157,7 +157,7 @@ final class APIClient {
         var request = URLRequest(url: url)
         request.httpMethod = method; request.httpBody = body
         request.setValue("ios", forHTTPHeaderField: "X-JobGenie-Platform")
-        request.setValue(binary ? "application/octet-stream" : "application/json", forHTTPHeaderField: "Accept")
+        request.setValue(csv ? "text/csv" : binary ? "application/octet-stream" : "application/json", forHTTPHeaderField: "Accept")
         request.setValue(baseURL.absoluteString, forHTTPHeaderField: "Origin")
         if body != nil { request.setValue(contentType, forHTTPHeaderField: "Content-Type") }
         let current = generation
@@ -185,11 +185,11 @@ final class APIClient {
             throw APIError.server
         }
         let receivedType = http.value(forHTTPHeaderField: "Content-Type")?.lowercased().split(separator: ";").first.map(String.init)
-        guard receivedType == (binary ? "application/octet-stream" : "application/json") else {
+        guard receivedType == (csv ? "text/csv" : binary ? "application/octet-stream" : "application/json") else {
             if let reference = await reportDiagnostic(kind: "invalid_response", path: path, method: method), current == generation { onDiagnostic?(reference); throw APIError.tracked(reference) }
             throw APIError.invalidResponse
         }
-        if binary && data.count > AttachmentPolicy.maxBytes { throw APIError.fileTooLarge }
+        if (binary || csv) && data.count > AttachmentPolicy.maxBytes { throw APIError.fileTooLarge }
         // A session GET may rotate the encrypted cookie without extending its lifetime.
         try saveSession()
         return data
@@ -207,7 +207,7 @@ final class APIClient {
         guard diagnosticsEnabled, !path.hasPrefix("api/monitoring/") else { return nil }
         // Only known route segments leave this process. No URL query, user ID,
         // request/response body, cookie, error text or credential is sent.
-        let allowed = Set(["api", "jobs", "status-history", "documents", "uploads", "download", "mail", "accounts", "status", "pending", "bulk", "schedule", "reminders", "settings", "stats", "feedback", "push", "register", "revoke", "resolve", "oauth", "google", "outlook", "native", "start", "finish", "cancel"])
+        let allowed = Set(["api", "exports", "jobs", "status-history", "documents", "uploads", "download", "mail", "accounts", "status", "pending", "bulk", "schedule", "reminders", "settings", "stats", "feedback", "push", "register", "revoke", "resolve", "oauth", "google", "outlook", "native", "start", "finish", "cancel"])
         let parts = path.split(separator: "/").map(String.init)
         var safe: [String] = []
         for part in parts {

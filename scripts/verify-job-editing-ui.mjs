@@ -15,6 +15,7 @@ import User from '../lib/models/User.js';
 import Job from '../lib/models/Job.js';
 import StatusHistory from '../lib/models/StatusHistory.js';
 import { createJob, addHistory } from '../lib/jobs/jobMutations.js';
+import { verifyExports } from './verify-exports-ui.mjs';
 import { verifyTasks } from './verify-tasks-ui.mjs';
 import { verifySchedule } from './verify-schedule-ui.mjs';
 import { verifyReminders } from './verify-reminders-ui.mjs';
@@ -153,7 +154,10 @@ try {
   await wait(`!!${card}`, 'authenticated board');
   console.log('PASS: real credential login and board load.');
 
-  if (process.argv.includes('--tasks-only')) {
+  if (process.argv.includes('--exports-only')) {
+    await verifyExports({user,job,foreignJob,send,evaluate,wait,click,fill,base});
+    assert.deepEqual(exceptions,[]);
+  } else if (process.argv.includes('--tasks-only')) {
     await verifyTasks({user,job,foreignJob,send,evaluate,wait,click,fill,base});
     assert.deepEqual(exceptions,[]);
   } else if (process.argv.includes('--guide-replay-only')) {

@@ -13,6 +13,10 @@ import bcrypt from 'bcrypt';
 import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import UploadedFile from '../../lib/models/UploadedFile.js';
 import FollowUpTask from '../../lib/models/FollowUpTask.js';
+import { exportData } from '../../lib/exports/exportData.js';
+import { readCSV } from '../../tests/fixtures/csv.mjs';
+import { archiveJob } from '../../lib/jobs/jobMutations.js';
+import { createTask, changeTask } from '../../lib/tasks/tasks.js';
 import { listReminders } from '../../lib/reminders/reminders.js';
 import User from '../../lib/models/User.js';
 import Job from '../../lib/models/Job.js';
@@ -24,6 +28,7 @@ import PendingItem from '../../lib/models/PendingItem.js';
 import FeedbackProfile from '../../lib/models/FeedbackProfile.js';
 import ProductFeedback from '../../lib/models/ProductFeedback.js';
 import { createJob, addHistory } from '../../lib/jobs/jobMutations.js';
+import { verifySavedExports } from './verify-saved-exports.mjs';
 import { verifyHistoryWeb } from './verify-history-web.mjs';
 
 const device = process.env.IOS_SIMULATOR_ID;
@@ -85,7 +90,25 @@ def visit(node):
 visit(data)
 with open(sys.argv[2],'wb') as f: plistlib.dump(data,f)
 `, join(products, files[0]), runFile, base]);
-  if (process.argv.includes('--tasks-only')) {
+  if (process.argv.includes('--exports-only')) {
+    await FollowUpTask.init();
+    const {job:nativeJob}=await createJob(user._id,{company:'Native Export Fixture 中文',position:'=1+1',notes:'Comma, "quote"\r\nNative notes',dateApplied:'2026-12-03T16:00:00.123Z'});
+    const {job:archivedJob}=await createJob(user._id,{company:'Archived export fixture',position:'Engineer'});await archiveJob(user._id,archivedJob._id,true);
+    const {task}=await createTask(user._id,{jobId:String(nativeJob._id),title:'@SUM(1)',notes:'Native export task',requestId:'12345678-1234-4123-8123-123456789abc'});await changeTask(user._id,task._id,{completed:true,version:0});
+    const before=await Promise.all([Job,StatusHistory,FollowUpTask].map(model=>model.find({userId:user._id}).sort({_id:1}).lean()));
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/DataExportUITests/testRealCSVSaveScopeCancelAndLanguages','-resultBundlePath',join(work,'exports-native.xcresult')]);
+    await verifyHistoryWeb({base,jobID:String(nativeJob._id),foreignJobID:String(foreignJob._id),work,exports:true});
+    await verifySavedExports(work,device);
+    const counts={};
+    for(const kind of ['applications','history','tasks']) {
+      const canonical=await exportData(user._id,{kind,timeZone:'UTC',jobId:null});const bytes=await readFile(join(work,`web-native-${kind}.csv`));
+      assert.deepEqual(bytes,canonical.data);const rows=readCSV(bytes);counts[kind]=rows.length-1;
+      assert.equal(bytes.toString().includes('Private Other User'),false);
+    }
+    assert.deepEqual(await Promise.all([Job,StatusHistory,FollowUpTask].map(model=>model.find({userId:user._id}).sort({_id:1}).lean())),before);
+    await writeFile(join(work,'native-export-example.json'),JSON.stringify({environment:'isolated NextAuth, MongoDB, iPhone and Chrome',rowCounts:counts,allCSVKindsSavedToLocalFiles:true,scopeUTCAndCancel:true,englishAndChineseUI:true,nativeAndWebUseIdenticalCSV:true,exportsDoNotMutateBusinessRecords:true,foreignScopeRejected:true},null,2));
+    console.log('PASS native CSV save for all datasets, scoped UTC export, cancel, bilingual UI and byte-identical web/server results with unchanged business records.');
+  } else if (process.argv.includes('--tasks-only')) {
     await FollowUpTask.init();
     const {job:nativeJob}=await createJob(user._id,{company:'Native Task Application',position:'Engineer'});
     const before=await StatusHistory.find({userId:user._id}).lean();

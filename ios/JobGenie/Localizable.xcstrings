@@ -7407,6 +7407,268 @@
           }
         }
       }
+    },
+    "数据导出": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据导出"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export data"
+          }
+        }
+      }
+    },
+    "导出申请 CSV": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出申请 CSV"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export applications CSV"
+          }
+        }
+      }
+    },
+    "导出状态历史 CSV": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出状态历史 CSV"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export status history CSV"
+          }
+        }
+      }
+    },
+    "导出跟进任务 CSV": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出跟进任务 CSV"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export follow-up tasks CSV"
+          }
+        }
+      }
+    },
+    "分别导出申请、状态历史和跟进任务，包含归档申请与已完成任务，不包含已删除记录。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分别导出申请、状态历史和跟进任务，包含归档申请与已完成任务，不包含已删除记录。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export separate files for applications, history and tasks. Archived applications and completed tasks are included; deleted records are excluded."
+          }
+        }
+      }
+    },
+    "请登录真实账号后导出数据。演示模式不会访问账号数据。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请登录真实账号后导出数据。演示模式不会访问账号数据。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in to export your account data. Demo mode does not access account records."
+          }
+        }
+      }
+    },
+    "导出范围": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出范围"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Application scope"
+          }
+        }
+      }
+    },
+    "全部申请（含归档）": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部申请（含归档）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All applications, including archived"
+          }
+        }
+      }
+    },
+    "导出时区": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出时区"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time zone"
+          }
+        }
+      }
+    },
+    "日期同时保留 UTC 和所选时区及其偏移，表头为英文。UTF-8 BOM 用于保留中文。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日期同时保留 UTC 和所选时区及其偏移，表头为英文。UTF-8 BOM 用于保留中文。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dates include UTC and the selected time zone with its offset. Headings are English. UTF-8 BOM preserves Chinese text."
+          }
+        }
+      }
+    },
+    "正在准备 CSV…": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备 CSV…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing CSV…"
+          }
+        }
+      }
+    },
+    "CSV 已保存，文件副本由你管理。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSV 已保存，文件副本由你管理。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSV saved. You manage the saved copy."
+          }
+        }
+      }
+    },
+    "每个文件最多 5,000 行、4 MB。超过限制时不会截断数据，请选择单个申请后重试。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每个文件最多 5,000 行、4 MB。超过限制时不会截断数据，请选择单个申请后重试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each file supports 5,000 rows and 4 MB. Oversized exports fail without truncation. Choose one application and retry."
+          }
+        }
+      }
+    },
+    "疑似公式的字段和 ID 会在 CSV 单元格内添加制表符，按文本保护。该字符属于导出值的一部分。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "疑似公式的字段和 ID 会在 CSV 单元格内添加制表符，按文本保护。该字符属于导出值的一部分。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula-like values and IDs are protected as text with a leading tab inside the CSV cell. The tab is part of the exported value."
+          }
+        }
+      }
+    },
+    "导出超过 5,000 行或 4 MB，请选择单个申请后重试。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "导出超过 5,000 行或 4 MB，请选择单个申请后重试。" } },
+        "en": { "stringUnit": { "state": "translated", "value": "Export exceeds 5,000 rows or 4 MB. Choose a single application and retry." } }
+      }
+    },
+    "导出的文件包含个人求职数据，请自行保管。附件、邮件内容和凭据不在导出范围内。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出的文件包含个人求职数据，请自行保管。附件、邮件内容和凭据不在导出范围内。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exports contain your private job-search data. Manage saved files yourself. Attachments, mailbox contents and credentials are excluded."
+          }
+        }
+      }
     }
   },
   "version": "1.1"

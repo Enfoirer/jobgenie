@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
-export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks }) {
+export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks, exports }) {
   const profile = await mkdtemp(join(tmpdir(), 'jobgenie-native-web-'));
   let chrome, socket;
   const pending = new Map();
@@ -55,6 +55,18 @@ export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHisto
     await send('Page.navigate', { url: `${base}/login` });
     await wait(`(() => { const f=document.querySelector('form'); return f && Object.keys(f).some(k => k.startsWith('__reactProps') && typeof f[k].onSubmit === 'function'); })()`, 'login hydration');
     await fill('#email', 'ios-acceptance@example.test'); await fill('#password', 'ios-local-test-password'); await click('Sign in');
+    if (exports) {
+      await wait(`location.pathname === '/dashboard/jobs'`,'export credential login completed');
+      await send('Page.navigate',{url:`${base}/dashboard/export`});
+      await wait(`!!document.querySelector('[data-export-page]')`,'native/web export page');
+      const results=await evaluate(`Promise.all(['applications','history','tasks'].map(async kind=>{const r=await fetch('/api/exports?kind='+kind+'&timeZone=UTC');return {kind,status:r.status,count:Number(r.headers.get('x-export-row-count')),bytes:[...new Uint8Array(await r.arrayBuffer())]}}))`);
+      for(const result of results) {
+        assert.equal(result.status,200);await writeFile(join(work,`web-native-${result.kind}.csv`),Buffer.from(result.bytes));
+      }
+      assert.equal(await evaluate(`fetch('/api/exports?kind=history&jobId=${foreignJobID}').then(r=>r.status)`),404);
+      const screenshot=await send('Page.captureScreenshot',{format:'png'});await writeFile(join(work,'web-native-export.png'),Buffer.from(screenshot.data,'base64'));
+      console.log('PASS web reads the same native export datasets and rejects foreign application scope.');return;
+    }
     if (tasks) {
       await wait(`location.pathname === '/dashboard/jobs'`,'credential login completed');
       await send('Page.navigate',{url:`${base}/dashboard/todo`});

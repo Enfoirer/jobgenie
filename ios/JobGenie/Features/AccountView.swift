@@ -20,6 +20,7 @@ struct AccountView: View {
                 }.padding(.vertical, 10)
             }
             Section("数据与文件") {
+                NavigationLink { DataExportView() } label: { Label("数据导出", systemImage: "square.and.arrow.up") }.accessibilityIdentifier("export.open")
                 NavigationLink { AnalyticsView() } label: { Label("统计分析", systemImage: "chart.bar") }.accessibilityIdentifier("analytics.open")
                 NavigationLink { AttachmentsView() } label: { Label("附件", systemImage: "paperclip") }.accessibilityIdentifier("attachments.open")
             }

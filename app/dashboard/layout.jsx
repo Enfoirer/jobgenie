@@ -60,6 +60,7 @@ export default function DashboardLayout({ children }) {
                 { href: '/dashboard/pending', label: 'Pending' },
                 { href: '/dashboard/mail', label: 'Mail' },
                 { href: '/dashboard/analytics', label: 'Analytics' },
+                { href: '/dashboard/export', label: 'Export data' },
               ].map((item) => (
                 <Link
                   key={item.href}

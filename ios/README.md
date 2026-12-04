@@ -161,3 +161,9 @@ The optional Chinese/English three-step guide, Account → Help replay entry, ac
 ## Follow-up tasks
 
 Create, edit, complete, reopen and delete application-linked tasks from Schedule or application detail. Deadlines share calendar and reminder rules with the web, while task completion leaves application status/history unchanged. See [follow-up task acceptance](../docs/follow-up-tasks-acceptance.md). Run `node ios/scripts/verify-backend.mjs --tasks-only` for isolated native/web acceptance.
+
+## CSV data export
+
+Open Account → Data & files → Export data to save applications, history and follow-up tasks as separate CSV files. All-application scope includes archives and completed tasks; a single owned application can also be selected. Device time zone and UTC are available, with both UTC and offset-qualified local columns. Chinese/English UI preserves original CSV bytes through the Files exporter. Demo exports are disabled. See [CSV behavior, security and acceptance](../docs/data-export-acceptance.md).
+
+After the production web build, run `node ios/scripts/verify-backend.mjs --exports-only` for isolated native Files, browser and database acceptance. `node ios/scripts/verify-saved-exports.mjs <acceptance-work-directory> <simulator-id>` can repeat the saved-file byte checks for that run. Local Files and unsigned simulator/Release checks are separate from signed physical-device/TestFlight and third-party file-provider acceptance.
