@@ -1,0 +1,24 @@
+(node:44035) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/exports.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ quoted UTF-8 BOM files round-trip Chinese, emoji, commas, quotes and embedded CRLF (1286.674792ms)
+✔ formula-like text is protected after whitespace/control prefixes and CSV separators cannot escape cells (41.316792ms)
+✔ DST transitions and repeated local hours retain the correct offset and UTC identity (44.478333ms)
+✔ all export kinds reject foreign scope and exclude mismatched and orphaned parents (83.275667ms)
+✔ history exports retain historical-only decisions and source dates but exclude deleted history and private mailbox metadata (70.99325ms)
+✔ task exports include completed and archived work but exclude tombstones and internal retry state (87.045125ms)
+✔ empty datasets return a BOM and headings without fabricated records (64.790792ms)
+✔ export reads do not mutate application, history, task or mail-event state (72.292375ms)
+✔ size and row caps fail explicitly rather than produce truncated CSV files (88.677125ms)
+✔ large account row counts can be reduced to one owned application (343.219041ms)
+✔ options enforce a known kind, time zone and owned scope without query injection (48.450458ms)
+✔ route authenticates first, protects downloads, validates methods/origin and bounds errors and rate (61.434667ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2860.666375

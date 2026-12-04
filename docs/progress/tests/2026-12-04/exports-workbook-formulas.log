@@ -1,0 +1,3 @@
+Business rule reviewed for Progress Gantt!H43:BD43: A Gantt bar requires two numeric dates and a finish on or after its start; blank dates must not produce a scheduled bar.
+Business rule reviewed for Progress Gantt!BB9:BD42: New timeline columns retain the original rule: draw bars only for identified, uncancelled tasks with two valid ordered dates.
+Formula checks passed (0 declared Active Selection ranges).

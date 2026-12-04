@@ -1,0 +1,14 @@
+{
+  "environment": "isolated NextAuth, MongoDB, iPhone and Chrome",
+  "rowCounts": {
+    "applications": 2,
+    "history": 2,
+    "tasks": 1
+  },
+  "allCSVKindsSavedToLocalFiles": true,
+  "scopeUTCAndCancel": true,
+  "englishAndChineseUI": true,
+  "nativeAndWebUseIdenticalCSV": true,
+  "exportsDoNotMutateBusinessRecords": true,
+  "foreignScopeRejected": true
+}

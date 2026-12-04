@@ -2597,6 +2597,494 @@
       "sha256": "e2ece028aa88b6e91449c81f9e28cef1a93de516b167e976af3e0d3ea0314360",
       "redactions": [],
       "association": "Actual JG-034 local development acceptance. Accounts, task text, applications and transport responses are disposable fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-targeted.log",
+      "outcome": "passed",
+      "description": "All 12 CSV backend cases passed",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:28:16.917433+00:00",
+      "originalSha256": "529079b34a3df94f60027226f5c312d4125bfe9c3ffe001345a71bd9f5c2623d",
+      "sha256": "1c4b008f171204b29b4e51e0066e2a4dd5382155ed663a04163fa2b698779d08",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-backend.log",
+      "outcome": "passed",
+      "description": "All 397 backend regression cases passed without skips",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:31:03.978150+00:00",
+      "originalSha256": "770d229c1b4566bb714aac7124c097890dfcaa1b1426205c4273706abb9fa174",
+      "sha256": "4db85c2272c69edb909dcdfe4e424dd40f587fd7a894749ba85b080647479394",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-build.log",
+      "outcome": "passed",
+      "description": "Next.js production build passed with authenticated CSV route",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:30:28.462477+00:00",
+      "originalSha256": "49b17aa523ad7aa6fb3dda60f6f3f1631b0590eaddbb140cc2669193b02e91ee",
+      "sha256": "49b17aa523ad7aa6fb3dda60f6f3f1631b0590eaddbb140cc2669193b02e91ee",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-browser.log",
+      "outcome": "passed",
+      "description": "Initial actual Chrome download and CSV fixture acceptance",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:31:41.019490+00:00",
+      "originalSha256": "20da5a34d11ae0c155792d17fb70ca5e31e8c5c965b8252e4ef5823267910faa",
+      "sha256": "988bf8b64690962d169ce5c11d57b6a54f566d4601764338fda8ef31091b08ed",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-browser-final.log",
+      "outcome": "passed",
+      "description": "Final actual downloads including failed-download recovery, successful retry and desktop/mobile layouts",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:34:41.782172+00:00",
+      "originalSha256": "86ca0f7f05fb93f1825186d86b61f400a3f0a3cf2afc3206a7161da634efa0c4",
+      "sha256": "a5e182de047280206fb0bfea577c1473eb9ca5613127385fcdfd824ae6946f47",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-excel.log",
+      "outcome": "passed",
+      "description": "Actual read-only Excel cell values and formula flags from downloaded synthetic CSV",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:33:18.521323+00:00",
+      "originalSha256": "144b9adce1f9d3419cc69267ee38e98fcafaa5bda156bc1c10106fef60123474",
+      "sha256": "144b9adce1f9d3419cc69267ee38e98fcafaa5bda156bc1c10106fef60123474",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-excel-verified.log",
+      "outcome": "passed",
+      "description": "Reproducible Excel 16.115.3 acceptance passed without saving or changing other workbooks",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:36:37.415218+00:00",
+      "originalSha256": "4efa2fc640a885593bebf3293956474000d43b2dcfef88ef3f3ad3a6244d8728",
+      "sha256": "4efa2fc640a885593bebf3293956474000d43b2dcfef88ef3f3ad3a6244d8728",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-native-unit.log",
+      "outcome": "passed",
+      "description": "Full native unit execution: 134 passed, four existing environment skips",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:30:49.265838+00:00",
+      "originalSha256": "839303d67211d15b3af7ae26136d02ab0961d7d81d53c5be6b8f8263be99c78c",
+      "sha256": "7627e25f76953f0f31dcb5da9f7c587ba4dcfa8926f4166a2cf96635811aecc6",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-native-final.log",
+      "outcome": "passed",
+      "description": "All seven affected native export tests passed after the size-limit message clarification",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:54:03.722341+00:00",
+      "originalSha256": "5cf16de3d041a0be3d80475ce2f6cafbefa9fe851bb385d5482108f934f5c1b3",
+      "sha256": "0a42a87a979722ce4170373775f371bb55ebedbdbab66c91a27b393b56328d85",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-native-acceptance.log",
+      "outcome": "failed",
+      "description": "First UI run saved three files but the test looked for Cancel while inside a nested Files folder",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:36:41.585297+00:00",
+      "originalSha256": "1ced200dc0f8e04184d899d6f2be0e3196458ffbc2c2cc86b532dbbba21f0965",
+      "sha256": "3f9a72593c4b16402607824bb7095f7de52989c5031773ca49de64fd6d9903f8",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-native-acceptance-final.log",
+      "outcome": "passed",
+      "description": "Final real-backend simulator Files and browser round-trip acceptance passed after returning to Browse before cancellation",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:39:05.758364+00:00",
+      "originalSha256": "d35051e91db9f26f3c8f7fd4a81d120d6f4186db9fb4464aad8878c6964d8ef1",
+      "sha256": "0109ca0b13068ab1b236177670111d143d8b90655a08b306016c7c9269be0ef2",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-native-saved-files.log",
+      "outcome": "passed",
+      "description": "Actual saved native Files bytes match browser CSV for all three datasets and single-application scope",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:51:15.171897+00:00",
+      "originalSha256": "d956a0103e23de1b1d145a344ed655c7d93b98624c7ef981b9bee12fea2f0d64",
+      "sha256": "d956a0103e23de1b1d145a344ed655c7d93b98624c7ef981b9bee12fea2f0d64",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-release.log",
+      "outcome": "passed",
+      "description": "Initial unsigned arm64 iPhone Release build passed",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:36:01.168360+00:00",
+      "originalSha256": "2bdec33d850cd54b249d177e6f22cc8f65bc9b15831418320e345a1eaa09805e",
+      "sha256": "eca139e7da35ff1bbeab1d4c823131fc72058f299d32782b0c8cce1cf5af90b5",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-release-final.log",
+      "outcome": "passed",
+      "description": "Final unsigned arm64 iPhone Release build passed after localized limit-message clarification",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:54:58.026429+00:00",
+      "originalSha256": "da5ed299d39626c23a9aeadb85305365bb8c7fcfdc47c36c7ee554c0c502b8b5",
+      "sha256": "226983cf7810515d2d088b5cf1d03378df35389681d4c8330b58bcb8856b9503",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-lint-final.log",
+      "outcome": "passed",
+      "description": "Final scoped JavaScript/JSX ESLint completed without diagnostics",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:53:46.535034+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-workbook.log",
+      "outcome": "passed",
+      "description": "Original workbook updated in place, with status/date recalculation and historical-row assertions",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:56:04.507584+00:00",
+      "originalSha256": "3b6c4ed2437e829c01df10a30f85d9268fe81533849876229c22928daa4db459",
+      "sha256": "4860a3e15f3691bc6762f09ed6debb36e915ef544e6a90ccebbcc89f04510c3a",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-workbook-preservation.log",
+      "outcome": "passed",
+      "description": "Saved workbook retains historical cells/formulas, panes, merges, links and conditional rules",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:57:17.460592+00:00",
+      "originalSha256": "9aa6aa6410d0e5bf508e923df45da1e31bd21146771e8624793ff29a826c8867",
+      "sha256": "9aa6aa6410d0e5bf508e923df45da1e31bd21146771e8624793ff29a826c8867",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-workbook-formulas-initial.log",
+      "outcome": "failed",
+      "description": "Formula checker flagged legacy ISNUMBER expressions copied into new timeline cells; new formulas were changed to COUNT while prior formulas stayed intact",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:56:12.719784+00:00",
+      "originalSha256": "ef939d3e73a1b98be23ef42bd55c1ddc110239156d9562e866cf592eccc8b45f",
+      "sha256": "ef939d3e73a1b98be23ef42bd55c1ddc110239156d9562e866cf592eccc8b45f",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-workbook-formulas.log",
+      "outcome": "passed",
+      "description": "Final scoped saved-workbook formula check passed",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T13:07:14.212046+00:00",
+      "originalSha256": "fbf02461c7ff0e1af53f6e49c9784d77855cfe686afbff648cecea7d1ac2dbe1",
+      "sha256": "fbf02461c7ff0e1af53f6e49c9784d77855cfe686afbff648cecea7d1ac2dbe1",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-xcodebuild-1796387872166.log",
+      "outcome": "passed",
+      "description": "Actual final isolated simulator build/UI output",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:37:52.166874+00:00",
+      "originalSha256": "ce9745c49590be3978ab931eb6432e79e66279ebf7cbec7bd76bcaea898d5743",
+      "sha256": "2d2073f3b6403bf70a1321fe9128b62a3d60be1d3726755ae646fd89084b0784",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-xcodebuild-1796387944007.log",
+      "outcome": "passed",
+      "description": "Actual final isolated simulator build/UI output",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:39:04.009641+00:00",
+      "originalSha256": "5c48f0901515af861ad0d5775c0b941c939a4154dae39e8115e94b417331e717",
+      "sha256": "5c48f0901515af861ad0d5775c0b941c939a4154dae39e8115e94b417331e717",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-initial-xcodebuild-1796387737902.log",
+      "outcome": "passed",
+      "description": "Initial simulator build/UI output retained with the nested-Files Cancel locator failure",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:35:37.902982+00:00",
+      "originalSha256": "d42f6b7951e7415e5ecd35b70d9f6e06c848edee268491ee783dadd371ec347c",
+      "sha256": "1aca39222dd197cf29c95b8455b3a3c7c7652f44ba7ebe694b9029dad853dd69",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "test_log",
+      "file": "tests/2026-12-04/exports-initial-xcodebuild-1796387801451.log",
+      "outcome": "passed",
+      "description": "Initial simulator build/UI output retained with the nested-Files Cancel locator failure",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:36:41.452427+00:00",
+      "originalSha256": "3f8edcb75637b3ffd7dd602938d15ff04a5f38233cceb4de481d27804c8a3291",
+      "sha256": "0a0afbabb8198e0c112512865e49230869e998b311d0858cdf4fc4484864b68e",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/export-desktop.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser CSV download acceptance with synthetic data",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:34:41.746458+00:00",
+      "originalSha256": "b184530a93565ff1499869e7bce6c9a5a92bf9020b9c127039ed706af7323a12",
+      "sha256": "b184530a93565ff1499869e7bce6c9a5a92bf9020b9c127039ed706af7323a12",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/export-mobile.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser CSV download acceptance with synthetic data",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:34:41.780895+00:00",
+      "originalSha256": "62ffff813fd9e0c09566d39aaaf50767593ed6b028f9ec5ca869036f852c1671",
+      "sha256": "62ffff813fd9e0c09566d39aaaf50767593ed6b028f9ec5ca869036f852c1671",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "api_example",
+      "file": "visuals/2026-12-04/export-browser-example.json",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser CSV download acceptance with synthetic data",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:34:41.781260+00:00",
+      "originalSha256": "49a60a74162418cd36a4756b6b48084e26e073a6c3cc448b3fd0c4ec62c04c84",
+      "sha256": "49a60a74162418cd36a4756b6b48084e26e073a6c3cc448b3fd0c4ec62c04c84",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/web-native-export.png",
+      "outcome": "passed",
+      "description": "Actual isolated native/web CSV round trip and saved-file equality assertions",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:39:05.674173+00:00",
+      "originalSha256": "9324c12f5efa071a17d591fca124e5e0abb400fab3386c6a2bdd88d6c236c5c6",
+      "sha256": "9324c12f5efa071a17d591fca124e5e0abb400fab3386c6a2bdd88d6c236c5c6",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "api_example",
+      "file": "visuals/2026-12-04/native-export-example.json",
+      "outcome": "passed",
+      "description": "Actual isolated native/web CSV round trip and saved-file equality assertions",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:39:05.758264+00:00",
+      "originalSha256": "cc714c9d40f04f3f38ab20f88618533a457e3a2f3d90f7839d996abd3beae4a4",
+      "sha256": "cc714c9d40f04f3f38ab20f88618533a457e3a2f3d90f7839d996abd3beae4a4",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "api_example",
+      "file": "visuals/2026-12-04/native-saved-export-example.json",
+      "outcome": "passed",
+      "description": "Actual isolated native/web CSV round trip and saved-file equality assertions",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:51:15.171693+00:00",
+      "originalSha256": "64f8f4b44c3221736aaa7f16e2c6ab5461ec442c257cfd0d3d5737f90f30cd1e",
+      "sha256": "64f8f4b44c3221736aaa7f16e2c6ab5461ec442c257cfd0d3d5737f90f30cd1e",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/ios-export-english.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator test attachment, using disposable fixtures",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:52:55.991399+00:00",
+      "originalSha256": "e9c4c1006b17e986102698890d140ef0c323608f305dd68d8ec08c31f789fdee",
+      "sha256": "e9c4c1006b17e986102698890d140ef0c323608f305dd68d8ec08c31f789fdee",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/ios-export-chinese.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator test attachment, using disposable fixtures",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:52:55.990563+00:00",
+      "originalSha256": "8dde9b14fd98e878d328610bfa41218ce6ee7e121f57aed7b369a53db8fd271e",
+      "sha256": "8dde9b14fd98e878d328610bfa41218ce6ee7e121f57aed7b369a53db8fd271e",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/ios-export-files-destination.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final iPhone simulator test attachment, using disposable fixtures",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:52:55.992116+00:00",
+      "originalSha256": "454a5b657b3819df214689b2c2c109a5431961a91f5059565ab0f9a79b58e6f7",
+      "sha256": "454a5b657b3819df214689b2c2c109a5431961a91f5059565ab0f9a79b58e6f7",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/exports-progress-after.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-035 delivery and appended Update Log",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:56:04.115791+00:00",
+      "originalSha256": "2d9cb7d815e657eb1b7b26f1dd7a0d0e6334e9eee8a1726f8155e450324c29ba",
+      "sha256": "2d9cb7d815e657eb1b7b26f1dd7a0d0e6334e9eee8a1726f8155e450324c29ba",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-035",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-04/exports-progress-log.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-035 delivery and appended Update Log",
+      "collectedAt": "2026-12-04T13:13:33.050296+00:00",
+      "observedSourceMtime": "2026-12-04T12:56:04.192595+00:00",
+      "originalSha256": "bd5183629ae4d57c0ca03c62dc6485f93ab946f109350d59def082c7486a3ede",
+      "sha256": "bd5183629ae4d57c0ca03c62dc6485f93ab946f109350d59def082c7486a3ede",
+      "redactions": [],
+      "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
     }
   ],
   "records": [
@@ -3628,6 +4116,66 @@
         }
       ],
       "deploymentObservation": "deployments/2026-12-01-tasks-345b026.json"
+    },
+    {
+      "id": "JG-035",
+      "title": "CSV data export across web and iOS",
+      "scope": "Owned applications, status history and follow-up task CSV files with web downloads and bilingual native Files export.",
+      "tests": "397 backend and 134 native unit cases passed; four native environment skips. Actual browser downloads, Excel 16.115.3 and real-backend iPhone Files UI passed. Saved native/web bytes matched all datasets and scoped application. Production/unsigned Release builds, lint and original workbook checks passed.",
+      "boundary": "Separate per-file snapshots, 5,000 rows/4 MiB each. First-open Excel and local Files verified. Signed physical-device/TestFlight and third-party/cloud file providers remain pending.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/4a0067ac5479af0051c12cb12ec74def57897dc6",
+      "commitSha": "4a0067ac5479af0051c12cb12ec74def57897dc6",
+      "commitAt": "2026-12-04T20:55:14+08:00",
+      "document": "https://github.com/Enfoirer/jobgenie/blob/4a0067ac5479af0051c12cb12ec74def57897dc6/docs/data-export-acceptance.md",
+      "sourceDocumentExistsAtCommit": true,
+      "preparedAt": "2026-12-04T13:13:33.050296+00:00",
+      "record": "records/2026-12-04-JG-035.md",
+      "rawLogs": [
+        "tests/2026-12-04/exports-targeted.log",
+        "tests/2026-12-04/exports-backend.log",
+        "tests/2026-12-04/exports-build.log",
+        "tests/2026-12-04/exports-browser.log",
+        "tests/2026-12-04/exports-browser-final.log",
+        "tests/2026-12-04/exports-excel.log",
+        "tests/2026-12-04/exports-excel-verified.log",
+        "tests/2026-12-04/exports-native-unit.log",
+        "tests/2026-12-04/exports-native-final.log",
+        "tests/2026-12-04/exports-native-acceptance.log",
+        "tests/2026-12-04/exports-native-acceptance-final.log",
+        "tests/2026-12-04/exports-native-saved-files.log",
+        "tests/2026-12-04/exports-release.log",
+        "tests/2026-12-04/exports-release-final.log",
+        "tests/2026-12-04/exports-lint-final.log",
+        "tests/2026-12-04/exports-workbook.log",
+        "tests/2026-12-04/exports-workbook-preservation.log",
+        "tests/2026-12-04/exports-workbook-formulas-initial.log",
+        "tests/2026-12-04/exports-workbook-formulas.log",
+        "tests/2026-12-04/exports-xcodebuild-1796387872166.log",
+        "tests/2026-12-04/exports-xcodebuild-1796387944007.log",
+        "tests/2026-12-04/exports-initial-xcodebuild-1796387737902.log",
+        "tests/2026-12-04/exports-initial-xcodebuild-1796387801451.log"
+      ],
+      "visuals": [
+        "visuals/2026-12-04/export-desktop.png",
+        "visuals/2026-12-04/export-mobile.png",
+        "visuals/2026-12-04/export-browser-example.json",
+        "visuals/2026-12-04/web-native-export.png",
+        "visuals/2026-12-04/native-export-example.json",
+        "visuals/2026-12-04/native-saved-export-example.json",
+        "visuals/2026-12-04/ios-export-english.png",
+        "visuals/2026-12-04/ios-export-chinese.png",
+        "visuals/2026-12-04/ios-export-files-destination.png",
+        "visuals/2026-12-04/exports-progress-after.png",
+        "visuals/2026-12-04/exports-progress-log.png"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/Abo3DZAVNBEfajitcDU55wpUkzY6"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-12-04-exports-4a0067a.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -3637,5 +4185,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-11-30T17:35:59.128903+00:00"
+  "lastUpdatedAt": "2026-12-04T13:13:33.050296+00:00"
 }

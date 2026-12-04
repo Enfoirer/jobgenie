@@ -1,0 +1,36 @@
+{
+  "task": "JG-035",
+  "implementationCommit": "4a0067ac5479af0051c12cb12ec74def57897dc6",
+  "initialObservedAt": "2026-12-04T12:55:41.882Z",
+  "timezone": "Asia/Shanghai",
+  "source": "GitHub combined commit status and verified git ls-remote",
+  "verifiedRemoteMain": "4a0067ac5479af0051c12cb12ec74def57897dc6",
+  "initialStatuses": [
+    {
+      "context": "Vercel",
+      "state": "pending",
+      "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/Abo3DZAVNBEfajitcDU55wpUkzY6"
+    }
+  ],
+  "productionDataAccessed": false,
+  "productionUsersCreated": false,
+  "nativeDistribution": "Local Files provider, simulator and unsigned arm64 Release accepted. Signed physical-device/TestFlight and cloud/third-party Files providers remain pending.",
+  "statuses": [
+    {
+      "context": "Vercel",
+      "state": "success",
+      "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/Abo3DZAVNBEfajitcDU55wpUkzY6"
+    }
+  ],
+  "observedAt": "2026-12-04T12:57:24.954Z",
+  "productionProbe": {
+    "method": "GET",
+    "url": "https://jobgenie-six.vercel.app/api/exports?kind=applications",
+    "authenticated": false,
+    "status": 401,
+    "body": {
+      "error": "Not authenticated"
+    },
+    "observedAt": "2026-12-04T13:13:32.927Z"
+  }
+}

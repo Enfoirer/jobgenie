@@ -1,6 +1,6 @@
 # Project progress and development evidence
 
-Updated: 2026-12-01 (Asia/Shanghai).
+Updated: 2026-12-04 (Asia/Shanghai).
 
 [Project progress and Gantt chart](project-progress.xlsx) is the single maintained workbook, with **Progress Gantt** and **Update Log** sheets. This is the original workbook translated and renamed in place, not a second tracker. Task IDs, historical dates, results and source references are retained. The language conversion is recorded separately. The iOS app continues to support Chinese and English.
 
@@ -88,3 +88,7 @@ The JG-024 implementation Vercel check was subsequently observed as **success**.
 ## Follow-up tasks across web and iOS
 
 [JG-034](records/2026-12-01-JG-034.md) adds application-linked tasks with notes, optional deadlines, completion/reopening and deletion. Web and bilingual iOS share task records, calendar projection and occurrence-based reminders. Creation retry identities, stale-version conflicts and account ownership protect data; application status/history remain unchanged. All 385 backend cases and 127 native units passed, with four native environment skips. Real browser and two simulator UI cases passed, including cross-client edits and reminder cleanup. Production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 34 scoped milestones. The implementation Vercel check reported success and the anonymous production task route returned 401. Signed physical-device/TestFlight and real APNs prerequisites remain pending. See the [implementation deployment observation](deployments/2026-12-01-tasks-345b026.json).
+
+## CSV data export across web and iOS
+
+[JG-035](records/2026-12-04-JG-035.md) adds owned application, history and follow-up task CSV exports, including archived/completed records and optional application scope. Web downloads and bilingual iOS Files preserve UTF-8 BOM, protected text IDs/formula-like values and UTC/local dates. All 397 backend and 134 native unit cases passed, with four native environment skips. Actual browser downloads, Excel 16.115.3 cell/formula checks and real-backend iPhone Files acceptance passed. Actual native saved bytes matched browser exports for all datasets and a single application. Production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 35 scoped milestones. Each file is capped at 5,000 rows/4 MiB and represents its own snapshot. Vercel reported a successful implementation deployment and the anonymous production export request returned 401. Signed physical-device/TestFlight and cloud/third-party file-provider acceptance remain pending. See the [implementation deployment observation](deployments/2026-12-04-exports-4a0067a.json).

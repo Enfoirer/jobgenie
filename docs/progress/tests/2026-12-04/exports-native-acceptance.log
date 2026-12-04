@@ -1,0 +1,214 @@
+(node:46552) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/lib/models/UploadedFile.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Acceptance failed. Logs: /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-EQryDp
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:53713
+   - Network:      http://127.0.0.1:53713
+
+ ✓ Starting...
+ ✓ Ready in 191ms
+MongoDB connected successfully
+New MongoDB connection established
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Wait for com.enfoirer.jobgenie to idle
+    t =     7.37s Tap "login.submit" Button
+    t =     7.37s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.37s     Find the "login.submit" Button
+    t =     7.40s     Check for interrupting elements affecting "login.submit" Button
+    t =     7.43s     Synthesize event
+    t =     7.43s         Scroll element to visible
+    t =     7.43s         Find the "login.submit" Button
+    t =     7.47s         Computed hit point {201, 375.83333333333331} after scrolling to visible
+    t =     7.75s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.45s Waiting 20.0s for "jobs.add" Button to exist
+    t =     9.48s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =     9.48s         Checking existence of `"jobs.add" Button`
+    t =     9.54s Tap "Account" Button
+    t =     9.54s     Wait for com.enfoirer.jobgenie to idle
+    t =     9.54s     Find the "Account" Button
+    t =     9.57s     Check for interrupting elements affecting "person.crop.circle" Button
+    t =     9.60s     Synthesize event
+    t =     9.89s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.39s Checking existence of `"export.open" Button`
+    t =    11.44s Find the "export.open" Button
+    t =    11.48s Tap "export.open" Button
+    t =    11.48s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.48s     Find the "export.open" Button
+    t =    11.52s     Check for interrupting elements affecting "export.open" Button
+    t =    11.56s     Synthesize event
+    t =    11.85s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.68s Waiting 10.0s for "export.applications" Button to exist
+    t =    13.71s     Checking `Expect predicate `existsNoRetry == 1` for object "export.applications" Button`
+    t =    13.71s         Checking existence of `"export.applications" Button`
+    t =    13.76s Tap "export.zone" Button
+    t =    13.76s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.76s     Find the "export.zone" Button
+    t =    13.79s     Check for interrupting elements affecting "export.zone" Button
+    t =    13.82s     Synthesize event
+    t =    14.11s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.95s Tap "UTC" Button
+    t =    14.95s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.95s     Find the "UTC" Button
+    t =    14.99s     Check for interrupting elements affecting "UTC" Button
+    t =    15.03s     Synthesize event
+    t =    15.31s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.11s Checking existence of `"export.applications" Button`
+    t =    16.16s Find the "export.applications" Button
+    t =    16.20s Tap "export.applications" Button
+    t =    16.20s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.20s     Find the "export.applications" Button
+    t =    16.23s     Check for interrupting elements affecting "export.applications" Button
+    t =    16.26s     Synthesize event
+    t =    16.54s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.37s Waiting 20.0s for "Save" Button to exist
+    t =    18.40s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    18.40s         Checking existence of `"Save" Button`
+    t =    18.72s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    18.84s Added attachment named 'Native CSV file destination'
+    t =    18.84s Find the "Save" Button
+    t =    18.97s Tap "Save" Button
+    t =    18.97s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.97s     Find the "Save" Button
+    t =    19.03s     Check for interrupting elements affecting "Save" Button
+    t =    19.08s     Synthesize event
+    t =    19.38s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.39s Waiting 1.0s for "Replace" Button to exist
+    t =    20.40s     Checking `Expect predicate `existsNoRetry == 1` for object "Replace" Button`
+    t =    20.40s         Checking existence of `"Replace" Button`
+    t =    20.43s         Capturing element debug description
+    t =    20.43s     Checking existence of `"Replace" Button`
+    t =    20.46s Collecting debug information to assist test failure triage
+    t =    20.46s     Requesting snapshot of accessibility hierarchy for app with pid 47118
+    t =    20.51s Waiting 15.0s for "Save" Button to not exist
+    t =    21.54s     Checking `Expect predicate `existsNoRetry == 0` for object "Save" Button`
+    t =    21.54s         Checking existence of `"Save" Button`
+    t =    21.58s Waiting 10.0s for "CSV saved. You manage the saved copy." StaticText to exist
+    t =    22.61s     Checking `Expect predicate `existsNoRetry == 1` for object "CSV saved. You manage the saved copy." StaticText`
+    t =    22.61s         Checking existence of `"CSV saved. You manage the saved copy." StaticText`
+    t =    22.64s Checking existence of `"export.history" Button`
+    t =    22.68s Find the "export.history" Button
+    t =    22.72s Tap "export.history" Button
+    t =    22.72s     Wait for com.enfoirer.jobgenie to idle
+    t =    22.72s     Find the "export.history" Button
+    t =    22.75s     Check for interrupting elements affecting "export.history" Button
+    t =    22.78s     Synthesize event
+    t =    23.07s     Wait for com.enfoirer.jobgenie to idle
+    t =    23.90s Waiting 20.0s for "Save" Button to exist
+    t =    24.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    24.93s         Checking existence of `"Save" Button`
+    t =    25.00s Find the "Save" Button
+    t =    25.06s Tap "Save" Button
+    t =    25.07s     Wait for com.enfoirer.jobgenie to idle
+    t =    25.07s     Find the "Save" Button
+    t =    25.12s     Check for interrupting elements affecting "Save" Button
+    t =    25.18s     Synthesize event
+    t =    25.48s     Wait for com.enfoirer.jobgenie to idle
+    t =    26.01s Waiting 1.0s for "Replace" Button to exist
+    t =    27.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Replace" Button`
+    t =    27.01s         Checking existence of `"Replace" Button`
+    t =    27.04s         Capturing element debug description
+    t =    27.04s     Checking existence of `"Replace" Button`
+    t =    27.07s Collecting debug information to assist test failure triage
+    t =    27.07s     Requesting snapshot of accessibility hierarchy for app with pid 47118
+    t =    27.12s Waiting 15.0s for "Save" Button to not exist
+    t =    28.15s     Checking `Expect predicate `existsNoRetry == 0` for object "Save" Button`
+    t =    28.15s         Checking existence of `"Save" Button`
+    t =    28.18s Waiting 10.0s for "CSV saved. You manage the saved copy." StaticText to exist
+    t =    29.22s     Checking `Expect predicate `existsNoRetry == 1` for object "CSV saved. You manage the saved copy." StaticText`
+    t =    29.22s         Checking existence of `"CSV saved. You manage the saved copy." StaticText`
+    t =    29.26s Checking existence of `"export.tasks" Button`
+    t =    29.30s Find the "export.tasks" Button
+    t =    29.36s Tap "export.tasks" Button
+    t =    29.36s     Wait for com.enfoirer.jobgenie to idle
+    t =    29.36s     Find the "export.tasks" Button
+    t =    29.40s     Check for interrupting elements affecting "export.tasks" Button
+    t =    29.43s     Synthesize event
+    t =    29.75s     Wait for com.enfoirer.jobgenie to idle
+    t =    30.63s Waiting 20.0s for "Save" Button to exist
+    t =    31.66s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    31.66s         Checking existence of `"Save" Button`
+    t =    31.72s Find the "Save" Button
+    t =    31.79s Tap "Save" Button
+    t =    31.79s     Wait for com.enfoirer.jobgenie to idle
+    t =    31.79s     Find the "Save" Button
+    t =    31.85s     Check for interrupting elements affecting "Save" Button
+    t =    31.90s     Synthesize event
+    t =    32.21s     Wait for com.enfoirer.jobgenie to idle
+    t =    32.70s Waiting 1.0s for "Replace" Button to exist
+    t =    33.70s     Checking `Expect predicate `existsNoRetry == 1` for object "Replace" Button`
+    t =    33.70s         Checking existence of `"Replace" Button`
+    t =    33.74s         Capturing element debug description
+    t =    33.74s     Checking existence of `"Replace" Button`
+    t =    33.77s Collecting debug information to assist test failure triage
+    t =    33.77s     Requesting snapshot of accessibility hierarchy for app with pid 47118
+    t =    33.82s Waiting 15.0s for "Save" Button to not exist
+    t =    34.85s     Checking `Expect predicate `existsNoRetry == 0` for object "Save" Button`
+    t =    34.85s         Checking existence of `"Save" Button`
+    t =    34.88s Waiting 10.0s for "CSV saved. You manage the saved copy." StaticText to exist
+    t =    35.91s     Checking `Expect predicate `existsNoRetry == 1` for object "CSV saved. You manage the saved copy." StaticText`
+    t =    35.91s         Checking existence of `"CSV saved. You manage the saved copy." StaticText`
+    t =    35.96s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    36.07s Added attachment named 'Native CSV export English'
+    t =    36.07s Tap "export.applications" Button
+    t =    36.07s     Wait for com.enfoirer.jobgenie to idle
+    t =    36.07s     Find the "export.applications" Button
+    t =    36.20s     Check for interrupting elements affecting "export.applications" Button
+    t =    36.24s     Synthesize event
+    t =    36.52s     Wait for com.enfoirer.jobgenie to idle
+    t =    37.33s Waiting 15.0s for "Save" Button to exist
+    t =    38.35s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    38.35s         Checking existence of `"Save" Button`
+    t =    38.42s Tap "Cancel" Button
+    t =    38.42s     Wait for com.enfoirer.jobgenie to idle
+    t =    38.42s     Find the "Cancel" Button
+    t =    39.48s         Find the "Cancel" Button (retry 1)
+    t =    40.56s         Find the "Cancel" Button (retry 2)
+    t =    40.63s Requesting snapshot of accessibility hierarchy for app with pid 47118
+[REPOSITORY]/ios/JobGenieUITests/DataExportUITests.swift:34: error: -[JobGenieUITests.DataExportUITests testRealCSVSaveScopeCancelAndLanguages] : Failed to tap "Cancel" Button: No matches found for Elements matching predicate '"Cancel" IN identifiers' from input {(
+    Button, identifier: 'BackButton', label: 'Browse',
+    Button, identifier: 'OverflowBarButtonItem', label: 'More',
+    Button, label: 'Save',
+    Button, label: 'Add Tags'
+)}
+    t =    41.06s Tear Down
+Test Case '-[JobGenieUITests.DataExportUITests testRealCSVSaveScopeCancelAndLanguages]' failed (41.314 seconds).
+Test Suite 'DataExportUITests' failed at 2026-12-04 20:36:37.821.
+	 Executed 1 test, with 1 failure (0 unexpected) in 41.314 (41.315) seconds
+Test Suite 'JobGenieUITests.xctest' failed at 2026-12-04 20:36:37.821.
+	 Executed 1 test, with 1 failure (0 unexpected) in 41.314 (41.315) seconds
+Test Suite 'Selected tests' failed at 2026-12-04 20:36:37.822.
+	 Executed 1 test, with 1 failure (0 unexpected) in 41.314 (41.315) seconds
+2026-12-04 20:36:38.268 xcodebuild[46758:7854393]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-04 20:36:38.278 xcodebuild[46758:7854344] [MT] IDETestOperationsObserverDebug: 56.683 elapsed -- Testing started completed.
+2026-12-04 20:36:38.278 xcodebuild[46758:7854344] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-04 20:36:38.278 xcodebuild[46758:7854344] [MT] IDETestOperationsObserverDebug: 56.683 sec, +56.683 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-EQryDp/exports-native.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started
+
+
+65 !== 0
+
+    at run (file://[REPOSITORY]/ios/scripts/verify-backend.mjs:45:10)
+    at async file://[REPOSITORY]/ios/scripts/verify-backend.mjs:98:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 65,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v25.2.1

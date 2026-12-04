@@ -1,0 +1,12 @@
+{
+  "result": "passed",
+  "application": "Microsoft Excel for Mac",
+  "version": "16.115.3",
+  "actualBrowserCSVOpened": true,
+  "chineseAndEmojiPreserved": true,
+  "formulaLikeRoleHasFormula": false,
+  "identifierHasFormula": false,
+  "originalIdentifiersPreserved": true,
+  "workbookClosedWithoutSaving": true,
+  "otherWorkbooksUntouched": true
+}

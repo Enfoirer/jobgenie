@@ -1,0 +1,11 @@
+{
+  "environment": "isolated iPhone local Files provider and Chrome",
+  "result": "passed",
+  "actualSavedNativeFilesMatchWebCSV": {
+    "applications": true,
+    "history": true,
+    "tasks": true
+  },
+  "scopedApplicationSavedExactly": true,
+  "originalCSVEncodingAndProtectionPreserved": true
+}

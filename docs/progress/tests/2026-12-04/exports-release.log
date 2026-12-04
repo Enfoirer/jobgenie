@@ -1,0 +1,620 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project ios/JobGenie.xcodeproj -scheme JobGenie -configuration Release -destination generic/platform=iOS -derivedDataPath /private/tmp/jobgenie-exports-release CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'JobGenie' in project 'JobGenie'
+        ➜ Explicit dependency on target 'JobGenieShare' in project 'JobGenie'
+    Target 'JobGenieShare' in project 'JobGenie' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build [REPOSITORY]/ios/JobGenie/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build [REPOSITORY]/ios/JobGenie/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: b1e124180e9f5adbf756318babeb88f3
+Build description path: /tmp/jobgenie-exports-release/Build/Intermediates.noindex/XCBuildData/b1e124180e9f5adbf756318babeb88f3.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -o /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache
+
+CreateBuildDirectory /tmp/jobgenie-exports-release/Build/Products
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    builtin-create-build-directory /tmp/jobgenie-exports-release/Build/Products
+
+CreateBuildDirectory /tmp/jobgenie-exports-release/Build/Intermediates.noindex
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    builtin-create-build-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex
+
+CreateBuildDirectory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    builtin-create-build-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    builtin-create-build-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    builtin-create-build-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie-eeb6de2d0470d784f606b943f52aea52-VFS-iphoneos/all-product-headers.yaml
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie-eeb6de2d0470d784f606b943f52aea52-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos
+    cd [REPOSITORY]/ios/JobGenie.xcodeproj
+    builtin-create-build-directory /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-project-headers.hmap (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.hmap (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftConstValuesFileList (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.LinkFileList (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.LinkFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-OutputFileMap.json (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_const_extract_protocols.json (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-own-target-headers.hmap (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-generated-files.hmap (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-target-headers.hmap (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-non-framework-target-headers.hmap (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-non-framework-target-headers.hmap
+
+MkDir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /bin/mkdir -p /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftFileList (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyStaticMetadataFileList (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyMetadataFileList (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.LinkFileList (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.LinkFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.hmap (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyMetadataFileList (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyStaticMetadataFileList (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftConstValuesFileList (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_const_extract_protocols.json (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-OutputFileMap.json (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftFileList (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftFileList
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-project-headers.hmap (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-own-target-headers.hmap (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-generated-files.hmap (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-target-headers.hmap (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-non-framework-target-headers.hmap (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    write-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-non-framework-target-headers.hmap
+
+MkDir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /bin/mkdir -p /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app
+
+MkDir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /bin/mkdir -p /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns
+
+ProcessInfoPlistFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/Info.plist [REPOSITORY]/ios/JobGenieShare/Info.plist (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-infoPlistUtility [REPOSITORY]/ios/JobGenieShare/Info.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/Info.plist
+
+CompileXCStrings /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/ [REPOSITORY]/ios/JobGenie/Localizable.xcstrings (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --output-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build [REPOSITORY]/ios/JobGenie/Localizable.xcstrings
+
+CopyStringsFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/zh-Hans.lproj/Localizable.strings /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/zh-Hans.lproj/Localizable.strings (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/zh-Hans.lproj -- /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/zh-Hans.lproj/Localizable.strings
+/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/zh-Hans.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'JobGenieShare' from project 'JobGenie')
+
+CopyStringsFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/en.lproj/Localizable.strings /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/en.lproj/Localizable.strings (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/en.lproj -- /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/en.lproj/Localizable.strings
+/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/en.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'JobGenieShare' from project 'JobGenie')
+
+SwiftDriver JobGenieShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name JobGenieShare -O -whole-module-optimization -enforce-exclusivity\=checked @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftFileList -enable-upcoming-feature StrictConcurrency -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -target arm64-apple-ios17.0 -g -module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64 -c -num-threads 12 -Xcc -ivfsstatcache -Xcc /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache -output-file-map /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -sdk-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/jobgenie-exports-release/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-generated-files.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-own-target-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-project-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/include -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources-normal/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-Swift.h -working-directory [REPOSITORY]/ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation JobGenieShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name JobGenieShare -O -whole-module-optimization -enforce-exclusivity\=checked @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftFileList -enable-upcoming-feature StrictConcurrency -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -target arm64-apple-ios17.0 -g -module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64 -c -num-threads 12 -Xcc -ivfsstatcache -Xcc /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache -output-file-map /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -sdk-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/jobgenie-exports-release/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-generated-files.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-own-target-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-project-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/include -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources-normal/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-Swift.h -working-directory [REPOSITORY]/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_SwiftConcurrencyShims-8OFP6Z23PL6UPEW8WSUXM9MOQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/DeveloperToolsSupport-2X0Z6LCJI1R26K2R3FCA5WZP6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stddef-8OFZXRSXZCHFBZFBZFHPXEJDU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdbool-83MQ0DL5D2TSFVVWJ6TCBUNCF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_float-DW481S5L2BAH1GDSCQ7B0FPXF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_AvailabilityInternal-43TH4YAC9KZXY4I05FTT9R11X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdarg-9QATBK7JRWZ0N2XZV1LN2LW44.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrcheck-58EAPOJBJNWDY9N7Q3OLDX9AW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftShims-C9SPVPT2PQ8I0O2REHGMONOI2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrauth-4GFAY0ZLWST0SZ4C55FW90D4M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation1-AY5PN9DT8F8Q32T6ZQDO7Y38R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation2-6PE5163PPMZHLIW0UXO8ZXDHC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_limits-7Z3A3HAZ95LX5GF26CGUM7250.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/sys_types-6W7D05KBSKLIYQT4ZM8VHTZ0T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_tgmath-5GHTZZMFW3P05IDE8XT8964SD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdint-F10WCU55JMY6D60SQINSLVAZO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdatomic-7RR1K2RTG71NCM9W2WLNWQ0XY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_intrinsics-7L4VS15POPX8DHLUU0II5SYYI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation3-54PRPFYTE302FWNHUABHHGDVK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_inttypes-DZXTI30B1O3FFWWOJML5VAXAJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Darwin-13RB9L3LTLXYSF6T0TGKZQS4N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/simd-CPIYVPMPVH0BX9PTGJJYCJQLQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ObjectiveC-BK7483FTZW48DYH6Y98LCBYWT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/MachO-CH9HURYYC7S47XCOUXAKVMO33.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/os_object-6P1EMIINF13M5QR0J00LIMUEO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/os_workgroup-1S4BKFRK9YO905MQE5ZV1G8Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Spatial-6NIFG3VWJQ736SQRAYC230FDU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Dispatch-1F2TLFR6BEK0U8KRL6M18O8YU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreFoundation-9KTC65A6BRF4H5AH97WVAJKAY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/XPC-5FZ5N97GFEZPKDSGMZ97O9WT3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/os-423ZOCABPSVW8YST8PUIQRV81.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Security-98GOMV1CRAYYLPTFPES24V59D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CFNetwork-C5ACLR4ATPZOODL2KQDFW0NTK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreGraphics-EX37VM5KV13CVGBTKMDYK1YD0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Foundation-94Y4JH9YPX4UBLRT7PS0LNX71.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreText-1BO2HYJ8TGL0R9E2AOR17CTDU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ImageIO-8UI6D47RVM4KI7MXMGY1XYY8S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UserNotifications-3696S8OCDU75SOFYJLY861DR4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/IOSurface-EFXG0XX1LHG13RL93LMB6102A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UniformTypeIdentifiers-2JMGBKASZSLM32R0JULXABODU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/OSLog-1SMKQLR8NHEPD4VSSSUPPE7CB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Accessibility-51CR9N3N3RSVVAS65GE03F2AC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreTransferable-2LN6GV8PLM2CUEPWVNN9JS3MM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UIUtilities-AVRYQY07IB1AGXYJI56Y6BTDX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Symbols-3I5K05POLPYRJGUI2QMPBPQJR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreData-BS8PDTYLNVL2M3FJCC1B1UHZ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/DataDetection-6U61OP021II59FPP29ZQWS88I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/FileProvider-DU2SVV7DEWXKSQM95GOO6X82Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Metal-3MOLHH9G8MCHFHM7PI7YULSE8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/OpenGLES-D0718KHEHXJTX0UCQZF3AWTPY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreVideo-3XRP8ITAO9WNHO2PQLMRA4CDM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreImage-DIJG4DISB2UD3EJSPY4AADPN6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/QuartzCore-9MZG7CWUGLX73753O7URQ2FJZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUICore-6J8UTZW8U4DQG1AEVXF9QD1OL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UIKit-ALPR92KN111I389U3ZKLNE4X2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUI-47STU7E2ZC1OA84HHT4GYDKCT.pcm
+
+SwiftCompile normal arm64 Compiling\ ShareViewController.swift,\ SharedJobDraft.swift [REPOSITORY]/ios/JobGenieShare/ShareViewController.swift [REPOSITORY]/ios/Shared/SharedJobDraft.swift /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /tmp/jobgenie-exports-release/ModuleCache.noindex/ObjectiveC-BK7483FTZW48DYH6Y98LCBYWT.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/OpenGLES-D0718KHEHXJTX0UCQZF3AWTPY.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/XPC-5FZ5N97GFEZPKDSGMZ97O9WT3.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/MachO-CH9HURYYC7S47XCOUXAKVMO33.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/OSLog-1SMKQLR8NHEPD4VSSSUPPE7CB.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Spatial-6NIFG3VWJQ736SQRAYC230FDU.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/sys_types-6W7D05KBSKLIYQT4ZM8VHTZ0T.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CFNetwork-C5ACLR4ATPZOODL2KQDFW0NTK.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/os_workgroup-1S4BKFRK9YO905MQE5ZV1G8Y.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/DataDetection-6U61OP021II59FPP29ZQWS88I.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation1-AY5PN9DT8F8Q32T6ZQDO7Y38R.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreGraphics-EX37VM5KV13CVGBTKMDYK1YD0.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_SwiftConcurrencyShims-8OFP6Z23PL6UPEW8WSUXM9MOQ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUI-47STU7E2ZC1OA84HHT4GYDKCT.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Accessibility-51CR9N3N3RSVVAS65GE03F2AC.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation3-54PRPFYTE302FWNHUABHHGDVK.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/IOSurface-EFXG0XX1LHG13RL93LMB6102A.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/DeveloperToolsSupport-2X0Z6LCJI1R26K2R3FCA5WZP6.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreData-BS8PDTYLNVL2M3FJCC1B1UHZ0.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_limits-7Z3A3HAZ95LX5GF26CGUM7250.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftShims-C9SPVPT2PQ8I0O2REHGMONOI2.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/FileProvider-DU2SVV7DEWXKSQM95GOO6X82Z.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UniformTypeIdentifiers-2JMGBKASZSLM32R0JULXABODU.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stddef-8OFZXRSXZCHFBZFBZFHPXEJDU.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrauth-4GFAY0ZLWST0SZ4C55FW90D4M.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreVideo-3XRP8ITAO9WNHO2PQLMRA4CDM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UIKit-ALPR92KN111I389U3ZKLNE4X2.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_intrinsics-7L4VS15POPX8DHLUU0II5SYYI.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdatomic-7RR1K2RTG71NCM9W2WLNWQ0XY.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_AvailabilityInternal-43TH4YAC9KZXY4I05FTT9R11X.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UserNotifications-3696S8OCDU75SOFYJLY861DR4.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation2-6PE5163PPMZHLIW0UXO8ZXDHC.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/os_object-6P1EMIINF13M5QR0J00LIMUEO.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdint-F10WCU55JMY6D60SQINSLVAZO.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreImage-DIJG4DISB2UD3EJSPY4AADPN6.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ImageIO-8UI6D47RVM4KI7MXMGY1XYY8S.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/simd-CPIYVPMPVH0BX9PTGJJYCJQLQ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreText-1BO2HYJ8TGL0R9E2AOR17CTDU.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Metal-3MOLHH9G8MCHFHM7PI7YULSE8.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Foundation-94Y4JH9YPX4UBLRT7PS0LNX71.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Darwin-13RB9L3LTLXYSF6T0TGKZQS4N.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUICore-6J8UTZW8U4DQG1AEVXF9QD1OL.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/os-423ZOCABPSVW8YST8PUIQRV81.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_tgmath-5GHTZZMFW3P05IDE8XT8964SD.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UIUtilities-AVRYQY07IB1AGXYJI56Y6BTDX.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_float-DW481S5L2BAH1GDSCQ7B0FPXF.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/QuartzCore-9MZG7CWUGLX73753O7URQ2FJZ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreTransferable-2LN6GV8PLM2CUEPWVNN9JS3MM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Symbols-3I5K05POLPYRJGUI2QMPBPQJR.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrcheck-58EAPOJBJNWDY9N7Q3OLDX9AW.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdarg-9QATBK7JRWZ0N2XZV1LN2LW44.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_inttypes-DZXTI30B1O3FFWWOJML5VAXAJ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Security-98GOMV1CRAYYLPTFPES24V59D.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Dispatch-1F2TLFR6BEK0U8KRL6M18O8YU.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreFoundation-9KTC65A6BRF4H5AH97WVAJKAY.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdbool-83MQ0DL5D2TSFVVWJ6TCBUNCF.pcm /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-dependencies-1.json (in target 'JobGenieShare' from project 'JobGenie')
+
+CompileSwift normal arm64 (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling ShareViewController.swift, SharedJobDraft.swift (in target 'JobGenieShare' from project 'JobGenie')
+
+SwiftDriver\ Compilation\ Requirements JobGenieShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name JobGenieShare -O -whole-module-optimization -enforce-exclusivity\=checked @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftFileList -enable-upcoming-feature StrictConcurrency -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -target arm64-apple-ios17.0 -g -module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64 -c -num-threads 12 -Xcc -ivfsstatcache -Xcc /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache -output-file-map /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -sdk-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/jobgenie-exports-release/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-generated-files.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-own-target-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare-project-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/include -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources-normal/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-Swift.h -working-directory [REPOSITORY]/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources/JobGenieShare-Swift.h /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-Swift.h (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-swiftHeaderTool -arch arm64 /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-Swift.h -o /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/DerivedSources/JobGenieShare-Swift.h
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/arm64-apple-ios.swiftmodule /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftmodule (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftmodule /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/arm64-apple-ios.swiftdoc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftdoc (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftdoc /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/arm64-apple-ios.abi.json /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.abi.json (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.abi.json /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftsourceinfo (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftsourceinfo /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/JobGenieShare normal (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -Os -L/tmp/jobgenie-exports-release/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F/tmp/jobgenie-exports-release/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -filelist /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_lto.o -Xlinker -dependency_info -Xlinker /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_dependency_info.dat -e _NSExtensionMain -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.swiftmodule @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare-linker-args.resp -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/JobGenieShare
+
+SwiftDriver JobGenie normal arm64 com.apple.xcode.tools.swift.compiler (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name JobGenie -O -whole-module-optimization -enforce-exclusivity\=checked @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftFileList -enable-upcoming-feature StrictConcurrency -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -target arm64-apple-ios17.0 -g -module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64 -c -num-threads 12 -Xcc -ivfsstatcache -Xcc /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache -output-file-map /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -sdk-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/jobgenie-exports-release/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-generated-files.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-own-target-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-project-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/include -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources-normal/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-Swift.h -working-directory [REPOSITORY]/ios -no-emit-module-separately-wmo
+
+ExtractAppIntentsMetadata (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name JobGenieShare --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.enfoirer.jobgenie.JobGenieShare --output /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex --target-triple arm64-apple-ios17.0 --binary-file /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/JobGenieShare --dependency-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare_dependency_info.dat --stringsdata-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftFileList --metadata-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyMetadataFileList --static-metadata-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/Objects-normal/arm64/JobGenieShare.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 20:35:40.864 appintentsmetadataprocessor[46767:7854519] Starting appintentsmetadataprocessor export
+2026-12-04 20:35:40.865 appintentsmetadataprocessor[46767:7854519] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+GenerateDSYMFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex.dSYM /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/JobGenieShare (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/JobGenieShare -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex.dSYM
+
+AppIntentsSSUTraining (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/Info.plist --temp-dir-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/ssu --bundle-id com.enfoirer.jobgenie.JobGenieShare --product-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex --extracted-metadata-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/Metadata.appintents --metadata-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenieShare.build/JobGenieShare.DependencyMetadataFileList --archive-ssu-assets
+2026-12-04 20:35:40.882 appintentsnltrainingprocessor[46769:7854523] Parsing options for appintentsnltrainingprocessor
+2026-12-04 20:35:40.883 appintentsnltrainingprocessor[46769:7854523] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-RegisterExecutionPolicyException /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex
+
+Touch /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex (in target 'JobGenieShare' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /usr/bin/touch -c /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex
+
+CompileXCStrings /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/ [REPOSITORY]/ios/JobGenie/Localizable.xcstrings (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcstringstool compile --output-directory /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build [REPOSITORY]/ios/JobGenie/Localizable.xcstrings
+
+SwiftDriver\ Compilation JobGenie normal arm64 com.apple.xcode.tools.swift.compiler (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name JobGenie -O -whole-module-optimization -enforce-exclusivity\=checked @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftFileList -enable-upcoming-feature StrictConcurrency -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -target arm64-apple-ios17.0 -g -module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64 -c -num-threads 12 -Xcc -ivfsstatcache -Xcc /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache -output-file-map /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -sdk-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/jobgenie-exports-release/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-generated-files.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-own-target-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-project-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/include -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources-normal/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-Swift.h -working-directory [REPOSITORY]/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stddef-8JIRX4USWB9Q7RLLKROANHZ6Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/DeveloperToolsSupport-CM3WE04BJJONZ5QCATJ5OQ50F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrauth-3RZ5R35CKGGKTTBYP02LVCWFF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_AvailabilityInternal-5OV0IHF6E40PFJR5ZWQ1JJLQ6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdbool-CYNX3U7HCTA97E8OAA547XPTA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdarg-4J35IFISGWQKTUFK7QHTG8U88.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_float-C3BZOZ2WOE9A3UUNYLWOWLZOB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftShims-24NUA4MUB5F5J81YD981JWGCK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_SwiftConcurrencyShims-DRZG5CWX8ZILM6LBGTRL333KM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrcheck-4E80Z8ZOV2X9JFGKZKMNN7P20.pcm
+
+CopyStringsFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/en.lproj/Localizable.strings /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/en.lproj/Localizable.strings (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/en.lproj -- /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/en.lproj/Localizable.strings
+/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/en.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'JobGenie' from project 'JobGenie')
+
+CopyStringsFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/zh-Hans.lproj/Localizable.strings /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/zh-Hans.lproj/Localizable.strings (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/zh-Hans.lproj -- /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/zh-Hans.lproj/Localizable.strings
+/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/zh-Hans.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'JobGenie' from project 'JobGenie')
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation1-DGX0OXAAKOMZL8KHEPCVHDK17.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation2-B8OJMK7LL0B5810H8JH3L6QJL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_limits-BLOJH892YLFC1IOLL8IA6Z71E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ExtensionFoundation-62M8BPDBX8BU5F7YG6RC5MXBB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/sys_types-2IN4TRXQ4U2RAX7MF79LZ2CJ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_tgmath-7COR1ZLHYFTR112ZIE99VJ25R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdint-BLBAE8HZA1FVEKAR0YWGSISW3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_intrinsics-462IRAQ7WV4ZQCUUZ74ESVF7T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdatomic-8VDIGVCPO52CYYY0J7PKP2MQN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation3-7PSM5FE12E45Z5UKFO99BDNPZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_inttypes-1HBKA1P2JKC8I99R219F1TWMC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Darwin-5VWD71BD8C0CFEHBG8XYVU8WM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/simd-6RLOFHNPFKQLHWCMXLFNST61U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ObjectiveC-3WQOXFB4VK62SBGMHHNEUNJRX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/MachO-96LA9TXW75F9O2LW94DKLZ9N5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/os_object-EJLQFL3ZO73XDZWAJJPNT5N96.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/os_workgroup-5XCTIWREBE30LZ07Z0MIWWVU1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Spatial-NPI3B4VCFMK7R7XIP0FZFM5E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Dispatch-64TC5GCLA5QPHD9XWYTDTFVIE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/dnssd-83PNWQNREOO9PQIMDR614K4Q4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/XPC-6EOYGISOEQILAFF8B6PS377YU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreFoundation-51EC6OPM517NCGD8L8NII1D42.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/os-ARLJ39KMZ4Y6DSIDSRT13PLD5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Security-EMKI06KJ77WEH2UO0JKKPGJOM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CFNetwork-D0BL5UU197BXJFTGQG42UMPDW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreGraphics-52HKNUED2IXB2I2PUOMAKCRKN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Foundation-3F9COXCDB685LC4Z2XXW7RFQD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreText-R3ALQHMZOPSA2GORB7XEHQUL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ImageIO-CNJ0VE5ZQPCTUYR0JZVHKO48F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/IOSurface-AN4AP6715ZXCL6IWO53JAHBIJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/LocalAuthentication-E5XSFI87M4W6CUMJ5S3LRKX22.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Symbols-7D3JHOUWB69KISXSA8W3T8BTF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/DataDetection-3GU33JASNTKFHJVJ0S84FQU32.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreTransferable-E0FLD1INOSGX1TB715FFLIISV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/OSLog-AC6MXI1GUWW5JFISV2PZDXIVV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreData-F5629BA5NPZ3E4SHCLCHF3Z8G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/FileProvider-AO8JD515OKKB84U6K5US8MISZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Accessibility-CTIBR7GFWK4TFTACMQPF6H84E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Network-2TDN435VF2YS9KMFSOF2CFWQT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UIUtilities-81AH18E5UA9LK3ZP3EPO1JZEG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UserNotifications-5P47PL8TFB2CVDYXKOALH67HQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UniformTypeIdentifiers-9R3LIJYJCJMY5LUSSBNDFHLU2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/Metal-C3D5AKQ17CXKI8KQORULUGUOW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/OpenGLES-1CCU59PAOQFGBD3BFNBNTEM06.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/QuickLookThumbnailing-7SYBHYAO24VIIVLIXD0AJ46S5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreVideo-12KIZRNP214EBY2OQTOR3LNUP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreImage-BOW8EBZXJLQT52UE3G4ID0ID.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/QuartzCore-8I34D6PC654SZX0EFYH0IIRVI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUICore-ESNXD23OLGO07UNT296R4IYS7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/UIKit-EEXYA44WF3A55ZMGWDOUDX5MP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/ExtensionKit-11OGGTJ1ZW9GJ39Y77IRFU6SW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/AuthenticationServices-1MLIGZVH2QL6WF3YUT8GHDJ4Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/PDFKit-2WFC1JVDYUZHRWGLCOPDUK0KM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUI-DBNAV5A2KJAJ7ANYVL90ZAJM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/jobgenie-exports-release/ModuleCache.noindex/QuickLook-BU8D5U3G415KT6EZAO1WYLRWV.pcm
+
+SwiftCompile normal arm64 Compiling\ APIClient.swift,\ Analytics.swift,\ AppModel.swift,\ Attachments.swift,\ BulkActions.swift,\ DataExport.swift,\ Feedback.swift,\ FollowUpTasks.swift,\ History.swift,\ JobDocuments.swift,\ Localization.swift,\ Mail.swift,\ MailAuthorization.swift,\ Models.swift,\ Onboarding.swift,\ PresentationSafety.swift,\ PushNotifications.swift,\ Reminders.swift,\ Schedule.swift,\ SessionVault.swift,\ AccountView.swift,\ AnalyticsView.swift,\ ApplicationsView.swift,\ AttachmentsView.swift,\ BulkControls.swift,\ Components.swift,\ DataExportView.swift,\ FeedbackView.swift,\ FollowUpTasksView.swift,\ HistoryEditor.swift,\ JobDocumentsView.swift,\ MailView.swift,\ OnboardingView.swift,\ RemindersView.swift,\ ScheduleEditor.swift,\ ScheduleView.swift,\ SharedJobsView.swift,\ WelcomeView.swift,\ JobGenieApp.swift,\ SharedJobDraft.swift [REPOSITORY]/ios/JobGenie/Core/APIClient.swift [REPOSITORY]/ios/JobGenie/Core/Analytics.swift [REPOSITORY]/ios/JobGenie/Core/AppModel.swift [REPOSITORY]/ios/JobGenie/Core/Attachments.swift [REPOSITORY]/ios/JobGenie/Core/BulkActions.swift [REPOSITORY]/ios/JobGenie/Core/DataExport.swift [REPOSITORY]/ios/JobGenie/Core/Feedback.swift [REPOSITORY]/ios/JobGenie/Core/FollowUpTasks.swift [REPOSITORY]/ios/JobGenie/Core/History.swift [REPOSITORY]/ios/JobGenie/Core/JobDocuments.swift [REPOSITORY]/ios/JobGenie/Core/Localization.swift [REPOSITORY]/ios/JobGenie/Core/Mail.swift [REPOSITORY]/ios/JobGenie/Core/MailAuthorization.swift [REPOSITORY]/ios/JobGenie/Core/Models.swift [REPOSITORY]/ios/JobGenie/Core/Onboarding.swift [REPOSITORY]/ios/JobGenie/Core/PresentationSafety.swift [REPOSITORY]/ios/JobGenie/Core/PushNotifications.swift [REPOSITORY]/ios/JobGenie/Core/Reminders.swift [REPOSITORY]/ios/JobGenie/Core/Schedule.swift [REPOSITORY]/ios/JobGenie/Core/SessionVault.swift [REPOSITORY]/ios/JobGenie/Features/AccountView.swift [REPOSITORY]/ios/JobGenie/Features/AnalyticsView.swift [REPOSITORY]/ios/JobGenie/Features/ApplicationsView.swift [REPOSITORY]/ios/JobGenie/Features/AttachmentsView.swift [REPOSITORY]/ios/JobGenie/Features/BulkControls.swift [REPOSITORY]/ios/JobGenie/Features/Components.swift [REPOSITORY]/ios/JobGenie/Features/DataExportView.swift [REPOSITORY]/ios/JobGenie/Features/FeedbackView.swift [REPOSITORY]/ios/JobGenie/Features/FollowUpTasksView.swift [REPOSITORY]/ios/JobGenie/Features/HistoryEditor.swift [REPOSITORY]/ios/JobGenie/Features/JobDocumentsView.swift [REPOSITORY]/ios/JobGenie/Features/MailView.swift [REPOSITORY]/ios/JobGenie/Features/OnboardingView.swift [REPOSITORY]/ios/JobGenie/Features/RemindersView.swift [REPOSITORY]/ios/JobGenie/Features/ScheduleEditor.swift [REPOSITORY]/ios/JobGenie/Features/ScheduleView.swift [REPOSITORY]/ios/JobGenie/Features/SharedJobsView.swift [REPOSITORY]/ios/JobGenie/Features/WelcomeView.swift [REPOSITORY]/ios/JobGenie/JobGenieApp.swift [REPOSITORY]/ios/Shared/SharedJobDraft.swift /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/PDFKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/QuickLookThumbnailing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/AuthenticationServices.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CryptoKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/ExtensionFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/ExtensionKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_QuickLook_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/QuickLook.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/LocalAuthentication.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.0/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreData-F5629BA5NPZ3E4SHCLCHF3Z8G.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_limits-BLOJH892YLFC1IOLL8IA6Z71E.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/LocalAuthentication-E5XSFI87M4W6CUMJ5S3LRKX22.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreFoundation-51EC6OPM517NCGD8L8NII1D42.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UIKit-EEXYA44WF3A55ZMGWDOUDX5MP.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUICore-ESNXD23OLGO07UNT296R4IYS7.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdint-BLBAE8HZA1FVEKAR0YWGSISW3.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreVideo-12KIZRNP214EBY2OQTOR3LNUP.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Network-2TDN435VF2YS9KMFSOF2CFWQT.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Accessibility-CTIBR7GFWK4TFTACMQPF6H84E.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreTransferable-E0FLD1INOSGX1TB715FFLIISV.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/os_object-EJLQFL3ZO73XDZWAJJPNT5N96.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/sys_types-2IN4TRXQ4U2RAX7MF79LZ2CJ4.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ExtensionKit-11OGGTJ1ZW9GJ39Y77IRFU6SW.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/FileProvider-AO8JD515OKKB84U6K5US8MISZ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdbool-CYNX3U7HCTA97E8OAA547XPTA.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreGraphics-52HKNUED2IXB2I2PUOMAKCRKN.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/dnssd-83PNWQNREOO9PQIMDR614K4Q4.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_inttypes-1HBKA1P2JKC8I99R219F1TWMC.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UIUtilities-81AH18E5UA9LK3ZP3EPO1JZEG.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Darwin-5VWD71BD8C0CFEHBG8XYVU8WM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_float-C3BZOZ2WOE9A3UUNYLWOWLZOB.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Symbols-7D3JHOUWB69KISXSA8W3T8BTF.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation3-7PSM5FE12E45Z5UKFO99BDNPZ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Dispatch-64TC5GCLA5QPHD9XWYTDTFVIE.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ImageIO-CNJ0VE5ZQPCTUYR0JZVHKO48F.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ObjectiveC-3WQOXFB4VK62SBGMHHNEUNJRX.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdatomic-8VDIGVCPO52CYYY0J7PKP2MQN.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stdarg-4J35IFISGWQKTUFK7QHTG8U88.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/DeveloperToolsSupport-CM3WE04BJJONZ5QCATJ5OQ50F.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftShims-24NUA4MUB5F5J81YD981JWGCK.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Metal-C3D5AKQ17CXKI8KQORULUGUOW.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/SwiftUI-DBNAV5A2KJAJ7ANYVL90ZAJM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Spatial-NPI3B4VCFMK7R7XIP0FZFM5E.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_AvailabilityInternal-5OV0IHF6E40PFJR5ZWQ1JJLQ6.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_SwiftConcurrencyShims-DRZG5CWX8ZILM6LBGTRL333KM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrcheck-4E80Z8ZOV2X9JFGKZKMNN7P20.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/PDFKit-2WFC1JVDYUZHRWGLCOPDUK0KM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/OSLog-AC6MXI1GUWW5JFISV2PZDXIVV.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/OpenGLES-1CCU59PAOQFGBD3BFNBNTEM06.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/simd-6RLOFHNPFKQLHWCMXLFNST61U.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/os-ARLJ39KMZ4Y6DSIDSRT13PLD5.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_tgmath-7COR1ZLHYFTR112ZIE99VJ25R.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreText-R3ALQHMZOPSA2GORB7XEHQUL.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Foundation-3F9COXCDB685LC4Z2XXW7RFQD.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/QuickLookThumbnailing-7SYBHYAO24VIIVLIXD0AJ46S5.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CFNetwork-D0BL5UU197BXJFTGQG42UMPDW.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UniformTypeIdentifiers-9R3LIJYJCJMY5LUSSBNDFHLU2.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/DataDetection-3GU33JASNTKFHJVJ0S84FQU32.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ExtensionFoundation-62M8BPDBX8BU5F7YG6RC5MXBB.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/QuickLook-BU8D5U3G415KT6EZAO1WYLRWV.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/XPC-6EOYGISOEQILAFF8B6PS377YU.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/IOSurface-AN4AP6715ZXCL6IWO53JAHBIJ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_intrinsics-462IRAQ7WV4ZQCUUZ74ESVF7T.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation1-DGX0OXAAKOMZL8KHEPCVHDK17.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/CoreImage-BOW8EBZXJLQT52UE3G4ID0ID.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/ptrauth-3RZ5R35CKGGKTTBYP02LVCWFF.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/UserNotifications-5P47PL8TFB2CVDYXKOALH67HQ.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_Builtin_stddef-8JIRX4USWB9Q7RLLKROANHZ6Z.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/os_workgroup-5XCTIWREBE30LZ07Z0MIWWVU1.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/Security-EMKI06KJ77WEH2UO0JKKPGJOM.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/MachO-96LA9TXW75F9O2LW94DKLZ9N5.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/_DarwinFoundation2-B8OJMK7LL0B5810H8JH3L6QJL.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/AuthenticationServices-1MLIGZVH2QL6WF3YUT8GHDJ4Y.pcm /tmp/jobgenie-exports-release/ModuleCache.noindex/QuartzCore-8I34D6PC654SZX0EFYH0IIRVI.pcm /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-dependencies-1.json (in target 'JobGenie' from project 'JobGenie')
+
+CompileSwift normal arm64 (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling APIClient.swift, Analytics.swift, AppModel.swift, Attachments.swift, BulkActions.swift, DataExport.swift, Feedback.swift, FollowUpTasks.swift, History.swift, JobDocuments.swift, Localization.swift, Mail.swift, MailAuthorization.swift, Models.swift, Onboarding.swift, PresentationSafety.swift, PushNotifications.swift, Reminders.swift, Schedule.swift, SessionVault.swift, AccountView.swift, AnalyticsView.swift, ApplicationsView.swift, AttachmentsView.swift, BulkControls.swift, Components.swift, DataExportView.swift, FeedbackView.swift, FollowUpTasksView.swift, HistoryEditor.swift, JobDocumentsView.swift, MailView.swift, OnboardingView.swift, RemindersView.swift, ScheduleEditor.swift, ScheduleView.swift, SharedJobsView.swift, WelcomeView.swift, JobGenieApp.swift, SharedJobDraft.swift (in target 'JobGenie' from project 'JobGenie')
+
+SwiftDriver\ Compilation\ Requirements JobGenie normal arm64 com.apple.xcode.tools.swift.compiler (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name JobGenie -O -whole-module-optimization -enforce-exclusivity\=checked @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftFileList -enable-upcoming-feature StrictConcurrency -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -target arm64-apple-ios17.0 -g -module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64 -c -num-threads 12 -Xcc -ivfsstatcache -Xcc /tmp/jobgenie-exports-release/SDKStatCaches.noindex/iphoneos26.0-23A339-81ce72e5b06c9602b9d30b56f2eed08a.sdkstatcache -output-file-map /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -sdk-module-cache-path /tmp/jobgenie-exports-release/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/jobgenie-exports-release/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-generated-files.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-own-target-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie-project-headers.hmap -Xcc -I/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/include -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources-normal/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources/arm64 -Xcc -I/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-Swift.h -working-directory [REPOSITORY]/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources/JobGenie-Swift.h /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-Swift.h (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-swiftHeaderTool -arch arm64 /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-Swift.h -o /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/DerivedSources/JobGenie-Swift.h
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/arm64-apple-ios.abi.json /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.abi.json (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.abi.json /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/arm64-apple-ios.swiftdoc /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftdoc (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftdoc /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/arm64-apple-ios.swiftmodule /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftmodule (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftmodule /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftsourceinfo (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -rename /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftsourceinfo /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/JobGenie normal (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk -Os -L/tmp/jobgenie-exports-release/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -F/tmp/jobgenie-exports-release/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/tmp/jobgenie-exports-release/Build/Products/Release-iphoneos -filelist /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_lto.o -Xlinker -dependency_info -Xlinker /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.swiftmodule @/tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie-linker-args.resp -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/JobGenie
+
+Copy /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns/JobGenieShare.appex /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks -remove-static-executable /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -D -S -no_atom_info /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenieShare.appex/JobGenieShare -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns/JobGenieShare.appex/JobGenieShare
+ProcessInfoPlistFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Info.plist [REPOSITORY]/ios/JobGenie/Info.plist (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-infoPlistUtility [REPOSITORY]/ios/JobGenie/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -scanforprivacyfile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns/JobGenieShare.appex -requiredArchitecture arm64 -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Info.plist
+
+CopySwiftLibs /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/JobGenie --scan-folder /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Frameworks --scan-folder /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns --scan-folder /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/SystemExtensions --scan-folder /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Extensions --platform iphoneos --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name JobGenie --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.enfoirer.jobgenie --output /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app --target-triple arm64-apple-ios17.0 --binary-file /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/JobGenie --dependency-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie_dependency_info.dat --stringsdata-file /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftFileList --metadata-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyMetadataFileList --static-metadata-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/Objects-normal/arm64/JobGenie.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 20:36:00.183 appintentsmetadataprocessor[47131:7857621] Starting appintentsmetadataprocessor export
+2026-12-04 20:36:00.186 appintentsmetadataprocessor[47131:7857621] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+ValidateEmbeddedBinary /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns/JobGenieShare.appex (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/PlugIns/JobGenieShare.appex -info-plist-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Info.plist
+
+GenerateDSYMFile /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app.dSYM /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/JobGenie (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/JobGenie -o /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app.dSYM
+
+AppIntentsSSUTraining (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Info.plist --temp-dir-path /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/ssu --bundle-id com.enfoirer.jobgenie --product-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app --extracted-metadata-path /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app/Metadata.appintents --metadata-file-list /tmp/jobgenie-exports-release/Build/Intermediates.noindex/JobGenie.build/Release-iphoneos/JobGenie.build/JobGenie.DependencyMetadataFileList --archive-ssu-assets
+2026-12-04 20:36:00.203 appintentsnltrainingprocessor[47135:7857628] Parsing options for appintentsnltrainingprocessor
+2026-12-04 20:36:00.204 appintentsnltrainingprocessor[47135:7857628] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-RegisterExecutionPolicyException /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app
+
+Validate /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    builtin-validationUtility /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app -validate-for-store -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app (in target 'JobGenie' from project 'JobGenie')
+    cd [REPOSITORY]/ios
+    /usr/bin/touch -c /tmp/jobgenie-exports-release/Build/Products/Release-iphoneos/JobGenie.app
+
+** BUILD SUCCEEDED **
+

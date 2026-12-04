@@ -1,0 +1,24 @@
+{
+  "environment": "isolated NextAuth, MongoDB and Chrome",
+  "kindsDownloaded": [
+    "applications",
+    "history",
+    "tasks"
+  ],
+  "rowCounts": {
+    "applications": 3,
+    "history": 6,
+    "tasks": 1
+  },
+  "chineseAndEmojiRoundTrip": true,
+  "commaQuoteAndNewlineRoundTrip": true,
+  "formulaValuesRemainText": true,
+  "includesArchivedAndCompleted": true,
+  "foreignScopeStatuses": [
+    404,
+    404,
+    404
+  ],
+  "scopedUTCCount": 1,
+  "failureDidNotDownloadJSON": true
+}
