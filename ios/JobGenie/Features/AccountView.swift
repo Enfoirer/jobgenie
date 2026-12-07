@@ -56,7 +56,12 @@ struct AccountView: View {
                     Text("网页版与 App 共用账号数据，浏览器需单独登录。系统通知按设备管理，退出账号会关闭此设备通知。") .font(.footnote).foregroundStyle(.secondary)
                 }
             }
-            Section { Button(LocalizedStringKey(model.isDemo ? "退出演示" : "退出登录"), role: .destructive) { confirmingSignOut = true }.accessibilityIdentifier("account.signout") }
+            Section {
+                if !model.isDemo {
+                    NavigationLink { DeleteAccountView() } label: { Label("注销账号", systemImage: "person.crop.circle.badge.minus").foregroundStyle(.red) }.accessibilityIdentifier("account.delete.open")
+                }
+                Button(LocalizedStringKey(model.isDemo ? "退出演示" : "退出登录"), role: .destructive) { confirmingSignOut = true }.accessibilityIdentifier("account.signout")
+            }
         }.localizedNavigationTitle("我的")
         .confirmationDialog(LocalizedStringKey(model.isDemo ? "退出后将清除演示改动" : "退出此设备的登录？"), isPresented: $confirmingSignOut, titleVisibility: .visible) {
             Button("确认退出", role: .destructive) { Task { await model.signOut() } }

@@ -100,6 +100,10 @@ final class FeedbackCoordinator: ObservableObject {
         shownThisSession = false; invitationRequest = UUID().uuidString; pendingInvitation = nil
         foregroundSince = nil; foregroundSeconds = 0; lastInteraction = 0
     }
+    func forgetAccount(_ owner: String) {
+        defaults.removeObject(forKey: "jobgenie.feedback.\(api.baseURL.absoluteString).\(owner)")
+        if userID == owner { reset() }
+    }
     func setForeground(_ active: Bool, uptime: TimeInterval = ProcessInfo.processInfo.systemUptime) {
         if active { if foregroundSince == nil { foregroundSince = uptime }; lastInteraction = uptime }
         else if let since = foregroundSince { foregroundSeconds += max(0, uptime - since); foregroundSince = nil }

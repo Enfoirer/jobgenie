@@ -30,6 +30,7 @@ import ProductFeedback from '../../lib/models/ProductFeedback.js';
 import { createJob, addHistory } from '../../lib/jobs/jobMutations.js';
 import { verifySavedExports } from './verify-saved-exports.mjs';
 import { verifyHistoryWeb } from './verify-history-web.mjs';
+import { accountDataModels } from '../../lib/account/deletion.js';
 
 const device = process.env.IOS_SIMULATOR_ID;
 assert(device, 'Set IOS_SIMULATOR_ID from xcrun simctl list devices available.');
@@ -90,7 +91,19 @@ def visit(node):
 visit(data)
 with open(sys.argv[2],'wb') as f: plistlib.dump(data,f)
 `, join(products, files[0]), runFile, base]);
-  if (process.argv.includes('--exports-only')) {
+  if (process.argv.includes('--deletion-only')) {
+    await Promise.all(accountDataModels.map(model=>model.init()));
+    for (const model of accountDataModels) await model.collection.insertOne({userId:user._id,jobId:user._id,accountId:user._id,messageId:'native-cleanup-fixture',kind:'resume',version:1,company:'Native deletion fixture',position:'Engineer',status:'applied',dateApplied:new Date(),createdAt:new Date(),fileData:Buffer.from('synthetic private bytes'),accessToken:'synthetic-token'});
+    await FeedbackProfile.collection.insertOne({_id:user._id,campaign:'ios-product-v1',firstSeenAt:new Date(),activeDays:[],invitations:[]});
+    const foreignBefore=await Promise.all([User,...accountDataModels].map(model=>model.find(model===User?{_id:foreign._id}:{userId:foreign._id}).lean()));
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/AccountDeletionUITests/testRealAccountDeletionConfirmationFailureCleanupAndRelaunch','-resultBundlePath',join(work,'deletion-native.xcresult')]);
+    assert.equal(await User.countDocuments({_id:user._id}),0);
+    for(const model of accountDataModels) assert.equal(await model.countDocuments({userId:user._id}),0,model.modelName);
+    assert.equal(await FeedbackProfile.countDocuments({_id:user._id}),0);
+    const foreignAfter=await Promise.all([User,...accountDataModels].map(model=>model.find(model===User?{_id:foreign._id}:{userId:foreign._id}).lean()));assert.deepEqual(foreignAfter,foreignBefore);
+    await writeFile(join(work,'native-deletion-example.json'),JSON.stringify({environment:'isolated NextAuth, MongoDB and iPhone',realNativeDeletion:true,explicitConfirmationAndCancel:true,incorrectPasswordRecovery:true,allOwnedCollectionsEmpty:true,binaryAttachmentsAndVersionsRemoved:true,foreignRecordsUnchanged:true,relaunchShowsLogin:true},null,2));
+    console.log('PASS real native deletion, confirmation/cancel/password recovery, all-collection cleanup, foreign isolation and signed-out relaunch.');
+  } else if (process.argv.includes('--exports-only')) {
     await FollowUpTask.init();
     const {job:nativeJob}=await createJob(user._id,{company:'Native Export Fixture 中文',position:'=1+1',notes:'Comma, "quote"\r\nNative notes',dateApplied:'2026-12-03T16:00:00.123Z'});
     const {job:archivedJob}=await createJob(user._id,{company:'Archived export fixture',position:'Engineer'});await archiveJob(user._id,archivedJob._id,true);

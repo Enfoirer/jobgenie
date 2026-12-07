@@ -6,6 +6,7 @@ final class AppModel: ObservableObject {
     @Published var isDemo = false
     @Published var isRestoring = true
     @Published var isSigningIn = false
+    @Published var accountDeletionBusy = false
     @Published var authMessage: UserMessage?
     @Published var lastErrorReference: String?
     @Published var jobs: [Job] = []
@@ -74,16 +75,22 @@ final class AppModel: ObservableObject {
     }
 
     func restore() async {
+        let current = generation
         defer { isRestoring = false }
-        do { user = try await api.restore() }
-        catch { authMessage = message(error) }
+        do { let restored = try await api.restore(); if current == generation { user = restored } }
+        catch { if current == generation { authMessage = message(error) } }
     }
     func signIn(email: String, password: String, remember: Bool) async {
         guard !isSigningIn else { return }
         isSigningIn = true; authMessage = nil
+        let current = generation
         defer { isSigningIn = false }
-        do { user = try await api.signIn(email: email, password: password, remember: remember); lastErrorReference = nil; generation = UUID(); onboarding.reset(); jobsLoaded = false; scheduleLoaded = false; resetResources(); resetReminders() }
-        catch { authMessage = message(error) }
+        do {
+            let signedIn = try await api.signIn(email: email, password: password, remember: remember)
+            guard current == generation else { return }
+            user = signedIn; lastErrorReference = nil; generation = UUID(); onboarding.reset(); jobsLoaded = false; scheduleLoaded = false; resetResources(); resetReminders()
+        }
+        catch { if current == generation { authMessage = message(error) } }
     }
     func useDemo() {
         lastErrorReference = nil

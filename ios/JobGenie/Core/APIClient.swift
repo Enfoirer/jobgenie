@@ -1,12 +1,13 @@
 import Foundation
 
 enum APIError: LocalizedError, Equatable {
-    case unauthorized, credentials, rateLimited(Int), server, tracked(String), invalidResponse, secureStorage, configuration, invalidInput, notFound, conflict, fileTooLarge, unsupportedFile
+    case unauthorized, credentials, currentPassword, rateLimited(Int), server, tracked(String), invalidResponse, secureStorage, configuration, invalidInput, notFound, conflict, fileTooLarge, unsupportedFile
     var errorDescription: String? { userMessage.localized(locale: .current) }
     var userMessage: UserMessage {
         switch self {
         case .unauthorized: .text("登录已过期，请重新登录。")
         case .credentials: .text("邮箱或密码不正确。")
+        case .currentPassword: .text("当前密码不正确。")
         case .rateLimited(let seconds): .rateLimited(minutes: max(1, Int(ceil(Double(seconds) / 60))))
         case .server: .text("服务暂时不可用，请稍后重试。")
         case .tracked(let reference): .errorReference(reference)
@@ -175,6 +176,7 @@ final class APIClient {
         case 200..<300: break
         case 401: throw path == "api/auth/callback/credentials" ? APIError.credentials : APIError.unauthorized
         case 400, 422: throw APIError.invalidInput
+        case 403 where path == "api/account" && method == "DELETE": throw APIError.currentPassword
         case 403, 404: throw APIError.notFound
         case 409: throw APIError.conflict
         case 413: throw APIError.fileTooLarge
@@ -191,7 +193,8 @@ final class APIClient {
         }
         if (binary || csv) && data.count > AttachmentPolicy.maxBytes { throw APIError.fileTooLarge }
         // A session GET may rotate the encrypted cookie without extending its lifetime.
-        try saveSession()
+        // Deletion expires cookies; the terminal response must not require one.
+        if path != "api/account" || method != "DELETE" { try saveSession() }
         return data
     }
     static func form(_ values: [String: String]) -> Data {
@@ -207,7 +210,7 @@ final class APIClient {
         guard diagnosticsEnabled, !path.hasPrefix("api/monitoring/") else { return nil }
         // Only known route segments leave this process. No URL query, user ID,
         // request/response body, cookie, error text or credential is sent.
-        let allowed = Set(["api", "exports", "jobs", "status-history", "documents", "uploads", "download", "mail", "accounts", "status", "pending", "bulk", "schedule", "reminders", "settings", "stats", "feedback", "push", "register", "revoke", "resolve", "oauth", "google", "outlook", "native", "start", "finish", "cancel"])
+        let allowed = Set(["api", "account", "exports", "jobs", "status-history", "documents", "uploads", "download", "mail", "accounts", "status", "pending", "bulk", "schedule", "reminders", "settings", "stats", "feedback", "push", "register", "revoke", "resolve", "oauth", "google", "outlook", "native", "start", "finish", "cancel"])
         let parts = path.split(separator: "/").map(String.init)
         var safe: [String] = []
         for part in parts {

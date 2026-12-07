@@ -3,6 +3,7 @@ import { before, after, beforeEach, test } from 'node:test';
 import mongoose from 'mongoose';
 import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import UploadedFile from '../lib/models/UploadedFile.js';
+import User from '../lib/models/User.js';
 import { validateUpload } from '../lib/uploads/validate.js';
 import { MAX_UPLOAD_BYTES, MAX_REQUEST_BYTES, UPLOAD_TYPES, validateUploadMetadata } from '../lib/uploads/policy.js';
 import { attachmentFilename, createUploadHandler, readUploadBody } from '../lib/uploads/routeHandler.js';
@@ -21,10 +22,10 @@ let replica;
 before(async () => {
   process.env.MONGOMS_DOWNLOAD_DIR ||= '/private/tmp/jobgenie-mongodb-binaries';
   replica = await MongoMemoryReplSet.create({ replSet: { count: 1, storageEngine: 'wiredTiger' } });
-  await mongoose.connect(replica.getUri()); await UploadedFile.init();
+  await mongoose.connect(replica.getUri()); await Promise.all([UploadedFile.init(), User.init()]);
 });
 after(async () => { await mongoose.disconnect(); await replica?.stop(); });
-beforeEach(async () => { await UploadedFile.deleteMany({}); });
+beforeEach(async () => { await Promise.all([UploadedFile.deleteMany({}), User.deleteMany({})]); await User.create([{ _id: owner, email: 'upload-owner@example.test', password: 'test-only' }, { _id: other, email: 'upload-other@example.test', password: 'test-only' }]); });
 
 for (const [name, data, type] of [['resume.pdf', pdf, UPLOAD_TYPES.pdf], ['resume.docx', docx, UPLOAD_TYPES.docx], ['image.png', png, UPLOAD_TYPES.png], ['image.jpg', jpeg, UPLOAD_TYPES.jpg], ['image.JPEG', jpeg, UPLOAD_TYPES.jpeg]]) {
   test(`accepts matching ${name} and stores a canonical MIME type`, async () => {

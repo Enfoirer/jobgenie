@@ -63,6 +63,10 @@ final class OnboardingCoordinator: ObservableObject {
     private func persist() {
         if let key, let preference, let data = try? JSONEncoder().encode(preference) { defaults.set(data, forKey: key) }
     }
+    func forgetAccount(_ owner: String) {
+        defaults.removeObject(forKey: "jobgenie.onboarding.ios.\(api.baseURL.absoluteString).\(owner)")
+        if userID == owner { reset() }
+    }
     private func receive(_ status: OnboardingStatus) {
         if let outcome = status.outcome {
             handled = true; preference = OnboardingPreference(outcome: outcome, pending: false); persist()

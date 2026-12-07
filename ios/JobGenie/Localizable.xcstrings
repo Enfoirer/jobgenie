@@ -7649,8 +7649,18 @@
     "导出超过 5,000 行或 4 MB，请选择单个申请后重试。": {
       "extractionState": "manual",
       "localizations": {
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "导出超过 5,000 行或 4 MB，请选择单个申请后重试。" } },
-        "en": { "stringUnit": { "state": "translated", "value": "Export exceeds 5,000 rows or 4 MB. Choose a single application and retry." } }
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出超过 5,000 行或 4 MB，请选择单个申请后重试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export exceeds 5,000 rows or 4 MB. Choose a single application and retry."
+          }
+        }
       }
     },
     "导出的文件包含个人求职数据，请自行保管。附件、邮件内容和凭据不在导出范围内。": {
@@ -7666,6 +7676,244 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exports contain your private job-search data. Manage saved files yourself. Attachments, mailbox contents and credentials are excluded."
+          }
+        }
+      }
+    },
+    "当前密码不正确。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前密码不正确。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current password is incorrect."
+          }
+        }
+      }
+    },
+    "账号及关联数据已永久删除。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "账号及关联数据已永久删除。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your account and associated data have been permanently deleted."
+          }
+        }
+      }
+    },
+    "先导出你的数据": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先导出你的数据"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export your data first"
+          }
+        }
+      }
+    },
+    "注销将永久删除账号、申请与历史、跟进任务、附件与简历版本、邮箱凭据与已存邮件、反馈、授权记录和通知设备绑定。所有登录会话将失效。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "注销将永久删除账号、申请与历史、跟进任务、附件与简历版本、邮箱凭据与已存邮件、反馈、授权记录和通知设备绑定。所有登录会话将失效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deletion permanently removes your account, applications and history, follow-up tasks, attachments and document versions, mailbox credentials and stored mail, feedback, authorization attempts and notification device bindings. All sessions will stop working."
+          }
+        }
+      }
+    },
+    "此操作无法撤销。真实邮箱中的邮件和已导出或保存的副本由你管理。你也可以在邮箱服务商设置中移除 JobGenie 的授权。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此操作无法撤销。真实邮箱中的邮件和已导出或保存的副本由你管理。你也可以在邮箱服务商设置中移除 JobGenie 的授权。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This cannot be undone. Your actual mailbox messages and exported or saved copies are managed separately. You can also remove JobGenie access in your email provider settings."
+          }
+        }
+      }
+    },
+    "演示模式不能注销真实账号。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示模式不能注销真实账号。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo mode cannot delete a real account."
+          }
+        }
+      }
+    },
+    "当前密码": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前密码"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current password"
+          }
+        }
+      }
+    },
+    "输入 DELETE 确认": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入 DELETE 确认"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type DELETE to confirm"
+          }
+        }
+      }
+    },
+    "永久注销账号": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "永久注销账号"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete account permanently"
+          }
+        }
+      }
+    },
+    "正在注销账号…": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在注销账号…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleting account…"
+          }
+        }
+      }
+    },
+    "注销账号": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "注销账号"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete account"
+          }
+        }
+      }
+    },
+    "永久删除账号及关联数据？": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "永久删除账号及关联数据？"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permanently delete your account and data?"
+          }
+        }
+      }
+    },
+    "确认永久注销": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确认永久注销"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete permanently"
+          }
+        }
+      }
+    },
+    "此操作无法撤销，所有设备的登录会话将失效。": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此操作无法撤销，所有设备的登录会话将失效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This cannot be undone. Sessions on all devices will stop working."
           }
         }
       }

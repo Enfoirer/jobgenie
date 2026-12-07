@@ -5,6 +5,7 @@ import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import { createNativeOAuthHandler, nativeChallenge } from '../lib/oauth/native.js';
 import NativeOAuthAttempt from '../lib/models/NativeOAuthAttempt.js';
 import AuthRateLimit from '../lib/models/AuthRateLimit.js';
+import User from '../lib/models/User.js';
 import { oauthHash } from '../lib/oauth/state.js';
 
 let replica;
@@ -20,10 +21,10 @@ const start = async (provider = 'google') => { const response = await handler(pr
 before(async () => {
   process.env.MONGOMS_DOWNLOAD_DIR ||= '/private/tmp/jobgenie-mongodb-binaries';
   replica = await MongoMemoryReplSet.create({ replSet: { count: 1 } }); await mongoose.connect(replica.getUri());
-  await Promise.all([NativeOAuthAttempt.init(), AuthRateLimit.init()]);
+  await Promise.all([NativeOAuthAttempt.init(), AuthRateLimit.init(), User.init()]);
 });
 after(async () => { await mongoose.disconnect(); await replica?.stop(); });
-beforeEach(async () => { await Promise.all([NativeOAuthAttempt.deleteMany({}), AuthRateLimit.deleteMany({})]); saved = []; exchanges = 0; });
+beforeEach(async () => { await Promise.all([NativeOAuthAttempt.deleteMany({}), AuthRateLimit.deleteMany({}), User.deleteMany({})]); await User.create({ _id: identity.userId, email: 'native-oauth@example.test', password: 'test-only' }); saved = []; exchanges = 0; });
 for (const provider of ['google', 'outlook']) test(`${provider}: PKCE, existing HTTPS callback, native handoff and one-time finish`, async () => {
   const begin = await start(provider), url = new URL(begin.url);
   assert.equal(url.searchParams.get('code_challenge'), challenge);
