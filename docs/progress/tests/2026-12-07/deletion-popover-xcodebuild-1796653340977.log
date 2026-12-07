@@ -1,0 +1,176 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /private/tmp/jobgenie-deletion-build/Build/Products/native-1796653299367.xctestrun -destination "platform=iOS Simulator,id=62A13C6B-C168-47E9-AA89-1922ED491512" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/AccountDeletionUITests/testRealAccountDeletionConfirmationFailureCleanupAndRelaunch" -resultBundlePath /var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-5XnBMJ/deletion-native.xcresult
+
+2026-12-07 22:21:39.941 xcodebuild[81101:8208524] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-5XnBMJ/deletion-native.xcresult
+
+2026-12-07 22:21:39.944 xcodebuild[81101:8208524] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-07 22:21:40.156 xcodebuild[81101:8208524] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-07 22:21:40.785 xcodebuild[81101:8208524] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-07 22:21:40.919 xcodebuild[81101:8208524] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-07 22:21:50.540375+0800 JobGenieUITests-Runner[81352:8210774] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-07 22:21:52.875.
+Test Suite 'JobGenieUITests.xctest' started at 2026-12-07 22:21:52.876.
+Test Suite 'AccountDeletionUITests' started at 2026-12-07 22:21:52.876.
+Test Case '-[JobGenieUITests.AccountDeletionUITests testRealAccountDeletionConfirmationFailureCleanupAndRelaunch]' started.
+    t =     0.00s Start Test at 2026-12-07 22:21:52.876
+    t =     0.19s Set Up
+    t =     0.19s Open com.enfoirer.jobgenie
+    t =     0.19s     Launch com.enfoirer.jobgenie
+    t =     1.01s         Setting up automation session
+    t =     1.55s         Wait for com.enfoirer.jobgenie to idle
+    t =     2.91s Waiting 15.0s for "login.email" TextField to exist
+    t =     3.94s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     3.94s         Checking existence of `"login.email" TextField`
+    t =     4.01s Tap "login.email" TextField
+    t =     4.01s     Wait for com.enfoirer.jobgenie to idle
+    t =     4.01s     Find the "login.email" TextField
+    t =     4.03s     Check for interrupting elements affecting "login.email" TextField
+    t =     4.05s     Synthesize event
+    t =     4.45s     Wait for com.enfoirer.jobgenie to idle
+    t =     4.80s Type 'ios-acceptance@exa...' into "login.email" TextField
+    t =     4.80s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.36s     Find the "login.email" TextField
+    t =     5.40s     Check for interrupting elements affecting "login.email" TextField
+    t =     5.43s     Synthesize event
+    t =     6.07s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.08s Tap "login.password" SecureTextField
+    t =     6.08s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.08s     Find the "login.password" SecureTextField
+    t =     6.11s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     6.14s     Synthesize event
+    t =     6.43s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.78s Type '[TEST PASSWORD REDACTED]' into "login.password" SecureTextField
+    t =     6.78s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.78s     Find the "login.password" SecureTextField
+    t =     6.81s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     6.84s     Synthesize event
+    t =     7.42s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.42s Tap "login.submit" Button
+    t =     7.42s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.42s     Find the "login.submit" Button
+    t =     7.45s     Check for interrupting elements affecting "login.submit" Button
+    t =     7.48s     Synthesize event
+    t =     7.48s         Scroll element to visible
+    t =     7.49s         Find the "login.submit" Button
+    t =     7.52s         Computed hit point {201, 375.83333333333331} after scrolling to visible
+    t =     7.80s     Wait for com.enfoirer.jobgenie to idle
+    t =     8.20s Waiting 20.0s for "jobs.add" Button to exist
+    t =     9.22s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =     9.23s         Checking existence of `"jobs.add" Button`
+    t =     9.31s Tap "Account" Button
+    t =     9.31s     Wait for com.enfoirer.jobgenie to idle
+    t =     9.31s     Find the "Account" Button
+    t =     9.35s     Check for interrupting elements affecting "person.crop.circle" Button
+    t =     9.39s     Synthesize event
+    t =     9.67s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.14s Checking existence of `"account.delete.open" Button`
+    t =    11.21s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    11.21s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.21s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    11.23s     Check for interrupting elements affecting "JobGenie" Application
+    t =    11.26s     Synthesize event
+    t =    11.68s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.97s Checking existence of `"account.delete.open" Button`
+    t =    14.04s Find the "account.delete.open" Button
+    t =    14.08s Tap "account.delete.open" Button
+    t =    14.08s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.08s     Find the "account.delete.open" Button
+    t =    14.12s     Check for interrupting elements affecting "account.delete.open" Button
+    t =    14.15s     Synthesize event
+    t =    14.44s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.19s Waiting 10.0s for "account.delete.password" SecureTextField to exist
+    t =    16.22s     Checking `Expect predicate `existsNoRetry == 1` for object "account.delete.password" SecureTextField`
+    t =    16.22s         Checking existence of `"account.delete.password" SecureTextField`
+    t =    16.26s Find the "account.delete.submit" Button
+    t =    16.29s Tap "account.delete.password" SecureTextField
+    t =    16.29s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.29s     Find the "account.delete.password" SecureTextField
+    t =    16.33s     Check for interrupting elements affecting "account.delete.password" SecureTextField
+    t =    16.36s     Synthesize event
+    t =    16.66s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.42s Type '<redacted>' into "account.delete.password" SecureTextField
+    t =    17.42s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.44s     Find the "account.delete.password" SecureTextField
+    t =    17.49s     Check for interrupting elements affecting "account.delete.password" SecureTextField
+    t =    17.55s     Synthesize event
+    t =    17.98s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.14s Tap "account.delete.confirmation" TextField
+    t =    18.14s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.14s     Find the "account.delete.confirmation" TextField
+    t =    18.18s     Check for interrupting elements affecting "account.delete.confirmation" TextField
+    t =    18.21s     Synthesize event
+    t =    18.22s         Scroll element to visible
+    t =    18.22s         Find the "account.delete.confirmation" TextField
+    t =    18.26s         Computed hit point {201, 431} after scrolling to visible
+    t =    18.55s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.38s Type 'DELETE' into "account.delete.confirmation" TextField
+    t =    19.38s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.38s     Find the "account.delete.confirmation" TextField
+    t =    19.43s     Check for interrupting elements affecting "account.delete.confirmation" TextField
+    t =    19.47s     Synthesize event
+    t =    19.77s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.77s Tap "account.delete.submit" Button
+    t =    19.77s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.77s     Find the "account.delete.submit" Button
+    t =    19.82s     Check for interrupting elements affecting "account.delete.submit" Button
+    t =    19.85s     Synthesize event
+    t =    20.14s     Wait for com.enfoirer.jobgenie to idle
+    t =    20.57s Waiting 5.0s for "Delete permanently" Button to exist
+    t =    21.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Delete permanently" Button`
+    t =    21.61s         Checking existence of `"Delete permanently" Button`
+    t =    21.67s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    21.79s Added attachment named 'Native account deletion confirmation'
+    t =    21.79s Tap "Cancel" Button
+    t =    21.79s     Wait for com.enfoirer.jobgenie to idle
+    t =    21.79s     Find the "Cancel" Button
+    t =    22.84s         Find the "Cancel" Button (retry 1)
+    t =    23.89s         Find the "Cancel" Button (retry 2)
+    t =    23.94s Requesting snapshot of accessibility hierarchy for app with pid 81375
+[REPOSITORY]/ios/JobGenieUITests/AccountDeletionUITests.swift:26: error: -[JobGenieUITests.AccountDeletionUITests testRealAccountDeletionConfirmationFailureCleanupAndRelaunch] : Failed to tap "Cancel" Button: No matches found for Elements matching predicate '"Cancel" IN identifiers' from input {(
+    Button, label: 'Next keyboard', value: 简体拼音,
+    Button, identifier: 'dictation', label: 'Dictate',
+    Button, identifier: 'shift', label: 'shift',
+    Button, identifier: 'Return', label: 'return',
+    Button, label: 'Passwords',
+    Button, identifier: 'square.stack.3d.up', label: 'Applications',
+    Button, identifier: 'calendar', label: 'Schedule',
+    Button, identifier: 'envelope', label: 'Email',
+    Button, identifier: 'person.crop.circle', label: 'Account', Selected,
+    Button, identifier: 'account.delete.final', label: 'Delete permanently',
+    Button, identifier: 'account.delete.final', label: 'Delete permanently',
+    Button, identifier: 'BackButton', label: 'Account',
+    Button, label: 'Export your data first',
+    Button, identifier: 'account.delete.submit', label: 'Delete account permanently'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs Key from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 20;
+    "XC_kAXXCAttributeElementBaseType" = UIAccessibilityElement;
+    "XC_kAXXCAttributeElementType" = UIAccessibilityElementKBKey;
+    "XC_kAXXCAttributeTraits" = 8589934641;
+}
+See test report attachments for more detail.
+    t =    24.31s Tear Down
+Test Case '-[JobGenieUITests.AccountDeletionUITests testRealAccountDeletionConfirmationFailureCleanupAndRelaunch]' failed (24.601 seconds).
+Test Suite 'AccountDeletionUITests' failed at 2026-12-07 22:22:17.478.
+	 Executed 1 test, with 1 failure (0 unexpected) in 24.601 (24.602) seconds
+Test Suite 'JobGenieUITests.xctest' failed at 2026-12-07 22:22:17.479.
+	 Executed 1 test, with 1 failure (0 unexpected) in 24.601 (24.603) seconds
+Test Suite 'Selected tests' failed at 2026-12-07 22:22:17.479.
+	 Executed 1 test, with 1 failure (0 unexpected) in 24.601 (24.604) seconds
+2026-12-07 22:22:17.873 xcodebuild[81101:8208526]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-07 22:22:17.881 xcodebuild[81101:8208524] [MT] IDETestOperationsObserverDebug: 37.696 elapsed -- Testing started completed.
+2026-12-07 22:22:17.881 xcodebuild[81101:8208524] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-07 22:22:17.881 xcodebuild[81101:8208524] [MT] IDETestOperationsObserverDebug: 37.696 sec, +37.696 sec -- end
+
+Test session results, code coverage, and logs:
+	/var/folders/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-5XnBMJ/deletion-native.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

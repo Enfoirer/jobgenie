@@ -1,0 +1,5 @@
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+{"tasks":[["JG-033","iOS: onboarding and empty-page actions","Completed",1,"2026-11-28T00:00:00.000Z","2026-11-29T00:00:00.000Z"],["JG-034","Follow-up tasks across web and iOS","Completed",1,"2026-12-01T00:00:00.000Z","2026-12-01T00:00:00.000Z"],["JG-035","CSV data export across web and iOS","Completed",1,"2026-12-04T00:00:00.000Z","2026-12-04T00:00:00.000Z"]],"counts":[["Completed",35,"Tasks",35]]}
+{"kind":"notice","message":"Cell search matched 0 entries."}
+Inspect result written to file: [REPOSITORY]/docs/progress/project-progress.xlsx.inspect.ndjson
+PASS original workbook updated in place to 36 scoped milestones. Historical rows retained, date/status inputs recalculate and no formula errors were found.

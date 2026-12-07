@@ -1,0 +1,10 @@
+{
+  "environment": "isolated NextAuth, MongoDB and iPhone",
+  "realNativeDeletion": true,
+  "explicitConfirmationAndCancel": true,
+  "incorrectPasswordRecovery": true,
+  "allOwnedCollectionsEmpty": true,
+  "binaryAttachmentsAndVersionsRemoved": true,
+  "foreignRecordsUnchanged": true,
+  "relaunchShowsLogin": true
+}

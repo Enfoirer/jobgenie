@@ -1,0 +1,25 @@
+(node:78898) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/accountDeletion.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ atomic deletion removes every owned dataset and binary version while preserving all foreign records (1676.688416ms)
+✔ wrong password, missing/extraneous fields, nonexact phrase and forged ownership never delete data (36.901583ms)
+✔ cleanup failure rolls back the user and earlier dataset deletions (31.8805ms)
+✔ password resets racing confirmation are rechecked inside the deletion transaction (27.03775ms)
+✔ route rejects unauthenticated, cross-origin, oversized and rate-limited requests before removal (19.520584ms)
+✔ successful response expires base and chunked session/OAuth cookies without cache storage (36.054833ms)
+✔ a mutation holding the owner lock commits before deletion and is included in cleanup (33.344625ms)
+✔ stale jobs, tasks, feedback, OAuth starts/bindings and push registrations cannot recreate account data (41.440333ms)
+✔ an already authenticated upload whose body finishes after deletion cannot store bytes (33.484625ms)
+✔ a provider fetch finishing after deletion cannot ingest emails or advance a deleted mailbox (39.379667ms)
+✔ an AI result finishing after deletion cannot create pending items, applications or history (60.573917ms)
+✔ an in-flight push outcome after deletion cannot recreate deliveries or device credentials (82.058709ms)
+✔ browser preference cleanup removes only the deleted account keys (21.657458ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2736.795667

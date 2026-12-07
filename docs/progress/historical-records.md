@@ -66,3 +66,5 @@ The [deployment responses](deployments/2026-11-04-observed-statuses.json) retain
 [JG-034 Follow-up tasks across web and iOS](records/2026-12-01-JG-034.md) records independent application-linked tasks, shared deadlines/reminders and cross-client acceptance on December 1, 2026. The original workbook contains 34 scoped milestones.
 
 [JG-035 CSV data export across web and iOS](records/2026-12-04-JG-035.md) records owned CSV downloads, spreadsheet/text/date protection and actual browser, Excel and native Files acceptance on December 4, 2026. The original workbook contains 35 scoped milestones.
+
+[JG-036 Account deletion and associated data cleanup](records/2026-12-07-JG-036.md) records atomic cleanup, explicit web/native confirmation and late-request fences on December 7, 2026. The original workbook contains 36 scoped milestones.

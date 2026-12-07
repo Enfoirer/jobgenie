@@ -1,6 +1,6 @@
 # Project progress and development evidence
 
-Updated: 2026-12-04 (Asia/Shanghai).
+Updated: 2026-12-07 (Asia/Shanghai).
 
 [Project progress and Gantt chart](project-progress.xlsx) is the single maintained workbook, with **Progress Gantt** and **Update Log** sheets. This is the original workbook translated and renamed in place, not a second tracker. Task IDs, historical dates, results and source references are retained. The language conversion is recorded separately. The iOS app continues to support Chinese and English.
 
@@ -92,3 +92,7 @@ The JG-024 implementation Vercel check was subsequently observed as **success**.
 ## CSV data export across web and iOS
 
 [JG-035](records/2026-12-04-JG-035.md) adds owned application, history and follow-up task CSV exports, including archived/completed records and optional application scope. Web downloads and bilingual iOS Files preserve UTF-8 BOM, protected text IDs/formula-like values and UTC/local dates. All 397 backend and 134 native unit cases passed, with four native environment skips. Actual browser downloads, Excel 16.115.3 cell/formula checks and real-backend iPhone Files acceptance passed. Actual native saved bytes matched browser exports for all datasets and a single application. Production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 35 scoped milestones. Each file is capped at 5,000 rows/4 MiB and represents its own snapshot. Vercel reported a successful implementation deployment and the anonymous production export request returned 401. Signed physical-device/TestFlight and cloud/third-party file-provider acceptance remain pending. See the [implementation deployment observation](deployments/2026-12-04-exports-4a0067a.json).
+
+## Account deletion and associated data cleanup
+
+[JG-036](records/2026-12-07-JG-036.md) adds current-password, exact DELETE phrase and final web/native confirmation. One transaction removes all owned business records, file bytes/versions, mail/OAuth credentials and queues, feedback and push bindings. Shared owner locks and session generations prevent old requests from restoring records; clients clear cached private data/preferences and peer browser tabs sign out. All 411 backend and 141 native unit cases passed, with four native environment skips. Actual Chrome and one real-backend iPhone UI case passed confirmation, cancellation, incorrect-password recovery, all-collection cleanup, foreign preservation and session/relaunch checks. Production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 36 scoped milestones. Vercel reported a successful implementation deployment and the anonymous production deletion request returned 401. Provider mail/grants, user-saved copies, infrastructure backups, expiring anonymous operational metadata and binding-free revocation tombstones retain the boundaries stated in the acceptance record. Signed-device/TestFlight acceptance remains separate. See the [implementation deployment observation](deployments/2026-12-07-deletion-f2beee9.json).

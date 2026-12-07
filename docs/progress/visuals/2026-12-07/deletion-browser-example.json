@@ -1,0 +1,13 @@
+{
+  "environment": "isolated NextAuth, MongoDB and Chrome",
+  "explicitPhraseAndFinalConfirmation": true,
+  "cancellationDidNotDelete": true,
+  "incorrectPasswordDidNotDelete": true,
+  "allOwnedCollectionsEmpty": true,
+  "binaryAttachmentsAndVersionsRemoved": true,
+  "foreignRecordsUnchanged": true,
+  "accountScopedPreferencesRemoved": true,
+  "peerTabSignedOut": true,
+  "anonymousOldAPIStatus": 401,
+  "reloadCannotRestoreAccount": true
+}

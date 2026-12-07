@@ -1,0 +1,103 @@
+
+> jobgenie@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+Browserslist: browsers data (caniuse-lite) is 20 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully in 2.1s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/49) ...
+   Generating static pages (12/49) 
+   Generating static pages (24/49) 
+   Generating static pages (36/49) 
+ ✓ Generating static pages (49/49)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                      Size  First Load JS
+┌ ○ /                                           570 B         104 kB
+├ ○ /_not-found                                  1 kB         104 kB
+├ ƒ /api/account                                268 B         103 kB
+├ ƒ /api/admin/access                           268 B         103 kB
+├ ƒ /api/admin/errors                           268 B         103 kB
+├ ƒ /api/admin/feedback                         268 B         103 kB
+├ ƒ /api/auth/[...nextauth]                     268 B         103 kB
+├ ƒ /api/auth/forgot-password                   268 B         103 kB
+├ ƒ /api/auth/register                          268 B         103 kB
+├ ƒ /api/auth/reset-password                    268 B         103 kB
+├ ƒ /api/exports                                268 B         103 kB
+├ ƒ /api/feedback                               268 B         103 kB
+├ ƒ /api/jobs                                   268 B         103 kB
+├ ƒ /api/jobs/[id]                              268 B         103 kB
+├ ƒ /api/jobs/[id]/documents                    268 B         103 kB
+├ ƒ /api/jobs/[id]/documents/[documentId]       268 B         103 kB
+├ ƒ /api/jobs/[id]/status-history               268 B         103 kB
+├ ƒ /api/jobs/[id]/status-history/[statusId]    268 B         103 kB
+├ ƒ /api/jobs/bulk                              268 B         103 kB
+├ ƒ /api/mail                                   268 B         103 kB
+├ ƒ /api/mail/accounts                          268 B         103 kB
+├ ƒ /api/mail/accounts/[id]                     268 B         103 kB
+├ ƒ /api/mail/cron                              268 B         103 kB
+├ ƒ /api/mail/status                            268 B         103 kB
+├ ƒ /api/monitoring/report                      268 B         103 kB
+├ ƒ /api/oauth/google/callback                  268 B         103 kB
+├ ƒ /api/oauth/google/native/cancel             268 B         103 kB
+├ ƒ /api/oauth/google/native/finish             268 B         103 kB
+├ ƒ /api/oauth/google/native/start              268 B         103 kB
+├ ƒ /api/oauth/google/start                     268 B         103 kB
+├ ƒ /api/oauth/outlook/callback                 268 B         103 kB
+├ ƒ /api/oauth/outlook/native/cancel            268 B         103 kB
+├ ƒ /api/oauth/outlook/native/finish            268 B         103 kB
+├ ƒ /api/oauth/outlook/native/start             268 B         103 kB
+├ ƒ /api/oauth/outlook/start                    268 B         103 kB
+├ ƒ /api/onboarding                             268 B         103 kB
+├ ƒ /api/onboarding/ios                         268 B         103 kB
+├ ƒ /api/pending                                268 B         103 kB
+├ ƒ /api/pending/[id]                           268 B         103 kB
+├ ƒ /api/pending/bulk                           268 B         103 kB
+├ ƒ /api/pending/clear                          268 B         103 kB
+├ ƒ /api/push/cron                              268 B         103 kB
+├ ƒ /api/push/register                          268 B         103 kB
+├ ƒ /api/push/resolve                           268 B         103 kB
+├ ƒ /api/push/revoke                            268 B         103 kB
+├ ƒ /api/push/status                            268 B         103 kB
+├ ƒ /api/reminders                              268 B         103 kB
+├ ƒ /api/reminders/settings                     268 B         103 kB
+├ ƒ /api/schedule                               268 B         103 kB
+├ ƒ /api/stats                                  268 B         103 kB
+├ ƒ /api/sync-settings                          268 B         103 kB
+├ ƒ /api/tasks                                  268 B         103 kB
+├ ƒ /api/tasks/[id]                             268 B         103 kB
+├ ƒ /api/uploads                                268 B         103 kB
+├ ƒ /api/uploads/[id]                           268 B         103 kB
+├ ƒ /api/uploads/download/[id]                  268 B         103 kB
+├ ○ /dashboard                                  268 B         103 kB
+├ ○ /dashboard/account                        2.22 kB         118 kB
+├ ○ /dashboard/add                            2.88 kB         106 kB
+├ ƒ /dashboard/admin/errors                   1.65 kB         105 kB
+├ ƒ /dashboard/admin/feedback                 2.15 kB         105 kB
+├ ○ /dashboard/analytics                      4.57 kB         108 kB
+├ ○ /dashboard/export                         2.48 kB         105 kB
+├ ○ /dashboard/jobs                           38.3 kB         149 kB
+├ ○ /dashboard/mail                           4.13 kB         110 kB
+├ ○ /dashboard/pending                        4.46 kB         107 kB
+├ ○ /dashboard/reminders                       3.6 kB         110 kB
+├ ○ /dashboard/todo                           3.64 kB         115 kB
+├ ○ /dashboard/upload                         3.39 kB         106 kB
+├ ○ /forgot-password                          1.61 kB         108 kB
+├ ○ /login                                    2.42 kB         118 kB
+└ ○ /reset-password                           1.61 kB         108 kB
++ First Load JS shared by all                  103 kB
+  ├ chunks/1255-dc3ddf72a1dc71a7.js           46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js       54.2 kB
+  └ other shared chunks (total)               2.13 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

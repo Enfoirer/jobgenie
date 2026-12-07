@@ -3085,6 +3085,453 @@
       "sha256": "bd5183629ae4d57c0ca03c62dc6485f93ab946f109350d59def082c7486a3ede",
       "redactions": [],
       "association": "Actual JG-035 local acceptance. Accounts, applications and CSV contents are disposable synthetic fixtures."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-targeted.log",
+      "outcome": "failed",
+      "description": "Initial 121-case related regression: 120 passed; cleanup fixture lacked unique document-version join keys",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:17:15.035298+00:00",
+      "originalSha256": "5e8e96c2140dfb7f9c2c252ee42a56edf7750c7423b35a1d073daee069edf950",
+      "sha256": "a76ee30bcae855484fda85fa11360a657421392e4cb692ab3763910c55421a6c",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-targeted-final.log",
+      "outcome": "passed",
+      "description": "All 13 then-current deletion cases passed after fixing synthetic fixture identities; a fourteenth re-registration case was subsequently included in the full run",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:18:41.315636+00:00",
+      "originalSha256": "84701c729a01ec1ed48cae114e0f8e952944a5a1eff00d56afce8ff798a7fdf3",
+      "sha256": "e348bead305fb9dd91c4f35ae4e20906c82c2027cd07e6d230f2051e17176e9c",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-backend.log",
+      "outcome": "passed",
+      "description": "All 411 backend cases passed, including 14 deletion cases, without failures or skips",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:35.723555+00:00",
+      "originalSha256": "38d3c38b2a068634e22d0d3d639c1092e100671aa08261253e2e1aef4c0596fd",
+      "sha256": "f0ec32b2e4cb58fb27002fd71d2aaaee1b8b64420f7de73d002d5a8225436219",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-build.log",
+      "outcome": "passed",
+      "description": "Next.js production build passed with account page and deletion API",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:20:19.927556+00:00",
+      "originalSha256": "1c70ca0951dd701f3425963be5a3647a0f84c1ac59b6384968e40f25a72955c9",
+      "sha256": "1c70ca0951dd701f3425963be5a3647a0f84c1ac59b6384968e40f25a72955c9",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-browser.log",
+      "outcome": "passed",
+      "description": "Real Chrome confirmation/cancellation/password recovery, every owned collection, foreign preservation, peer-tab sign-out and reload rejection passed",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:08.923152+00:00",
+      "originalSha256": "ad78028afa45df01ae4562d434130f7c141b6422a30bcb37867dbc7da6114693",
+      "sha256": "7eb7895ebb083539338de875ee66ce1dd1d0863b36bae360a03682d5eef0d706",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-native-unit.log",
+      "outcome": "passed",
+      "description": "145 native units executed: 141 passed, four existing environment skips",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:19:15.806322+00:00",
+      "originalSha256": "e2269537bc40abe21ea37139ca4abf3bba98c12ebf4bba07f1cd044d98974be2",
+      "sha256": "e8d08e77ccdbca454464f6d22fc7e94ac5c050f113e5435a9a26daa94af2f935",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-native-final.log",
+      "outcome": "passed",
+      "description": "Seven affected native cases passed with remembered-session cookie-expiry cleanup",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:08.697616+00:00",
+      "originalSha256": "81cc799c55da692e31c5fe2ccdf49342110365bb44d5a76e8625fd16bb60b698",
+      "sha256": "88fe389fa3282c26296783dda6c3ce33b6fcb873293aed2c6975d36cffdd844a",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-native-acceptance.log",
+      "outcome": "failed",
+      "description": "First native UI exposed an adaptive confirmation popover without a visible Cancel button",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:22:21.405574+00:00",
+      "originalSha256": "40d3b1e9975eefc268665b66bc10d1f66731aa0df644f72673cdaa40f212c60d",
+      "sha256": "cf27213999886b0d3f2feda5393262073cdb8c86009640ac77b303afde5d9a5a",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-native-acceptance-final.log",
+      "outcome": "failed",
+      "description": "Alert exposed Cancel correctly; test needed firstMatch for nested duplicate accessibility elements on the destructive action",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:24:13.449407+00:00",
+      "originalSha256": "77cd27910d9ddea670ee95f9d8ef0149df8b25f1484d6ce6e948bfb22ea1559b",
+      "sha256": "ff881ed7612b2abe9a22e77b3475e178f447dc4a04bdae7071438f122005ce60",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-native-acceptance-verified.log",
+      "outcome": "passed",
+      "description": "Final real-backend iPhone confirmation/cancel/password recovery, permanent deletion and signed-out relaunch passed; all owned collections were empty and foreign data unchanged",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:25:45.991505+00:00",
+      "originalSha256": "ab9c483e24fd1240ea792c737939116788e929020fd7c79372d63e79637c49d6",
+      "sha256": "a7fba7586e3c1d61ecd483678be49c10610397904949220a6336e6cb6a4d3fb3",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-release.log",
+      "outcome": "passed",
+      "description": "Initial unsigned arm64 iPhone Release build passed",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:25.037509+00:00",
+      "originalSha256": "2f364701b221f6526c00c741e5847973a983ec24a969afdda6651c0b820c6461",
+      "sha256": "cd3a7fe4ca0d5c4f50a39535449ee57a3342f948495cfcfcf0980c50a9c7d84d",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-release-final.log",
+      "outcome": "passed",
+      "description": "Final unsigned arm64 iPhone Release build with explicit confirmation alert passed",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:23:43.892820+00:00",
+      "originalSha256": "2f2698d252655649fe251689072ff2781c84533f49cdf063ae47884e2d8a577b",
+      "sha256": "dfb5b56890ee1e599724952b21838988a0993d5fddcf8ca8520e7731271dfa6f",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-lint-final.log",
+      "outcome": "passed",
+      "description": "Final scoped JavaScript/JSX ESLint passed without diagnostics",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:25:12.526344+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-workbook.log",
+      "outcome": "passed",
+      "description": "Original workbook appended JG-036 and retained historical data; status/date inputs recalculated",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:26:57.528044+00:00",
+      "originalSha256": "a6e24d7992cc775e9e46d273a63ccfa70bbacae81570f1248c85e79d3ffa5f6d",
+      "sha256": "9bf06d1100694ba6f87efee13cea559aff09798d34af0fa22f72799369eb807a",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-workbook-preservation.log",
+      "outcome": "passed",
+      "description": "Saved XLSX retained previous cells/formulas, panes, merges, links and conditional rules",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:27:24.854746+00:00",
+      "originalSha256": "d1eea0f324f1a0800ab9fad2e1d45b629456656e614041942f1e523b928e98f0",
+      "sha256": "d1eea0f324f1a0800ab9fad2e1d45b629456656e614041942f1e523b928e98f0",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-workbook-formulas.log",
+      "outcome": "passed",
+      "description": "Scoped saved-workbook formula check passed with reviewed date eligibility rules",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:27:25.166761+00:00",
+      "originalSha256": "6e39551dfe0d9a35a66b8154b9252a4354bb1c6977b4315542fbd1a99bf2d08f",
+      "sha256": "6e39551dfe0d9a35a66b8154b9252a4354bb1c6977b4315542fbd1a99bf2d08f",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-final-xcodebuild-1796653490661.log",
+      "outcome": "passed",
+      "description": "Actual isolated native build/UI output, retaining initial failures and final acceptance",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:24:50.661792+00:00",
+      "originalSha256": "b93e1154d884af3f0159f7f1f73554c935fc6e2e511ca47fbe83eb92de659898",
+      "sha256": "e1ded9558039f5c2eb4fffcac04d2a740b3570b88c49f4dc57be459f2e838ed6",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-final-xcodebuild-1796653545971.log",
+      "outcome": "passed",
+      "description": "Actual isolated native build/UI output, retaining initial failures and final acceptance",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:25:45.972294+00:00",
+      "originalSha256": "019c12c7b488f25044a2a883ca9ba5c99b29ce1ecbbcccef07e504663d60e047",
+      "sha256": "db52fd0ef6ee4d5b19d3be62e217f596c2bde89d9036293f3f75730a5c8d6872",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-popover-xcodebuild-1796653297576.log",
+      "outcome": "passed",
+      "description": "Actual isolated native build/UI output, retaining initial failures and final acceptance",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:37.576984+00:00",
+      "originalSha256": "23a476833581ee35b8ab203c6e502ae944348daa3ba93fe7560dbde8d8705ff1",
+      "sha256": "da174f4d6e0b2fc1711a7af8d4521042f681d824dfcaf2ec4ad5af8f0b6d7429",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-popover-xcodebuild-1796653340977.log",
+      "outcome": "failed",
+      "description": "Actual isolated native build/UI output, retaining initial failures and final acceptance",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:22:20.977924+00:00",
+      "originalSha256": "5ca339c63aa0efc351373d830b89ac8d702d4388794eeae23a51306495749ded",
+      "sha256": "4f500e1cb2ce3c55bf6635d6b285cbde660787735d9f33f90664a80d5a4f5091",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-alert-locator-xcodebuild-1796653407962.log",
+      "outcome": "passed",
+      "description": "Actual isolated native build/UI output, retaining initial failures and final acceptance",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:23:27.963130+00:00",
+      "originalSha256": "1ac1cbb97b8805d155a38e2f554d29d6f84b88b078d9b48c575b4f23f0a99796",
+      "sha256": "dfc971dba0d6c778c60dc43efc1c7a9e8dc7ef541dd5e6fe02226b1ad6b4e1c5",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "test_log",
+      "file": "tests/2026-12-07/deletion-alert-locator-xcodebuild-1796653453019.log",
+      "outcome": "failed",
+      "description": "Actual isolated native build/UI output, retaining initial failures and final acceptance",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:24:13.019719+00:00",
+      "originalSha256": "3391211ac28b653ba36ef7fdd372f996634abdd3bbcd84fc047a030a22acd5bf",
+      "sha256": "f5777e56e00967d991bb9978147eeff4a478820eab5d0b555d39d59712eb2b8b",
+      "redactions": [
+        "Repository/home paths, credential assignments and disposable test passwords"
+      ],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/deletion-confirm-desktop.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser deletion confirmation and isolated cleanup assertions",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:08.547784+00:00",
+      "originalSha256": "72eefeae266c4efa26242e4048200f0cafb07fa81d9564375fd34b6a66836172",
+      "sha256": "72eefeae266c4efa26242e4048200f0cafb07fa81d9564375fd34b6a66836172",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/deletion-confirm-mobile.png",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser deletion confirmation and isolated cleanup assertions",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:08.580044+00:00",
+      "originalSha256": "72303006126653feda7349c9837a8aac455b02020957cedeb095468c02618014",
+      "sha256": "72303006126653feda7349c9837a8aac455b02020957cedeb095468c02618014",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "api_example",
+      "file": "visuals/2026-12-07/deletion-browser-example.json",
+      "outcome": "passed",
+      "description": "Reviewed actual final browser deletion confirmation and isolated cleanup assertions",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:21:08.923050+00:00",
+      "originalSha256": "01075864cd9f426f4ebfef62b99e7de746e6427624d66f962d7a03f4fa169462",
+      "sha256": "01075864cd9f426f4ebfef62b99e7de746e6427624d66f962d7a03f4fa169462",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "api_example",
+      "file": "visuals/2026-12-07/native-deletion-example.json",
+      "outcome": "passed",
+      "description": "Actual native deletion and independent database cleanup/foreign-preservation assertions",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:25:45.991234+00:00",
+      "originalSha256": "aa6f8397d0cd576b21a8ad1416f79415deb8bb27c93e4a897ed1f50f86ed3bd5",
+      "sha256": "aa6f8397d0cd576b21a8ad1416f79415deb8bb27c93e4a897ed1f50f86ed3bd5",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/ios-deletion-confirmation.png",
+      "outcome": "passed",
+      "description": "Reviewed actual passing iPhone simulator test attachment with synthetic data",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:26:30.977675+00:00",
+      "originalSha256": "636065d543bcd7a5cc9d252352f85a71ee8935935c2c29334c31dc6b97ba4137",
+      "sha256": "636065d543bcd7a5cc9d252352f85a71ee8935935c2c29334c31dc6b97ba4137",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/ios-deletion-password-error.png",
+      "outcome": "passed",
+      "description": "Reviewed actual passing iPhone simulator test attachment with synthetic data",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:26:30.977384+00:00",
+      "originalSha256": "a2078ff9b00e3d5371dc6b49cd3a57f96d0fa8469cd7e001867000b2646e8492",
+      "sha256": "a2078ff9b00e3d5371dc6b49cd3a57f96d0fa8469cd7e001867000b2646e8492",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/ios-deletion-completed.png",
+      "outcome": "passed",
+      "description": "Reviewed actual passing iPhone simulator test attachment with synthetic data",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:26:30.977070+00:00",
+      "originalSha256": "43f5f84fb4604cc7300485cc75c269b63eacffa0cff0a8c343a2724deaf57d2a",
+      "sha256": "43f5f84fb4604cc7300485cc75c269b63eacffa0cff0a8c343a2724deaf57d2a",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/deletion-progress-after.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-036 and appended Update Log",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:26:57.091286+00:00",
+      "originalSha256": "c7ee23bb1fb5376680701f9185a3958edec08706e93e9922e10c64a769cc2ed1",
+      "sha256": "c7ee23bb1fb5376680701f9185a3958edec08706e93e9922e10c64a769cc2ed1",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-036",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-07/deletion-progress-log.png",
+      "outcome": "passed",
+      "description": "Reviewed original workbook JG-036 and appended Update Log",
+      "collectedAt": "2026-12-07T14:29:33.437999+00:00",
+      "observedSourceMtime": "2026-12-07T14:26:57.175149+00:00",
+      "originalSha256": "f0ac4bd971b927e1fe0e49b83f3fd64a1cc4d0065cf1247b33c98774e422eca5",
+      "sha256": "f0ac4bd971b927e1fe0e49b83f3fd64a1cc4d0065cf1247b33c98774e422eca5",
+      "redactions": [],
+      "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
     }
   ],
   "records": [
@@ -4176,6 +4623,63 @@
         }
       ],
       "deploymentObservation": "deployments/2026-12-04-exports-4a0067a.json"
+    },
+    {
+      "id": "JG-036",
+      "title": "Account deletion and associated data cleanup",
+      "scope": "Current-password/exact-phrase web and bilingual native confirmation, atomic removal of all owned data and shared transaction fences against late requests.",
+      "tests": "411 backend and 141 native units passed; four native environment skips. Actual Chrome and one real-backend iPhone UI case passed cancellation, incorrect-password recovery, deletion, every owned collection, foreign preservation and session/relaunch checks. Production/unsigned Release builds, lint and workbook checks passed.",
+      "boundary": "Active JobGenie data is removed. User-saved files, provider mailbox messages/grants, infrastructure backups and already handed-off notifications have separate retention. Anonymous expiring operational metadata and binding-free revocation tombstones remain. Signed-device/TestFlight acceptance is separate.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/f2beee9159a56bb46be9ccca7183921494737a52",
+      "commitSha": "f2beee9159a56bb46be9ccca7183921494737a52",
+      "commitAt": "2026-12-07T22:26:46+08:00",
+      "document": "https://github.com/Enfoirer/jobgenie/blob/f2beee9159a56bb46be9ccca7183921494737a52/docs/account-deletion-acceptance.md",
+      "sourceDocumentExistsAtCommit": true,
+      "preparedAt": "2026-12-07T14:29:33.437999+00:00",
+      "record": "records/2026-12-07-JG-036.md",
+      "rawLogs": [
+        "tests/2026-12-07/deletion-targeted.log",
+        "tests/2026-12-07/deletion-targeted-final.log",
+        "tests/2026-12-07/deletion-backend.log",
+        "tests/2026-12-07/deletion-build.log",
+        "tests/2026-12-07/deletion-browser.log",
+        "tests/2026-12-07/deletion-native-unit.log",
+        "tests/2026-12-07/deletion-native-final.log",
+        "tests/2026-12-07/deletion-native-acceptance.log",
+        "tests/2026-12-07/deletion-native-acceptance-final.log",
+        "tests/2026-12-07/deletion-native-acceptance-verified.log",
+        "tests/2026-12-07/deletion-release.log",
+        "tests/2026-12-07/deletion-release-final.log",
+        "tests/2026-12-07/deletion-lint-final.log",
+        "tests/2026-12-07/deletion-workbook.log",
+        "tests/2026-12-07/deletion-workbook-preservation.log",
+        "tests/2026-12-07/deletion-workbook-formulas.log",
+        "tests/2026-12-07/deletion-final-xcodebuild-1796653490661.log",
+        "tests/2026-12-07/deletion-final-xcodebuild-1796653545971.log",
+        "tests/2026-12-07/deletion-popover-xcodebuild-1796653297576.log",
+        "tests/2026-12-07/deletion-popover-xcodebuild-1796653340977.log",
+        "tests/2026-12-07/deletion-alert-locator-xcodebuild-1796653407962.log",
+        "tests/2026-12-07/deletion-alert-locator-xcodebuild-1796653453019.log"
+      ],
+      "visuals": [
+        "visuals/2026-12-07/deletion-confirm-desktop.png",
+        "visuals/2026-12-07/deletion-confirm-mobile.png",
+        "visuals/2026-12-07/deletion-browser-example.json",
+        "visuals/2026-12-07/native-deletion-example.json",
+        "visuals/2026-12-07/ios-deletion-confirmation.png",
+        "visuals/2026-12-07/ios-deletion-password-error.png",
+        "visuals/2026-12-07/ios-deletion-completed.png",
+        "visuals/2026-12-07/deletion-progress-after.png",
+        "visuals/2026-12-07/deletion-progress-log.png"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/GFX1FFMRemYoW3LEjV5kcJZj6KDc"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-12-07-deletion-f2beee9.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -4185,5 +4689,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-12-04T13:13:33.050296+00:00"
+  "lastUpdatedAt": "2026-12-07T14:29:33.437999+00:00"
 }

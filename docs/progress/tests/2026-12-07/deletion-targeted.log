@@ -1,0 +1,170 @@
+(node:78490) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/accountDeletion.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ atomic deletion removes every owned dataset and binary version while preserving all foreign records (1757.022375ms)
+✔ wrong password, missing/extraneous fields, nonexact phrase and forged ownership never delete data (54.529625ms)
+✔ cleanup failure rolls back the user and earlier dataset deletions (33.629458ms)
+✔ password resets racing confirmation are rechecked inside the deletion transaction (25.676125ms)
+✔ route rejects unauthenticated, cross-origin, oversized and rate-limited requests before removal (19.350416ms)
+✔ successful response expires base and chunked session/OAuth cookies without cache storage (40.435708ms)
+✔ a mutation holding the owner lock commits before deletion and is included in cleanup (38.227625ms)
+✔ stale jobs, tasks, feedback, OAuth starts/bindings and push registrations cannot recreate account data (34.839625ms)
+✔ an already authenticated upload whose body finishes after deletion cannot store bytes (32.058167ms)
+✔ a provider fetch finishing after deletion cannot ingest emails or advance a deleted mailbox (43.887375ms)
+✔ an AI result finishing after deletion cannot create pending items, applications or history (59.927375ms)
+✔ an in-flight push outcome after deletion cannot recreate deliveries or device credentials (88.858958ms)
+✔ browser preference cleanup removes only the deleted account keys (16.638291ms)
+(node:78505) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/accountSecurity.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ google: start creates hashed, expiring, browser/session-bound state and S256 challenge (1044.014584ms)
+✔ google: valid callback saves mailbox once, clears cookie and rejects replay before exchange (65.662333ms)
+✔ google: consent denial still consumes valid state without exchanging tokens (38.721834ms)
+✔ outlook: start creates hashed, expiring, browser/session-bound state and S256 challenge (32.549375ms)
+✔ outlook: valid callback saves mailbox once, clears cookie and rejects replay before exchange (49.827458ms)
+✔ outlook: consent denial still consumes valid state without exchanging tokens (39.414708ms)
+✔ missing/tampered/duplicate state or wrong cookie cannot exchange codes or consume a legitimate attempt (28.179167ms)
+✔ state cannot cross providers, users, login sessions or expiry, including delayed TTL cleanup (26.62675ms)
+✔ starting again invalidates previous same-provider flow but keeps other providers independent (37.479333ms)
+✔ concurrent callbacks claim the state once and issue only one token exchange (37.833833ms)
+✔ provider failures never echo codes, secrets or upstream payloads and cannot replay (27.9915ms)
+✔ session revoked during provider exchange prevents mailbox persistence (28.924667ms)
+✔ OAuth start requires login and same origin, limits attempts and fails closed on storage errors (138.260334ms)
+✔ binding existing mailboxes preserves refresh tokens/cursors and serializes concurrent creates (43.804291ms)
+✔ provider exchange sends correct verifier/redirect and resolves only fixed provider endpoints (11.870041ms)
+✔ untrusted origins/tenants, invalid tokens/profiles and missing mail permissions are rejected (11.759125ms)
+✔ trusted IP parsing ignores spoofable headers and normalizes IPv6 (15.981208ms)
+✔ login email limiter includes successful attempts, normalizes casing and blocks before password work (124.319667ms)
+✔ concurrent login attempts cannot pass the account quota and unknown users share the same limit behavior (44.060959ms)
+✔ login rejects bad credentials and fails closed when the limiter is unavailable (213.897166ms)
+✔ IP limit cannot be bypassed by changing email and quotas recover in the next fixed window (283.264208ms)
+✔ NextAuth adapter restores 429/Retry-After or 503 and preserves cookies and response JSON (18.775375ms)
+✔ registration validates, normalizes email, hashes passwords and never returns password fields (386.163334ms)
+✔ registration throttles existing/unknown emails, invalid requests and IPs before hashing or creating (118.311375ms)
+✔ registration blocks cross-origin/oversized/protected payloads and concurrent duplicate signup (228.957833ms)
+✔ session binding is stable for refreshes but different for separate logins (12.547583ms)
+(node:78516) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/mailSync.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ stores the full batch before advancing the cursor or parsing (1168.53225ms)
+✔ failed second inbox write keeps the old cursor; next sync recovers the remainder (105.817291ms)
+✔ cursor save failure still leaves a durable inbox and a safe replay (65.008292ms)
+✔ parser failure is recorded and retried even if the mailbox is unavailable (75.158292ms)
+✔ one failing email does not prevent the rest of the batch from processing (67.622584ms)
+✔ history write failure rolls back the newly created job and success marker (82.996541ms)
+✔ history failure also rolls back changes to an existing application (57.282042ms)
+✔ failure saving the final success marker rolls back all business writes (84.138416ms)
+✔ repeated sync creates one job and one history for fully extracted application fields (71.23025ms)
+✔ concurrent manual/cron syncs claim an email once (54.999583ms)
+✔ expired processing locks recover after a worker crash (54.044208ms)
+✔ a live processing lock is not stolen (38.266209ms)
+✔ a stale worker cannot commit after another worker reclaimed its lease (78.917ms)
+✔ pending review insertion failure remains retryable (106.45075ms)
+✔ accepting the same pending item concurrently is idempotent (94.536125ms)
+✔ failed acceptance rolls back both review status and job; retry succeeds (72.916542ms)
+✔ different mailboxes may safely contain the same provider message ID (94.880042ms)
+✔ legacy processed rows are not blindly replayed (48.702333ms)
+✔ unrelated emails finish successfully without business records (52.213291ms)
+✔ source event index prevents duplicate history but allows manual history (36.705625ms)
+✔ Outlook also stores before advancing its received-at cursor (53.804833ms)
+✔ malformed fetched mail cannot advance the cursor (25.606667ms)
+✔ replaying a previously applied source event does not repeat its effects (87.35875ms)
+✔ durable pending work drains on the next sync without refetching the mail (82.0455ms)
+✔ index rollout is repeatable, preserves data and replaces only the legacy constraint (586.584416ms)
+✔ real Gmail pagination persists unconsumed IDs and drains mail beyond the per-sync limit (202.217166ms)
+✔ an inbox failure does not consume a persisted Gmail continuation (102.511334ms)
+✔ real Outlook paging persists nextLink and overflow before completing its watermark (138.925375ms)
+✔ sync summaries distinguish fetched, duplicate, applied, review, irrelevant and failed mail (143.038416ms)
+✔ aggregate summaries add independent mailboxes without losing per-account errors (61.883916ms)
+✔ empty account results return the same complete zero summary (17.975709ms)
+✔ failed backlog reads report unknown status instead of claiming the queue is empty (54.995791ms)
+✔ database acceptance for fixed submission email (67.238292ms)
+✔ database acceptance for fixed assessment email (65.11375ms)
+✔ database acceptance for fixed interview email (59.400667ms)
+✔ database acceptance for fixed rejection email (60.733583ms)
+✔ database acceptance for fixed offer email (62.288916ms)
+✔ database acceptance for fixed marketing email (62.132459ms)
+✔ database acceptance for fixed incomplete email (75.651667ms)
+✔ Semi automatically updates a matched interview but reviews offers, rejections and new applications (171.760042ms)
+✔ Strict queues every relevant fixture and does not update the matched application (228.381083ms)
+✔ ambiguous application matches require an explicit owned target before acceptance (78.521833ms)
+✔ review cannot link an email to another user application (69.7455ms)
+✔ old interview mail records its source and scheduled date without replacing a newer offer (59.988708ms)
+✔ accepting an old pending email also preserves the newer status (75.438375ms)
+✔ a manual status watermark and equal timestamps prevent stale/conflicting overwrites (57.641375ms)
+✔ concurrent distinct emails for the same new application create one job and retain the newest status (83.027125ms)
+✔ invalid AI dates and confidence go to review instead of failing MongoDB writes (55.029916ms)
+✔ missing email receive time cannot automatically advance application status (62.828875ms)
+✔ retry-only processes failed rows without fetching or moving cursors, and remains idempotent (89.753625ms)
+✔ sync status is scoped, persists results and omits provider credentials and raw error details (56.479416ms)
+✔ retry-only respects the batch limit and leaves the remaining failures available for next time (112.029375ms)
+(node:78563) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/nativeOAuth.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ google: PKCE, existing HTTPS callback, native handoff and one-time finish (1105.772042ms)
+✔ outlook: PKCE, existing HTTPS callback, native handoff and one-time finish (41.684917ms)
+✔ authentication and same-origin precede attempt creation (12.207083ms)
+✔ wrong owner, session, provider and PKCE proof cannot consume valid attempt (35.223833ms)
+✔ finish before callback cannot consume attempt; expiry is checked without TTL cleanup (31.558708ms)
+✔ duplicate callback parameters and code/error ambiguity rejected (26.770875ms)
+✔ provider denial and App cancellation never bind an account (51.840042ms)
+✔ concurrent completion has at most one exchange and save (38.073125ms)
+✔ session revocation during exchange prevents persistence; errors do not reveal codes or tokens (75.647959ms)
+✔ start rate limit is shared per user (134.371541ms)
+(node:78572) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[REPOSITORY]/tests/uploads.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [REPOSITORY]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ accepts matching resume.pdf and stores a canonical MIME type (965.835625ms)
+✔ accepts matching resume.docx and stores a canonical MIME type (32.068875ms)
+✔ accepts matching image.png and stores a canonical MIME type (19.370167ms)
+✔ accepts matching image.jpg and stores a canonical MIME type (18.506166ms)
+✔ accepts matching image.JPEG and stores a canonical MIME type (20.747875ms)
+✔ rejects active formats, legacy DOC, macro formats and misleading extensions (14.571542ms)
+✔ rejects HTML or SVG disguised as PDF/images and mismatched declared MIME (13.175958ms)
+✔ empty/generic browser MIME requires the same content validation (11.546875ms)
+✔ bounds bytes and rejects invalid names before reading file content (10.375542ms)
+✔ DOCX requires real Word package parts, not just a renamed ZIP (14.918333ms)
+✔ DOCX rejects macros, embedded objects, encrypted entries, duplicate and traversal paths (22.246917ms)
+✔ DOCX bounds decompression, entry count and false uncompressed lengths (1322.60975ms)
+✔ multipart rejects text fields, repeated files, extra fields and malformed requests (14.523625ms)
+✔ request limit checks actual streamed bytes even without Content-Length and cancels early (13.537542ms)
+✔ all endpoints authenticate before connecting or consuming request content (13.566042ms)
+✔ upload and delete reject cross-origin writes (13.849292ms)
+✔ only the owner can list, download or delete a file; bad and foreign IDs are indistinguishable (30.307583ms)
+✔ all downloads including legacy HTML/SVG use inert MIME, attachment and no-store/nosniff headers (29.48875ms)
+✔ legacy filenames cannot inject headers and Unicode download names are preserved (12.572042ms)
+✔ invalid content is never saved and server exceptions do not disclose internals (13.229542ms)
+ℹ tests 121
+ℹ suites 0
+ℹ pass 120
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17491.227208
+
+✖ failing tests:
+
+test at tests/accountDeletion.test.js:56:1
+✖ atomic deletion removes every owned dataset and binary version while preserving all foreign records (1757.022375ms)
+  Error [MongoServerError]: E11000 duplicate key error collection: test.jobdocuments index: jobId_1_kind_1_version_1 dup key: { jobId: null, kind: null, version: null }
+      at InsertOneOperation.execute ([REPOSITORY]/node_modules/mongodb/lib/operations/insert.js:51:19)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async tryOperation ([REPOSITORY]/node_modules/mongodb/lib/operations/execute_operation.js:207:20)
+      at async executeOperation ([REPOSITORY]/node_modules/mongodb/lib/operations/execute_operation.js:75:16)
+      at async Collection.insertOne ([REPOSITORY]/node_modules/mongodb/lib/collection.js:157:16)
+      at async TestContext.<anonymous> (file://[REPOSITORY]/tests/accountDeletion.test.js:58:5)
+      at async Test.run (node:internal/test_runner/test:1113:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    errorLabelSet: Set(0) {},
+    errorResponse: { index: 0, code: 11000, errmsg: 'E11000 duplicate key error collection: test.jobdocuments index: jobId_1_kind_1_version_1 dup key: { jobId: null, kind: null, version: null }', keyPattern: { jobId: 1, kind: 1, version: 1 }, keyValue: { jobId: null, kind: null, version: null } },
+    index: 0,
+    code: 11000,
+    keyPattern: { jobId: 1, kind: 1, version: 1 },
+    keyValue: { jobId: null, kind: null, version: null }
+  }

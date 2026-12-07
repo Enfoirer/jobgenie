@@ -1,0 +1,3 @@
+Business rule reviewed for Progress Gantt!H44:BG44: A Gantt bar requires two numeric dates and an ordered interval; missing dates must not schedule work.
+Business rule reviewed for Progress Gantt!BE9:BG43: New timeline columns retain the existing identified, uncancelled task and valid date interval rule.
+Formula checks passed (0 declared Active Selection ranges).
