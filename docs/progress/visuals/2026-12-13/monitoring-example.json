@@ -1,0 +1,10 @@
+{
+  "environment": "disposable local NextAuth/MongoDB/browser",
+  "reference": "JG-f018f9b9-167e-41c8-ba62-14d43ae6e2e5",
+  "storedKind": "unhandled_error",
+  "storedRoute": "/dashboard/jobs",
+  "sensitiveFixtureValuesAbsent": true,
+  "ordinaryUserStatus": 403,
+  "adminReferenceLookup": true,
+  "revocationClearsView": true
+}

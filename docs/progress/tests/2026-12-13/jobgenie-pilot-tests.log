@@ -1,0 +1,570 @@
+(node:56451) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/admin-feedback.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Starting the MongoMemoryServer Instance failed, enable debug log for more information. Error:
+ Error: listen EPERM: operation not permitted 0.0.0.0
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+    at new Promise (<anonymous>)
+    at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+    at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+    at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+    at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+    at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0'
+}
+Starting the MongoMemoryReplSet Instance failed, enable debug log for more information. Error:
+ Error: listen EPERM: operation not permitted 0.0.0.0
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+    at new Promise (<anonymous>)
+    at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+    at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+    at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+    at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+    at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0'
+}
+✖ anonymous and ordinary/legacy users cannot read feedback; revoked administrators lose access immediately (3.727667ms)
+✖ registration cannot grant an administrator role (0.248583ms)
+✖ responses use explicit fields and private no-store caching (0.032208ms)
+✖ platform, exact version, source and inclusive UTC dates combine correctly (0.023625ms)
+✖ missing legacy fields are Unknown and can be filtered separately from a literal version (0.029792ms)
+✖ duplicate/invalid filters, dates, cursors and injection strings are rejected (0.020833ms)
+✖ stable pagination retains identical timestamps without duplicates and preserves filters (0.019834ms)
+✖ unexpected server failures disclose no exception or feedback data (0.022666ms)
+(node:56452) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/monitoring-browser.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ browser reports only safe metadata, deduplicates, and ignores reporting failures (29.575875ms)
+✔ report transport failure does not recursively generate incidents (11.5465ms)
+(node:56453) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/monitoring.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Starting the MongoMemoryServer Instance failed, enable debug log for more information. Error:
+ Error: listen EPERM: operation not permitted 0.0.0.0
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+    at new Promise (<anonymous>)
+    at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+    at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+    at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+    at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+    at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0'
+}
+Starting the MongoMemoryReplSet Instance failed, enable debug log for more information. Error:
+ Error: listen EPERM: operation not permitted 0.0.0.0
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+    at new Promise (<anonymous>)
+    at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+    at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+    at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+    at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+    at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0'
+}
+✖ allowlist drops credentials, mail bodies, errors, URLs and identifiers (4.025583ms)
+✖ matching concurrent reports share a durable reference/count and expire after 30 days (0.24425ms)
+✖ different accounts and time windows do not merge client reports (0.032375ms)
+✖ failed diagnostics leave a sanitized fallback log and preserve the original response (0.024458ms)
+✖ diagnostic storage cannot block an error response indefinitely (0.034542ms)
+✖ handled API failures retain safe error classification and stable references (0.022ms)
+✖ expected business errors and framework redirects retain their behavior (0.019875ms)
+✖ client ingestion authenticates, bounds and validates reports and applies a rate limit (0.022375ms)
+✖ administrator lookup finds the user reference and filters version/platform/date; ordinary users and revoked admins cannot read (0.033875ms)
+(node:56454) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/pilot-operators.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Starting the MongoMemoryServer Instance failed, enable debug log for more information. Error:
+ Error: listen EPERM: operation not permitted 0.0.0.0
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+    at new Promise (<anonymous>)
+    at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+    at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+    at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+    at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+    at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0'
+}
+Starting the MongoMemoryReplSet Instance failed, enable debug log for more information. Error:
+ Error: listen EPERM: operation not permitted 0.0.0.0
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+    at new Promise (<anonymous>)
+    at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+    at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+    at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+    at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+    at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0'
+}
+✖ grant, status and revoke target the exact normalized existing account and preserve unrelated fields (2.590917ms)
+✖ missing accounts, malformed input, extra arguments and missing configuration fail without creating users or exposing secrets (0.240334ms)
+✖ review denies ordinary, missing and revoked administrators (0.024709ms)
+✖ review saves a bounded private report without leaking comments, account IDs or credentials to stdout (0.019708ms)
+✖ private report paths inside the repository or reached by a parent symlink are refused (0.033292ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 2
+ℹ fail 22
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 702.313417
+
+✖ failing tests:
+
+test at tests/admin-feedback.test.js:25:1
+✖ anonymous and ordinary/legacy users cannot read feedback; revoked administrators lose access immediately (3.727667ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:35:1
+✖ registration cannot grant an administrator role (0.248583ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:40:1
+✖ responses use explicit fields and private no-store caching (0.032208ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:48:1
+✖ platform, exact version, source and inclusive UTC dates combine correctly (0.023625ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:53:1
+✖ missing legacy fields are Unknown and can be filtered separately from a literal version (0.029792ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:59:1
+✖ duplicate/invalid filters, dates, cursors and injection strings are rejected (0.020833ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:64:1
+✖ stable pagination retains identical timestamps without duplicates and preserves filters (0.019834ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/admin-feedback.test.js:77:1
+✖ unexpected server failures disclose no exception or feedback data (0.022666ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:26:1
+✖ allowlist drops credentials, mail bodies, errors, URLs and identifiers (4.025583ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:34:1
+✖ matching concurrent reports share a durable reference/count and expire after 30 days (0.24425ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:42:1
+✖ different accounts and time windows do not merge client reports (0.032375ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:48:1
+✖ failed diagnostics leave a sanitized fallback log and preserve the original response (0.024458ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:57:1
+✖ diagnostic storage cannot block an error response indefinitely (0.034542ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:63:1
+✖ handled API failures retain safe error classification and stable references (0.022ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:69:1
+✖ expected business errors and framework redirects retain their behavior (0.019875ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:76:1
+✖ client ingestion authenticates, bounds and validates reports and applies a rate limit (0.022375ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/monitoring.test.js:84:1
+✖ administrator lookup finds the user reference and filters version/platform/date; ordinary users and revoked admins cannot read (0.033875ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/pilot-operators.test.js:32:1
+✖ grant, status and revoke target the exact normalized existing account and preserve unrelated fields (2.590917ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/pilot-operators.test.js:46:1
+✖ missing accounts, malformed input, extra arguments and missing configuration fail without creating users or exposing secrets (0.240334ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/pilot-operators.test.js:54:1
+✖ review denies ordinary, missing and revoked administrators (0.024709ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/pilot-operators.test.js:64:1
+✖ review saves a bounded private report without leaking comments, account IDs or credentials to stdout (0.019708ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }
+
+test at tests/pilot-operators.test.js:86:1
+✖ private report paths inside the repository or reached by a parent symlink are refused (0.033292ms)
+  Error: listen EPERM: operation not permitted 0.0.0.0
+      at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+      at listenInCluster (node:net:1997:12)
+      at Server.listen (node:net:2102:7)
+      at [repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:108:16
+      at new Promise (<anonymous>)
+      at tryPort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:96:12)
+      at getFreePort ([repository]/node_modules/mongodb-memory-server-core/lib/util/getport/index.js:59:33)
+      at MongoMemoryServer.getNewPort ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:136:57)
+      at MongoMemoryServer.getStartOptions ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:171:31)
+      at async MongoMemoryServer._startUpInstance ([repository]/node_modules/mongodb-memory-server-core/lib/MongoMemoryServer.js:238:53) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '0.0.0.0'
+  }

@@ -1,0 +1,48 @@
+(node:56556) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/admin-feedback.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ anonymous and ordinary/legacy users cannot read feedback; revoked administrators lose access immediately (1089.686084ms)
+✔ registration cannot grant an administrator role (26.93125ms)
+✔ responses use explicit fields and private no-store caching (20.971917ms)
+✔ platform, exact version, source and inclusive UTC dates combine correctly (24.747334ms)
+✔ missing legacy fields are Unknown and can be filtered separately from a literal version (27.202166ms)
+✔ duplicate/invalid filters, dates, cursors and injection strings are rejected (20.046ms)
+✔ stable pagination retains identical timestamps without duplicates and preserves filters (55.790708ms)
+✔ unexpected server failures disclose no exception or feedback data (21.704916ms)
+(node:56578) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/monitoring-browser.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ browser reports only safe metadata, deduplicates, and ignores reporting failures (27.114542ms)
+✔ report transport failure does not recursively generate incidents (11.602333ms)
+(node:56579) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/monitoring.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ allowlist drops credentials, mail bodies, errors, URLs and identifiers (834.512792ms)
+✔ matching concurrent reports share a durable reference/count and expire after 30 days (36.004833ms)
+✔ different accounts and time windows do not merge client reports (36.251917ms)
+✔ failed diagnostics leave a sanitized fallback log and preserve the original response (29.134167ms)
+✔ diagnostic storage cannot block an error response indefinitely (2019.33025ms)
+✔ handled API failures retain safe error classification and stable references (32.518084ms)
+✔ expected business errors and framework redirects retain their behavior (21.216667ms)
+✔ client ingestion authenticates, bounds and validates reports and applies a rate limit (26.859625ms)
+✔ administrator lookup finds the user reference and filters version/platform/date; ordinary users and revoked admins cannot read (31.997792ms)
+(node:56593) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[repository]/tests/pilot-operators.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [repository]/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ grant, status and revoke target the exact normalized existing account and preserve unrelated fields (1302.881541ms)
+✔ missing accounts, malformed input, extra arguments and missing configuration fail without creating users or exposing secrets (479.5435ms)
+✔ review denies ordinary, missing and revoked administrators (494.702792ms)
+✔ review saves a bounded private report without leaking comments, account IDs or credentials to stdout (290.416875ms)
+✔ private report paths inside the repository or reached by a parent symlink are refused (201.564291ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8257.106292

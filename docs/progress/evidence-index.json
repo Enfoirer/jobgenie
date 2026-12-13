@@ -3532,6 +3532,133 @@
       "sha256": "f0ac4bd971b927e1fe0e49b83f3fd64a1cc4d0065cf1247b33c98774e422eca5",
       "redactions": [],
       "association": "Actual JG-036 isolated development acceptance with disposable synthetic accounts. No production account was deleted."
+    },
+    {
+      "task": "JG-037",
+      "kind": "test_log",
+      "file": "tests/2026-12-13/jobgenie-pilot-tests.log",
+      "outcome": "initial sandbox failure",
+      "description": "Actual pilot operator or administrator/monitoring acceptance output. Initial sandbox port failure retained.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:51:42.831586+00:00",
+      "originalSha256": "5644a973c8ad50dc8907f822b598f72ec2df3593a25be09f7784ec2f919598b0",
+      "sha256": "3e3288d576282286d4b40c48272c0036dcb65b2b7cf8afd791cb840f06f96ca5",
+      "redactions": [
+        "Local repository and home paths"
+      ],
+      "association": "Disposable local databases and synthetic accounts. No production role grant or production review is claimed."
+    },
+    {
+      "task": "JG-037",
+      "kind": "test_log",
+      "file": "tests/2026-12-13/jobgenie-pilot-tests-verified.log",
+      "outcome": "passed",
+      "description": "Actual pilot operator or administrator/monitoring acceptance output. Initial sandbox port failure retained.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:05.021818+00:00",
+      "originalSha256": "a91047316ac07469b74a3dbfa6053a16cd8c03ea4fc01910241715454a816b83",
+      "sha256": "2e489789fdfe79b6a32b44a1dfe548fe51036032fd1a43bab0aed003d2131eb6",
+      "redactions": [
+        "Local repository and home paths"
+      ],
+      "association": "Disposable local databases and synthetic accounts. No production role grant or production review is claimed."
+    },
+    {
+      "task": "JG-037",
+      "kind": "test_log",
+      "file": "tests/2026-12-13/jobgenie-pilot-admin-browser.log",
+      "outcome": "passed",
+      "description": "Actual pilot operator or administrator/monitoring acceptance output. Initial sandbox port failure retained.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:21.820299+00:00",
+      "originalSha256": "38e320822921f4180030514fd54fc72b70f8e2682b9ea959e08a43edd50f3c1f",
+      "sha256": "961cab3a90a2e87912fcc049200d955be77fe797a1ec94549a697e9f5b6a3dc9",
+      "redactions": [
+        "Local repository and home paths"
+      ],
+      "association": "Disposable local databases and synthetic accounts. No production role grant or production review is claimed."
+    },
+    {
+      "task": "JG-037",
+      "kind": "test_log",
+      "file": "tests/2026-12-13/jobgenie-pilot-error-browser.log",
+      "outcome": "passed",
+      "description": "Actual pilot operator or administrator/monitoring acceptance output. Initial sandbox port failure retained.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:28.073550+00:00",
+      "originalSha256": "0fc45479bc99263cc30aefd1dfa26ec8d0f2c755b41c235bc7273b25da2c0f41",
+      "sha256": "c8bc7e89acb16d03b2522cbab8ede583ef482c4ead9b9b0962a1571f0ed27461",
+      "redactions": [
+        "Local repository and home paths"
+      ],
+      "association": "Disposable local databases and synthetic accounts. No production role grant or production review is claimed."
+    },
+    {
+      "task": "JG-037",
+      "kind": "test_log",
+      "file": "tests/2026-12-13/jobgenie-pilot-lint.log",
+      "outcome": "passed",
+      "description": "Actual pilot operator or administrator/monitoring acceptance output. Initial sandbox port failure retained.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:55:12.708531+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Local repository and home paths"
+      ],
+      "association": "Disposable local databases and synthetic accounts. No production role grant or production review is claimed."
+    },
+    {
+      "task": "JG-037",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-13/admin-feedback-desktop.png",
+      "outcome": "reviewed",
+      "description": "Actual isolated administrator feedback/error lookup acceptance with synthetic data.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:21.586550+00:00",
+      "originalSha256": "899bb973e03861e8bb2cfa54eebf8d0aa735a87c7904ef19eccc58474469f5cd",
+      "sha256": "899bb973e03861e8bb2cfa54eebf8d0aa735a87c7904ef19eccc58474469f5cd",
+      "redactions": [],
+      "association": "Compiled local app, disposable database and fresh Chrome profile. An environment label of production refers to the compiled build, not the public deployment."
+    },
+    {
+      "task": "JG-037",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-13/admin-feedback-mobile.png",
+      "outcome": "reviewed",
+      "description": "Actual isolated administrator feedback/error lookup acceptance with synthetic data.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:21.654775+00:00",
+      "originalSha256": "7e91fcf41a90ec7ad7116033bba0c2b2760649f5fefc0b1d75106d0fde1e5416",
+      "sha256": "7e91fcf41a90ec7ad7116033bba0c2b2760649f5fefc0b1d75106d0fde1e5416",
+      "redactions": [],
+      "association": "Compiled local app, disposable database and fresh Chrome profile. An environment label of production refers to the compiled build, not the public deployment."
+    },
+    {
+      "task": "JG-037",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-13/error-review.png",
+      "outcome": "reviewed",
+      "description": "Actual isolated administrator feedback/error lookup acceptance with synthetic data.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:27.911901+00:00",
+      "originalSha256": "1928c3ab556b297f3593e75a6cd5e030277777a5efbc39b1479a8ef687455afe",
+      "sha256": "1928c3ab556b297f3593e75a6cd5e030277777a5efbc39b1479a8ef687455afe",
+      "redactions": [],
+      "association": "Compiled local app, disposable database and fresh Chrome profile. An environment label of production refers to the compiled build, not the public deployment."
+    },
+    {
+      "task": "JG-037",
+      "kind": "api_example",
+      "file": "visuals/2026-12-13/monitoring-example.json",
+      "outcome": "reviewed",
+      "description": "Actual isolated administrator feedback/error lookup acceptance with synthetic data.",
+      "collectedAt": "2026-12-13T16:13:42.161144+00:00",
+      "observedSourceMtime": "2026-12-13T03:52:28.073328+00:00",
+      "originalSha256": "51d32e97236512b3d442cd93a5880da62844d89f25ff782863598cb9a9b154e8",
+      "sha256": "51d32e97236512b3d442cd93a5880da62844d89f25ff782863598cb9a9b154e8",
+      "redactions": [],
+      "association": "Compiled local app, disposable database and fresh Chrome profile. An environment label of production refers to the compiled build, not the public deployment."
     }
   ],
   "records": [
@@ -4680,6 +4807,41 @@
         }
       ],
       "deploymentObservation": "deployments/2026-12-07-deletion-f2beee9.json"
+    },
+    {
+      "id": "JG-037",
+      "title": "Small-group user test preparation",
+      "scope": "Pilot guide, administrator operator checks and private review tooling",
+      "tests": "24 targeted checks and two isolated browser runs passed.",
+      "boundary": "Production administrator activation and production review pending private configuration; workbook deferred.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/46c5e0906cbc203175a82e5e968199ddc4a62f1e",
+      "commitSha": "46c5e0906cbc203175a82e5e968199ddc4a62f1e",
+      "commitAt": "2026-12-12T19:55:47-08:00",
+      "document": "docs/pilot/acceptance.md",
+      "sourceDocumentExistsAtCommit": true,
+      "preparedAt": "2026-12-13T16:13:42.161144+00:00",
+      "record": "records/2026-12-13-JG-037.md",
+      "rawLogs": [
+        "tests/2026-12-13/jobgenie-pilot-tests.log",
+        "tests/2026-12-13/jobgenie-pilot-tests-verified.log",
+        "tests/2026-12-13/jobgenie-pilot-admin-browser.log",
+        "tests/2026-12-13/jobgenie-pilot-error-browser.log",
+        "tests/2026-12-13/jobgenie-pilot-lint.log"
+      ],
+      "visuals": [
+        "visuals/2026-12-13/admin-feedback-desktop.png",
+        "visuals/2026-12-13/admin-feedback-mobile.png",
+        "visuals/2026-12-13/error-review.png",
+        "visuals/2026-12-13/monitoring-example.json"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/HxyArkYoUZXnU6515p5VFVECLkxJ"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-12-13-pilot-46c5e09.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -4689,5 +4851,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-12-07T14:29:33.437999+00:00"
+  "lastUpdatedAt": "2026-12-13T16:13:42.161144+00:00"
 }

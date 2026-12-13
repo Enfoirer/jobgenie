@@ -68,3 +68,5 @@ The [deployment responses](deployments/2026-11-04-observed-statuses.json) retain
 [JG-035 CSV data export across web and iOS](records/2026-12-04-JG-035.md) records owned CSV downloads, spreadsheet/text/date protection and actual browser, Excel and native Files acceptance on December 4, 2026. The original workbook contains 35 scoped milestones.
 
 [JG-036 Account deletion and associated data cleanup](records/2026-12-07-JG-036.md) records atomic cleanup, explicit web/native confirmation and late-request fences on December 7, 2026. The original workbook contains 36 scoped milestones.
+
+[JG-037 Small-group test preparation](records/2026-12-13-JG-037.md) records the tester guide, operator tools, local acceptance and successful implementation deployment. Production administrator activation and live record review remain pending. The original workbook was not updated for this task.

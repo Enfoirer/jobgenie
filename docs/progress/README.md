@@ -1,6 +1,6 @@
 # Project progress and development evidence
 
-Updated: 2026-12-07 (Asia/Shanghai).
+Updated: 2026-12-13 (America/Los_Angeles).
 
 [Project progress and Gantt chart](project-progress.xlsx) is the single maintained workbook, with **Progress Gantt** and **Update Log** sheets. This is the original workbook translated and renamed in place, not a second tracker. Task IDs, historical dates, results and source references are retained. The language conversion is recorded separately. The iOS app continues to support Chinese and English.
 
@@ -96,3 +96,7 @@ The JG-024 implementation Vercel check was subsequently observed as **success**.
 ## Account deletion and associated data cleanup
 
 [JG-036](records/2026-12-07-JG-036.md) adds current-password, exact DELETE phrase and final web/native confirmation. One transaction removes all owned business records, file bytes/versions, mail/OAuth credentials and queues, feedback and push bindings. Shared owner locks and session generations prevent old requests from restoring records; clients clear cached private data/preferences and peer browser tabs sign out. All 411 backend and 141 native unit cases passed, with four native environment skips. Actual Chrome and one real-backend iPhone UI case passed confirmation, cancellation, incorrect-password recovery, all-collection cleanup, foreign preservation and session/relaunch checks. Production/unsigned Release builds, lint and workbook checks passed. The original workbook contains 36 scoped milestones. Vercel reported a successful implementation deployment and the anonymous production deletion request returned 401. Provider mail/grants, user-saved copies, infrastructure backups, expiring anonymous operational metadata and binding-free revocation tombstones retain the boundaries stated in the acceptance record. Signed-device/TestFlight acceptance remains separate. See the [implementation deployment observation](deployments/2026-12-07-deletion-f2beee9.json).
+
+## Small-group test preparation
+
+[JG-037](records/2026-12-13-JG-037.md) adds the short [tester guide](../pilot/user-guide.md), [operator checklist](../pilot/operator-checklist.md), exact-account role verification and private read-only feedback/error review. 24 targeted cases and two isolated browser runs passed. The implementation Vercel check succeeded. Production activation/review still needs private configuration and owner UI verification; those gates remain open. The workbook update is deferred for this task and existing local workbook changes are excluded from this delivery.
