@@ -24,6 +24,6 @@ Both runs used fresh Chrome profiles and synthetic accounts. The app source did 
 
 ## Production boundary
 
-The intended owner account has been designated privately. The existing Vercel project was located and sign-in authorized. Access to the existing database configuration requires Vercel's additional verification. Until verification succeeds, the production role and existing feedback/errors have not been inspected or changed. Do not treat local fixtures or an empty result as proof of a completed production review.
+The designated existing owner account was granted administrator access and its live database role was verified on December 13, 2026. A read-only production review returned zero saved feedback responses and zero unexpired error records, with no further pages. The private snapshot remains outside Git; no feedback, incidents or accounts were seeded. Production owner-page sign-in and an ordinary-account pilot pass remain unverified.
 
 Progress workbook updates are deferred for this task. Existing local workbook changes are outside this delivery and are excluded from its commits.

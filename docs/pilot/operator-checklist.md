@@ -48,9 +48,9 @@ The private JSON uses the same feedback projection and error-review handler as t
 
 ## Launch gates
 
-- [ ] Owner account exists in the intended production database and verified role is admin.
+- [x] Owner account exists in the configured production database and verified role is admin (December 13, 2026).
 - [ ] Owner has opened feedback/errors; ordinary and anonymous access is denied.
-- [ ] Existing ratings and active errors have been reviewed; actionable issues are recorded privately.
+- [x] Existing ratings and active errors reviewed on December 13, 2026: zero feedback and zero unexpired errors, no additional pages. Private snapshot retained outside Git.
 - [ ] An ordinary-account pass through the tester guide has completed on the target deployment.
 - [ ] Test invitation and monitored reply destination are ready.
 - [ ] Mailbox and background push limitations are communicated; no TestFlight readiness claim is made.

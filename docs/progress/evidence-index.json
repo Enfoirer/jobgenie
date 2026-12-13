@@ -4813,7 +4813,7 @@
       "title": "Small-group user test preparation",
       "scope": "Pilot guide, administrator operator checks and private review tooling",
       "tests": "24 targeted checks and two isolated browser runs passed.",
-      "boundary": "Production administrator activation and production review pending private configuration; workbook deferred.",
+      "boundary": "Production owner admin role verified and live read-only review completed with zero feedback and zero unexpired errors. Production owner-page sign-in and ordinary-account pilot remain open; workbook deferred.",
       "commit": "https://github.com/Enfoirer/jobgenie/commit/46c5e0906cbc203175a82e5e968199ddc4a62f1e",
       "commitSha": "46c5e0906cbc203175a82e5e968199ddc4a62f1e",
       "commitAt": "2026-12-12T19:55:47-08:00",
@@ -4851,5 +4851,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-12-13T16:13:42.161144+00:00"
+  "lastUpdatedAt": "2026-12-13T16:31:25.126Z"
 }
