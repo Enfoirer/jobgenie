@@ -11,6 +11,7 @@
     "test:ui": "node scripts/verify-job-editing-ui.mjs",
     "push:worker": "node --env-file-if-exists=.env.local scripts/run-push-worker.mjs",
     "admin:manage": "node --env-file-if-exists=.env.local scripts/manage-admin.mjs",
+    "admin:review": "node --env-file-if-exists=.env.local scripts/review-pilot.mjs",
     "db:mail-indexes": "node --env-file-if-exists=.env.local scripts/ensure-mail-indexes.mjs"
   },
   "dependencies": {

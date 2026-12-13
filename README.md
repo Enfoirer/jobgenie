@@ -8,6 +8,8 @@ web app: https://jobgenie-six.vercel.app
 
 [Development records and archival workflow](docs/evidence/README.md)
 
+[Small-group user test guide](docs/pilot/user-guide.md) and [administrator readiness checklist](docs/pilot/operator-checklist.md)
+
 ## Key Features
 - Job board (drag-and-drop), add/edit application details and posting links, uploads, auth-protected dashboard.
 - Email agent: Gmail/Outlook OAuth, incremental fetch (Gmail historyId, Outlook receivedAt filter), rule+LLM parsing, relevance filtering, pending review queue, sync modes (auto/semi/strict), job/status auto-update.
