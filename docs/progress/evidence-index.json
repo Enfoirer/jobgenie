@@ -3659,6 +3659,58 @@
       "sha256": "51d32e97236512b3d442cd93a5880da62844d89f25ff782863598cb9a9b154e8",
       "redactions": [],
       "association": "Compiled local app, disposable database and fresh Chrome profile. An environment label of production refers to the compiled build, not the public deployment."
+    },
+    {
+      "task": "JG-037",
+      "kind": "test_log",
+      "file": "tests/2026-12-13/pilot-tracker-verification.log",
+      "outcome": "passed",
+      "description": "Saved workbook preservation, totals, formulas and XML-order verification.",
+      "collectedAt": "2026-12-13T16:35:51.168330+00:00",
+      "observedSourceMtime": "2026-12-13T16:35:31.904252+00:00",
+      "originalSha256": "2f1fd86af246967eb57fc1659921941672922cfdafd876b7eea2af11327851e7",
+      "sha256": "2f1fd86af246967eb57fc1659921941672922cfdafd876b7eea2af11327851e7",
+      "redactions": [],
+      "association": "Tracker follow-up to implementation 46c5e0906cbc203175a82e5e968199ddc4a62f1e and production review record 93d8d1d2df1fe4d995d1a71c15244d4b131b23dc. Captures are workbook renders, not production application screenshots."
+    },
+    {
+      "task": "JG-037",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-13/pilot-tracker-gantt.png",
+      "outcome": "passed",
+      "description": "Original Gantt task rows after appending JG-037; artifact-tool render.",
+      "collectedAt": "2026-12-13T16:35:51.168330+00:00",
+      "observedSourceMtime": "2026-12-13T16:35:21.277314+00:00",
+      "originalSha256": "d82b95eaf8eaead7582f36cd1f4046c6764839c2d335718848f3121faa699080",
+      "sha256": "d82b95eaf8eaead7582f36cd1f4046c6764839c2d335718848f3121faa699080",
+      "redactions": [],
+      "association": "Tracker follow-up to implementation 46c5e0906cbc203175a82e5e968199ddc4a62f1e and production review record 93d8d1d2df1fe4d995d1a71c15244d4b131b23dc. Captures are workbook renders, not production application screenshots."
+    },
+    {
+      "task": "JG-037",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-13/pilot-tracker-calendar.png",
+      "outcome": "passed",
+      "description": "Daily Gantt range extended through December 13; artifact-tool render.",
+      "collectedAt": "2026-12-13T16:35:51.168330+00:00",
+      "observedSourceMtime": "2026-12-13T16:35:21.373992+00:00",
+      "originalSha256": "59e23ddf30ef276ed560284a788df554c7d879972c635d34c2fce5d935c5f795",
+      "sha256": "59e23ddf30ef276ed560284a788df554c7d879972c635d34c2fce5d935c5f795",
+      "redactions": [],
+      "association": "Tracker follow-up to implementation 46c5e0906cbc203175a82e5e968199ddc4a62f1e and production review record 93d8d1d2df1fe4d995d1a71c15244d4b131b23dc. Captures are workbook renders, not production application screenshots."
+    },
+    {
+      "task": "JG-037",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-13/pilot-tracker-updates.png",
+      "outcome": "passed",
+      "description": "Two appended update rows with actual checks and remaining production UI gates; artifact-tool render.",
+      "collectedAt": "2026-12-13T16:35:51.168330+00:00",
+      "observedSourceMtime": "2026-12-13T16:35:21.450027+00:00",
+      "originalSha256": "1872652eef1cad3c76972a716c9913a0776a7b1932e146a7501b353d144e7405",
+      "sha256": "1872652eef1cad3c76972a716c9913a0776a7b1932e146a7501b353d144e7405",
+      "redactions": [],
+      "association": "Tracker follow-up to implementation 46c5e0906cbc203175a82e5e968199ddc4a62f1e and production review record 93d8d1d2df1fe4d995d1a71c15244d4b131b23dc. Captures are workbook renders, not production application screenshots."
     }
   ],
   "records": [
@@ -4813,7 +4865,7 @@
       "title": "Small-group user test preparation",
       "scope": "Pilot guide, administrator operator checks and private review tooling",
       "tests": "24 targeted checks and two isolated browser runs passed.",
-      "boundary": "Production owner admin role verified and live read-only review completed with zero feedback and zero unexpired errors. Production owner-page sign-in and ordinary-account pilot remain open; workbook deferred.",
+      "boundary": "Production owner admin role verified and live read-only review completed with zero feedback and zero unexpired errors. Production owner-page sign-in and ordinary-account pilot remain open. Original workbook updated following renewed authorization; printable PDFs unchanged.",
       "commit": "https://github.com/Enfoirer/jobgenie/commit/46c5e0906cbc203175a82e5e968199ddc4a62f1e",
       "commitSha": "46c5e0906cbc203175a82e5e968199ddc4a62f1e",
       "commitAt": "2026-12-12T19:55:47-08:00",
@@ -4826,13 +4878,17 @@
         "tests/2026-12-13/jobgenie-pilot-tests-verified.log",
         "tests/2026-12-13/jobgenie-pilot-admin-browser.log",
         "tests/2026-12-13/jobgenie-pilot-error-browser.log",
-        "tests/2026-12-13/jobgenie-pilot-lint.log"
+        "tests/2026-12-13/jobgenie-pilot-lint.log",
+        "tests/2026-12-13/pilot-tracker-verification.log"
       ],
       "visuals": [
         "visuals/2026-12-13/admin-feedback-desktop.png",
         "visuals/2026-12-13/admin-feedback-mobile.png",
         "visuals/2026-12-13/error-review.png",
-        "visuals/2026-12-13/monitoring-example.json"
+        "visuals/2026-12-13/monitoring-example.json",
+        "visuals/2026-12-13/pilot-tracker-gantt.png",
+        "visuals/2026-12-13/pilot-tracker-calendar.png",
+        "visuals/2026-12-13/pilot-tracker-updates.png"
       ],
       "observedChecks": [
         {
@@ -4851,5 +4907,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-12-13T16:31:25.126Z"
+  "lastUpdatedAt": "2026-12-13T16:35:51.168330+00:00"
 }

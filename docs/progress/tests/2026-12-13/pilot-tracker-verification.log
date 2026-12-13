@@ -1,0 +1,5 @@
+{"result": "passed", "tasks": 37, "appendedUpdates": 2, "preservedExistingHours": 181, "newHoursSupplied": false, "originalValuesAndFormatsPreserved": true, "existingValidationAndFreezePanesPreserved": true, "cachedTotalsReconciled": true, "newNativeSourceLinks": 4, "excelErrors": 0}
+Updated defaults
+Business rule reviewed for Progress Gantt!H45:BM45: Only plot a task when both start and finish dates are present and ordered.
+Formula checks passed (0 declared Active Selection ranges).
+Worksheet order and error-cache checks passed (2 worksheet parts checked).

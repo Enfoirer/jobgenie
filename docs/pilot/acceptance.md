@@ -26,4 +26,4 @@ Both runs used fresh Chrome profiles and synthetic accounts. The app source did 
 
 The designated existing owner account was granted administrator access and its live database role was verified on December 13, 2026. A read-only production review returned zero saved feedback responses and zero unexpired error records, with no further pages. The private snapshot remains outside Git; no feedback, incidents or accounts were seeded. Production owner-page sign-in and an ordinary-account pilot pass remain unverified.
 
-Progress workbook updates are deferred for this task. Existing local workbook changes are outside this delivery and are excluded from its commits.
+The original progress workbook was updated on December 13, 2026 following renewed authorization: JG-037 and two update rows were appended. Existing entries and 181 previously supplied hours are preserved. New task hours are blank. Printable PDFs were left unchanged.
