@@ -3711,6 +3711,367 @@
       "sha256": "1872652eef1cad3c76972a716c9913a0776a7b1932e146a7501b353d144e7405",
       "redactions": [],
       "association": "Tracker follow-up to implementation 46c5e0906cbc203175a82e5e968199ddc4a62f1e and production review record 93d8d1d2df1fe4d995d1a71c15244d4b131b23dc. Captures are workbook renders, not production application screenshots."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-backend-targeted.log",
+      "outcome": "passed",
+      "description": "28 targeted application mutation tests.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T19:28:21.257533+00:00",
+      "originalSha256": "f490a746f66f64ae39439d08fa80a26f674885b8f9147c3b23eb4af58a17ebd5",
+      "sha256": "fe391b1c37f5ca7f954cbcdc4b11851d1cc1664a34cf6bf5eb89bb85a18eda0b",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-backend-full.log",
+      "outcome": "passed",
+      "description": "419 complete backend regression tests.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:37:03.308875+00:00",
+      "originalSha256": "f08147152b46c4147df1173eee49ccf2be6bbc64f2d5372c7b8654a43012111f",
+      "sha256": "74b577b77dd01a60958bd44ce9bf1e59788e647e7afe7510c6f4125854eb633d",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-web-build.log",
+      "outcome": "interrupted",
+      "description": "Initial host-runtime build stalled and was stopped.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:37:13.391728+00:00",
+      "originalSha256": "6cc8dfc5ee9796030bd2464183756cf51f2d1a3203a573aac07fdc4e5b8b184a",
+      "sha256": "6cc8dfc5ee9796030bd2464183756cf51f2d1a3203a573aac07fdc4e5b8b184a",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-web-build-retry.log",
+      "outcome": "failed",
+      "description": "Bundled-runtime retry without required local build configuration.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:37:31.699823+00:00",
+      "originalSha256": "520fe53b9d918ad31494d84397f8d4ef593437116b244bd3661f6e2d1e1d8ee2",
+      "sha256": "520fe53b9d918ad31494d84397f8d4ef593437116b244bd3661f6e2d1e1d8ee2",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-web-build-final.log",
+      "outcome": "passed",
+      "description": "Production web build with synthetic local configuration.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:38:00.286922+00:00",
+      "originalSha256": "07620f1a7c897ad8fc0800dd6feec3c89ca164d66a2caed550f62feed8cacc69",
+      "sha256": "07620f1a7c897ad8fc0800dd6feec3c89ca164d66a2caed550f62feed8cacc69",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-unit.log",
+      "outcome": "failed",
+      "description": "Initial native unit run exposed an existing UTC/calendar fixture assumption.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:36:25.517927+00:00",
+      "originalSha256": "2f8009cebdc24974d9508f73cca0475fce66042d0f69b089a76cb6096e915b4f",
+      "sha256": "360e663af97657de4f3d22a4abec412ab8e7beb77117aff51b0a0faa9d81d709",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-unit-final.log",
+      "outcome": "passed",
+      "description": "UTC-corrected 150-case native run; four environment skips.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:37:54.707228+00:00",
+      "originalSha256": "fe70bf5124b4ede0af1452a8bb0ce46cb9225a19a0d679fbacc3cbf1a11264d4",
+      "sha256": "b679a44424b683056942b6969bd4ec60bb866486eba8f5f027b9ebb248f32db8",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-units-verified.log",
+      "outcome": "passed",
+      "description": "Final 151-case native run: 147 passed and four environment skips, including six pin cases.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:44:24.965536+00:00",
+      "originalSha256": "3b47baa5f048c0f5ecab4083a383f681ff52b25d9070e03fa384867a91c2f63e",
+      "sha256": "642a30d61f7578cb20ecf187e63590c35070dddba4e585a647f7b121a1155e1d",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-acceptance.log",
+      "outcome": "failed",
+      "description": "First pin UI attempt could not find a lazily loaded offscreen row.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:39:12.226101+00:00",
+      "originalSha256": "1725750e6a6688048a532a608688399bac30450d59026aca0593a39937f541f9",
+      "sha256": "0d17c0233b7e5b40ed860c02c144821467e5fc174ea66963364001d593180061",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-acceptance-final.log",
+      "outcome": "failed",
+      "description": "Native pin/relaunch passed; browser DOM assertion needed an explicit Boolean.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:41:35.056634+00:00",
+      "originalSha256": "fed63c6c31d705ca46240e5a350dc21e4afc3b8b897253ad601437f12bb4692d",
+      "sha256": "51bbae3925340af6d3491702f0be1cd7815e615c94c4b295cf830bf7acffc55d",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-acceptance-verified.log",
+      "outcome": "passed",
+      "description": "Two native UI cases and a Chrome round trip on the same isolated backend.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:43:45.352013+00:00",
+      "originalSha256": "7027f17f82b0c8b55662f305b1ba11f983b60c084d14b5f2b08b2b0e20d47929",
+      "sha256": "ab3b6c53715a4260a4d979b58a3318457d5c96fd331ea3a2b684d06e604acd88",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-native-release-final.log",
+      "outcome": "passed",
+      "description": "Unsigned arm64 iPhone Release compilation.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:42:28.727212+00:00",
+      "originalSha256": "3c7fb62ae0d0d257ac283d83e425e510b735f7727e3b1a7a41e56e05772e5c7e",
+      "sha256": "8f983d181032016ee4ec84d278c75e526c8f33d377ff4aacda0331125a83d6e4",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-lint-final.log",
+      "outcome": "passed",
+      "description": "Scoped JavaScript/JSX lint, including the JSX extension, exited successfully with no output.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:44:16.226647+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-xcodebuild-1797712933526.log",
+      "outcome": "passed",
+      "description": "Actual build-for-testing or simulator UI output from the successful cross-client acceptance run.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:42:13.527113+00:00",
+      "originalSha256": "ae51a2b9a3b7a7025546f6a3bfc773c772fcdf77772a8ff55a504242f4dc5e85",
+      "sha256": "b2b0c7286f6fc326b9b9fd8b5dcebf3ffafc548afb5b011c94ca4dc6d6d01af0",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-xcodebuild-1797712977704.log",
+      "outcome": "passed",
+      "description": "Actual build-for-testing or simulator UI output from the successful cross-client acceptance run.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:42:57.705658+00:00",
+      "originalSha256": "11a5704b115f3fb36fc80bf2b144676d6db9339244594876afccab64d5423998",
+      "sha256": "387fc501c492d6e0c9707beee0ddfd53f7bbc460232eff06e9bab490d908da88",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-xcodebuild-1797713025345.log",
+      "outcome": "passed",
+      "description": "Actual build-for-testing or simulator UI output from the successful cross-client acceptance run.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:43:45.346711+00:00",
+      "originalSha256": "7c8d4b696c02dddd8895fbd8dcc44c9d1dc44b6843012e5a37c8130eb890bb3a",
+      "sha256": "7091ffb10290c7781881d46f4ec87aaa636ecd67278c143a231189bf18462d77",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-tracker-recalculation.log",
+      "outcome": "passed",
+      "description": "Saved workbook reopen and temporary in-memory status/date recalculation checks.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:45:07.323591+00:00",
+      "originalSha256": "733edf9ce526648477758698a832b7e2e830b4d977f4084ebf05a8814b3e5678",
+      "sha256": "a773ae47d77cad2209b2c45ed88e344717986b8dd2a68db88c38d4e2450118ec",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "test_log",
+      "file": "tests/2026-12-19/pins-tracker-preservation.log",
+      "outcome": "passed",
+      "description": "Original workbook values, formulas, styles, source links, hours, validation, panes, cached totals and XML order verification.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:45:21.490941+00:00",
+      "originalSha256": "2b0dc958bf79649e3907def959058f796c9e3a127f539ba701276e7e7930923c",
+      "sha256": "2b0dc958bf79649e3907def959058f796c9e3a127f539ba701276e7e7930923c",
+      "redactions": [
+        "Local home and temporary paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-19/pins-desktop.png",
+      "outcome": "passed",
+      "description": "Desktop web pin controls and status-column priority, 1440-pixel viewport.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:38:55.525266+00:00",
+      "originalSha256": "c4060936a3c29fe07063f50bc14b0a8520fc9d4b4bdf3d7ab08e8e2ae47950e3",
+      "sha256": "c4060936a3c29fe07063f50bc14b0a8520fc9d4b4bdf3d7ab08e8e2ae47950e3",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-19/pins-mobile.png",
+      "outcome": "passed",
+      "description": "Mobile web pin controls with unchanged page width, 390-pixel viewport.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:38:55.576395+00:00",
+      "originalSha256": "1bdc02c6f30c3d30aa880e0e24cb6d6269d4057f350dd149c5661f13d7850a22",
+      "sha256": "1bdc02c6f30c3d30aa880e0e24cb6d6269d4057f350dd149c5661f13d7850a22",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "api_example",
+      "file": "visuals/2026-12-19/pins-browser-example.json",
+      "outcome": "passed",
+      "description": "Actual isolated browser acceptance outcomes.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:38:56.408358+00:00",
+      "originalSha256": "99e564253547d0b98c0c13669346e5304fe2ba4a4c1cb3a9d49d41c53c1070f2",
+      "sha256": "99e564253547d0b98c0c13669346e5304fe2ba4a4c1cb3a9d49d41c53c1070f2",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "api_example",
+      "file": "visuals/2026-12-19/pins-native-example.json",
+      "outcome": "passed",
+      "description": "Actual native/web round trip and account/history isolation outcomes.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:43:45.351866+00:00",
+      "originalSha256": "31dd6ed0f67136d8f6f1554f394c1ed89d44945df07e5fa6d25f534cfa655c20",
+      "sha256": "31dd6ed0f67136d8f6f1554f394c1ed89d44945df07e5fa6d25f534cfa655c20",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-19/pins-progress.png",
+      "outcome": "passed",
+      "description": "Original workbook task rows with JG-038, rendered by Artifact Tool.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:45:07.449171+00:00",
+      "originalSha256": "c1e714b114813bb12255a8bfbef1ef2fbc7cc9882617bd88c00e72e7b6198a4d",
+      "sha256": "c1e714b114813bb12255a8bfbef1ef2fbc7cc9882617bd88c00e72e7b6198a4d",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-19/pins-progress-calendar.png",
+      "outcome": "passed",
+      "description": "Original daily timeline extended through December 19, rendered by Artifact Tool.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:45:07.506261+00:00",
+      "originalSha256": "c4749382120608e329e72c9ee4678babf56dcaba0237fdb6f0dce903f0884c68",
+      "sha256": "c4749382120608e329e72c9ee4678babf56dcaba0237fdb6f0dce903f0884c68",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-038",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-19/pins-progress-update.png",
+      "outcome": "passed",
+      "description": "Appended original Update Log entry, rendered by Artifact Tool.",
+      "collectedAt": "2026-12-19T20:46:14.017587+00:00",
+      "observedSourceMtime": "2026-12-19T20:45:07.581085+00:00",
+      "originalSha256": "e394ad5edd753ba12019604fe70f1b35455fdce857b516b30856a2083a9ef076",
+      "sha256": "e394ad5edd753ba12019604fe70f1b35455fdce857b516b30856a2083a9ef076",
+      "redactions": [],
+      "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
     }
   ],
   "records": [
@@ -4898,6 +5259,57 @@
         }
       ],
       "deploymentObservation": "deployments/2026-12-13-pilot-46c5e09.json"
+    },
+    {
+      "id": "JG-038",
+      "title": "Application pinning across web and iOS",
+      "scope": "Owned persistent pins, priority ordering and web/bilingual native controls.",
+      "tests": "419 backend tests and 147 native units passed; four native environment skips. Actual Chrome and two real-backend simulator UI cases passed, with web/native round trip. Web and unsigned iPhone Release builds, scoped lint and workbook checks passed.",
+      "boundary": "Refresh/reopen the other client list for changes. Demo pins are session-only. Signed-device/TestFlight acceptance remains separate. Vercel status is recorded independently.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/1e310ae1a4135870de97fd887f9ac080cfd5a74f",
+      "commitSha": "1e310ae1a4135870de97fd887f9ac080cfd5a74f",
+      "commitAt": "2026-12-19T12:44:54-08:00",
+      "document": "https://github.com/Enfoirer/jobgenie/blob/1e310ae1a4135870de97fd887f9ac080cfd5a74f/docs/application-pins-acceptance.md",
+      "sourceDocumentExistsAtCommit": true,
+      "preparedAt": "2026-12-19T20:46:14.017587+00:00",
+      "record": "records/2026-12-19-JG-038.md",
+      "rawLogs": [
+        "tests/2026-12-19/pins-backend-targeted.log",
+        "tests/2026-12-19/pins-backend-full.log",
+        "tests/2026-12-19/pins-web-build.log",
+        "tests/2026-12-19/pins-web-build-retry.log",
+        "tests/2026-12-19/pins-web-build-final.log",
+        "tests/2026-12-19/pins-native-unit.log",
+        "tests/2026-12-19/pins-native-unit-final.log",
+        "tests/2026-12-19/pins-native-units-verified.log",
+        "tests/2026-12-19/pins-native-acceptance.log",
+        "tests/2026-12-19/pins-native-acceptance-final.log",
+        "tests/2026-12-19/pins-native-acceptance-verified.log",
+        "tests/2026-12-19/pins-native-release-final.log",
+        "tests/2026-12-19/pins-lint-final.log",
+        "tests/2026-12-19/pins-xcodebuild-1797712933526.log",
+        "tests/2026-12-19/pins-xcodebuild-1797712977704.log",
+        "tests/2026-12-19/pins-xcodebuild-1797713025345.log",
+        "tests/2026-12-19/pins-tracker-recalculation.log",
+        "tests/2026-12-19/pins-tracker-preservation.log"
+      ],
+      "visuals": [
+        "visuals/2026-12-19/pins-desktop.png",
+        "visuals/2026-12-19/pins-mobile.png",
+        "visuals/2026-12-19/pins-browser-example.json",
+        "visuals/2026-12-19/pins-native-example.json",
+        "visuals/2026-12-19/pins-progress.png",
+        "visuals/2026-12-19/pins-progress-calendar.png",
+        "visuals/2026-12-19/pins-progress-update.png"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/EJRPg1nE4aWiQaDk8LQYVGP13Eg7"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-12-19-pins-1e310ae.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -4907,5 +5319,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-12-13T16:35:51.168330+00:00"
+  "lastUpdatedAt": "2026-12-19T20:46:43.292771+00:00"
 }

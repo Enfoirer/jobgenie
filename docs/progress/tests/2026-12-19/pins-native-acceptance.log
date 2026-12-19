@@ -1,0 +1,167 @@
+(node:65714) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[HOME]/Documents/study%20and%20work/find_job/jobgenie/lib/models/UploadedFile.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [HOME]/Documents/study and work/find_job/jobgenie/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Acceptance failed. Logs: [TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-cfCGso
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:52615
+   - Network:      http://127.0.0.1:52615
+
+ ✓ Starting...
+ ✓ Ready in 137ms
+MongoDB connected successfully
+New MongoDB connection established
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]:  33.7}}, label: '2'
+                                              StaticText, 0x106a11660, {{32.0, 470.0}, {70.0, 14.3}}, label: 'Applications'
+                                              StaticText, 0x106a11780, {{151.3, 432.3}, {19.0, 33.7}}, label: '0'
+                                              StaticText, 0x106a118a0, {{151.3, 470.0}, {69.0, 14.3}}, label: 'Interviewing'
+                                              StaticText, 0x106a119c0, {{270.7, 432.3}, {19.0, 33.7}}, label: '0'
+                                              StaticText, 0x106a11ae0, {{270.7, 470.0}, {29.3, 14.3}}, label: 'Offer'
+                                      Other, 0x106a11c00, {{-16.0, 525.0}, {434.0, 191.0}}
+                                      Cell, 0x106a11d20, {{16.0, 542.3}, {370.0, 52.0}}
+                                        Other, 0x106a11e40, {{16.0, 542.3}, {370.0, 52.0}}
+                                          Other, 0x106a11f60, {{16.0, 542.3}, {370.0, 52.0}}
+                                        Other, 0x106a12080, {{16.0, 542.3}, {370.0, 52.0}}
+                                          Other, 0x106a121a0, {{16.0, 542.3}, {370.0, 52.0}}
+                                            Other, 0x106a122c0, {{16.0, 542.3}, {370.0, 52.0}}
+                                              Switch, 0x106a123e0, {{16.0, 542.3}, {370.0, 52.0}}, identifier: 'jobs.archived', label: 'Show archived applications', value: 0
+                                                StaticText, 0x106a12500, {{32.0, 558.2}, {207.3, 20.3}}, label: 'Show archived applications'
+                                                Switch, 0x106a12620, {{309.0, 554.3}, {63.0, 28.0}}, value: 0
+                                      Cell, 0x106a12740, {{16.0, 594.3}, {370.0, 52.0}}
+                                        Other, 0x106a12860, {{16.0, 594.3}, {370.0, 52.0}}
+                                          Other, 0x106a12980, {{16.0, 594.3}, {370.0, 52.0}}
+                                        Other, 0x106a12aa0, {{16.0, 594.3}, {370.0, 52.0}}
+                                          Other, 0x106a12bc0, {{16.0, 594.3}, {370.0, 52.0}}
+                                            Other, 0x106a12ce0, {{16.0, 594.3}, {370.0, 52.0}}
+                                              Switch, 0x106a12e00, {{16.0, 594.3}, {370.0, 52.0}}, identifier: 'jobs.bulkMode', label: 'Select multiple', value: 0
+                                                StaticText, 0x106a12f20, {{32.0, 610.2}, {112.7, 20.3}}, label: 'Select multiple'
+                                                Switch, 0x106a13040, {{309.0, 606.3}, {63.0, 28.0}}, value: 0
+                                      Other, 0x106a13160, {{32.0, 593.3}, {338.0, 1.0}}
+                                      Cell, 0x106a13280, {{16.0, 646.3}, {370.0, 52.0}}
+                                        Other, 0x106a133a0, {{16.0, 646.3}, {370.0, 52.0}}
+                                          Other, 0x106a134c0, {{16.0, 646.3}, {370.0, 52.0}}
+                                        Other, 0x106a135e0, {{16.0, 646.3}, {370.0, 52.0}}
+                                          Other, 0x106a13700, {{16.0, 646.3}, {370.0, 52.0}}
+                                            Other, 0x106a13820, {{16.0, 646.3}, {370.0, 52.0}}
+                                              StaticText, 0x106a13940, {{32.0, 662.2}, {49.0, 20.3}}, label: 'Status'
+                                              Button, 0x106a13a60, {{32.0, 655.3}, {338.0, 34.3}}, identifier: 'jobs.filter', label: 'Status, All statuses'
+                                                StaticText, 0x106a13b80, {{266.0, 662.3}, {87.7, 20.3}}, label: 'All statuses'
+                                      Other, 0x106a13ca0, {{32.0, 645.3}, {338.0, 1.0}}
+                                      Other, 0x106a13dc0, {{-16.0, 716.0}, {434.0, 1981.0}}
+                                      Cell, 0x106a13ee0, {{16.0, 716.0}, {370.0, 40.3}}
+                                        Other, 0x106a14000, {{16.0, 716.0}, {370.0, 40.3}}
+                                        Other, 0x106a14120, {{16.0, 716.0}, {370.0, 40.3}}
+                                          Other, 0x106a14240, {{16.0, 716.0}, {370.0, 40.3}}
+                                            Other, 0x106a14360, {{16.0, 716.0}, {370.0, 40.3}}
+                                              StaticText, 0x106a14480, {{16.0, 716.0}, {370.0, 40.3}}, label: 'Applications · 2'
+                                      Other, 0x106a145a0, {{0.0, 726.2}, {402.0, 147.8}}
+                                        Image, 0x106a146c0, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay'
+                                        Other, 0x106a147e0, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x106a14900, {{0.0, 726.2}, {402.0, 147.8}}
+                                        Other, 0x106a14a20, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x106a14b40, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x106a14c60, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Cell, 0x106a14d80, {{16.0, 756.3}, {370.0, 120.7}}
+                                        Other, 0x106a14ea0, {{16.0, 756.3}, {370.0, 120.7}}
+                                          Other, 0x106a14fc0, {{16.0, 756.3}, {370.0, 120.7}}
+                                        Other, 0x106a150e0, {{16.0, 756.3}, {370.0, 120.7}}
+                                          Other, 0x106a15200, {{16.0, 756.3}, {370.0, 120.7}}
+                                            Other, 0x106a15320, {{16.0, 756.3}, {370.0, 120.7}}
+                                              Button, 0x106a15440, {{32.0, 777.3}, {283.7, 78.7}}, identifier: 'job.6b26eb43e8b34833a2606b2d', label: 'Pin Beta, Designer, Applied'
+                                                StaticText, 0x106a15560, {{32.0, 777.3}, {46.0, 46.0}}, label: 'P'
+                                                StaticText, 0x106a15680, {{90.0, 777.3}, {65.7, 20.3}}, label: 'Pin Beta'
+                                                StaticText, 0x106a157a0, {{90.0, 804.7}, {61.3, 18.0}}, label: 'Designer'
+                                                Image, 0x106a158c0, {{102.7, 835.0}, {16.0, 16.0}}, identifier: 'paperplane', label: 'Send'
+                                                StaticText, 0x106a159e0, {{102.7, 835.0}, {80.7, 16.0}}, label: 'Applied'
+                                                Image, 0x106a15b00, {{308.7, 810.7}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                              Button, 0x106a15c20, {{326.0, 794.7}, {44.0, 44.0}}, identifier: 'job.pin.6b26eb43e8b34833a2606b2d', label: 'Pin application'
+                                      Other, 0x106a15d40, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                                        Other, 0x106a15e60, {{396.0, 781.0}, {3.0, 7.0}}
+                                      Other, 0x106a15f80, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                                        Other, 0x106a160a0, {{396.0, 781.0}, {3.0, 7.0}}
+                            Other, 0x106a161c0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x106a162e0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x106a16400, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x106a16520, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x106a16640, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+                      Other, 0x106a16760, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x106a16880, {{21.0, 791.0}, {101.3, 54.0}}
+                        Other, 0x106a169a0, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x106a16ac0, {{25.0, 795.0}, {101.3, 54.0}}, identifier: 'square.stack.3d.up', label: 'Applications', Selected
+                            Image, 0x106a16be0, {{61.0, 797.7}, {28.7, 32.0}}, identifier: 'square.stack.3d.up.fill', label: 'hdr'
+                          Button, 0x106a16d00, {{108.6, 795.0}, {101.3, 54.0}}, identifier: 'calendar', label: 'Schedule'
+                            Image, 0x106a16e20, {{144.6, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar'
+                          Button, 0x106a16f40, {{192.1, 795.0}, {101.3, 54.0}}, identifier: 'envelope', label: 'Email'
+                            Image, 0x106a17060, {{226.1, 803.0}, {33.7, 23.7}}, identifier: 'envelope.fill', label: 'get mail'
+                          Button, 0x106a17180, {{275.7, 795.0}, {101.3, 54.0}}, identifier: 'person.crop.circle', label: 'Account'
+                            Image, 0x106a172a0, {{312.7, 801.3}, {27.3, 27.3}}, identifier: 'person.crop.circle.fill', label: 'account'
+                        Other, 0x106a173c0, {{25.0, 795.0}, {101.3, 54.0}}
+                          Other, 0x106a174e0, {{25.0, 795.0}, {101.3, 54.0}}
+                            Other, 0x106a17600, {{25.0, 795.0}, {101.3, 54.0}}
+                              Other, 0x106a17720, {{25.0, 795.0}, {101.3, 54.0}}
+                            Other, 0x106a17840, {{25.0, 795.0}, {101.3, 54.0}}
+                              Other, 0x106a17960, {{25.0, 795.0}, {101.3, 54.0}}
+                                Other, 0x106a17a80, {{25.0, 795.0}, {101.3, 54.0}}
+                                  Other, 0x106a17ba0, {{25.0, 795.0}, {101.3, 54.0}}
+                                Other, 0x106a17cc0, {{25.0, 795.0}, {101.3, 54.0}}
+                              Other, 0x106a17de0, {{25.0, 795.0}, {101.3, 54.0}}
+                  Other, 0x106a17f00, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x106a18020, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x106a18140, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x106a18260, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x106a18380, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x106a184a0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x106a185c0, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x106a186e0, {{0.0, 791.0}, {402.0, 83.0}}
+    Window, 0x106a18800, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x106a18920, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x106a18a40, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x10c2044a0, pid: 66230, label: 'JobGenie'
+Query chain:
+ →Find: Target Application 'com.enfoirer.jobgenie'
+  Output: {
+    Application, 0x1051bd670, pid: 66230, label: 'JobGenie'
+  }
+
+    t =    24.88s Tear Down
+Test Case '-[JobGenieUITests.PinUITests testNativePinAndRelaunch]' failed (25.124 seconds).
+Test Suite 'PinUITests' failed at 2026-12-19 12:39:08.307.
+	 Executed 1 test, with 1 failure (0 unexpected) in 25.124 (25.129) seconds
+Test Suite 'JobGenieUITests.xctest' failed at 2026-12-19 12:39:08.308.
+	 Executed 1 test, with 1 failure (0 unexpected) in 25.124 (25.129) seconds
+Test Suite 'Selected tests' failed at 2026-12-19 12:39:08.308.
+	 Executed 1 test, with 1 failure (0 unexpected) in 25.124 (25.130) seconds
+2026-12-19 12:39:08.706 xcodebuild[65894:13664326]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Process exited with error 72:
+ xcrun: error: unable to find utility "simctl", not a developer tool or in PATH
+
+2026-12-19 12:39:08.719 xcodebuild[65894:13664287] [MT] IDETestOperationsObserverDebug: 40.014 elapsed -- Testing started completed.
+2026-12-19 12:39:08.719 xcodebuild[65894:13664287] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 12:39:08.719 xcodebuild[65894:13664287] [MT] IDETestOperationsObserverDebug: 40.014 sec, +40.014 sec -- end
+
+Test session results, code coverage, and logs:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-cfCGso/pins-native.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started
+
+
+65 !== 0
+
+    at run (file://[HOME]/Documents/study%20and%20work/find_job/jobgenie/ios/scripts/verify-backend.mjs:47:10)
+    at async file://[HOME]/Documents/study%20and%20work/find_job/jobgenie/ios/scripts/verify-backend.mjs:101:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 65,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

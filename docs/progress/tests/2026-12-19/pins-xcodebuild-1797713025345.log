@@ -1,0 +1,128 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun [TEMP]/jobgenie-pin-ios/Build/Products/native-1797712935462.xctestrun -destination "platform=iOS Simulator,id=AEC0FF19-7304-413C-94F4-29008615E211" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/PinUITests/testWebUnpinAndNativeRepin" -resultBundlePath [TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-Q2tOYe/pins-web-to-native.xcresult
+
+2026-12-19 12:43:00.584 xcodebuild[69006:13691183] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-Q2tOYe/pins-web-to-native.xcresult
+
+2026-12-19 12:43:00.588 xcodebuild[69006:13691183] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:43:02.008 xcodebuild[69006:13691183] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:43:03.114 xcodebuild[69006:13691183] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:43:03.245 xcodebuild[69006:13691183] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:43:13.532145-0800 JobGenieUITests-Runner[69251:13693522] [Default] Running tests...
+2026-12-19 12:43:13.613124-0800 JobGenieUITests-Runner[69251:13693661] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-19 12:43:13.653293-0800 JobGenieUITests-Runner[69251:13693666] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-19 12:43:15.958.
+Test Suite 'JobGenieUITests.xctest' started at 2026-12-19 12:43:15.958.
+Test Suite 'PinUITests' started at 2026-12-19 12:43:15.959.
+Test Case '-[JobGenieUITests.PinUITests testWebUnpinAndNativeRepin]' started.
+    t =     0.00s Start Test at 2026-12-19 12:43:15.959
+    t =     0.16s Set Up
+    t =     0.17s Open com.enfoirer.jobgenie
+    t =     0.17s     Launch com.enfoirer.jobgenie
+    t =     1.00s         Setting up automation session
+    t =     1.51s         Wait for com.enfoirer.jobgenie to idle
+    t =     2.67s Waiting 5.0s for "login.email" TextField to exist
+    t =     3.75s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     3.75s         Checking existence of `"login.email" TextField`
+    t =     3.85s         Capturing element debug description
+    t =     4.72s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     4.72s         Checking existence of `"login.email" TextField`
+    t =     4.75s         Capturing element debug description
+    t =     5.73s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     5.73s         Checking existence of `"login.email" TextField`
+    t =     5.77s         Capturing element debug description
+    t =     6.73s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     6.73s         Checking existence of `"login.email" TextField`
+    t =     6.77s         Capturing element debug description
+    t =     7.68s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     7.68s         Checking existence of `"login.email" TextField`
+    t =     7.72s         Capturing element debug description
+    t =     7.72s     Checking existence of `"login.email" TextField`
+    t =     7.76s Collecting debug information to assist test failure triage
+    t =     7.76s     Requesting snapshot of accessibility hierarchy for app with pid 69298
+    t =     7.82s Waiting 20.0s for "jobs.add" Button to exist
+    t =     8.90s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =     8.90s         Checking existence of `"jobs.add" Button`
+    t =     8.93s Find the Button (First Match)
+    t =     8.98s Checking existence of `Button (First Match)`
+    t =     9.04s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =     9.04s     Wait for com.enfoirer.jobgenie to idle
+    t =     9.04s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =     9.07s     Check for interrupting elements affecting "JobGenie" Application
+    t =     9.10s     Synthesize event
+    t =     9.63s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.69s Checking existence of `Button (First Match)`
+    t =    10.74s Find the Button (First Match)
+    t =    10.80s Checking existence of `"job.6b26ec2733fbd343e586f243" Button`
+    t =    10.86s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    10.91s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    10.96s Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.01s Tap "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.01s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.01s     Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.05s     Check for interrupting elements affecting "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.08s     Synthesize event
+    t =    11.37s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.42s Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.46s Waiting 15.0s for Button (First Match) to exist
+    t =    12.54s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    12.54s         Checking existence of `Button (First Match)`
+    t =    12.61s Tap "Account" Button
+    t =    12.61s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.61s     Find the "Account" Button
+    t =    12.65s     Check for interrupting elements affecting "Account" Button
+    t =    12.69s     Synthesize event
+    t =    12.98s     Wait for com.enfoirer.jobgenie to idle
+    t =    13.91s Find the "account.signout" Button
+    t =    14.98s     Find the "account.signout" Button (retry 1)
+    t =    16.03s     Find the "account.signout" Button (retry 2)
+    t =    16.07s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    16.07s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.07s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    16.09s     Check for interrupting elements affecting "JobGenie" Application
+    t =    16.12s     Synthesize event
+    t =    16.55s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.63s Find the "account.signout" Button
+    t =    18.69s Tap "account.signout" Button
+    t =    18.69s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.69s     Find the "account.signout" Button
+    t =    18.73s     Check for interrupting elements affecting "account.signout" Button
+    t =    18.76s     Synthesize event
+    t =    19.05s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.49s Tap "Confirm sign out" Button
+    t =    19.49s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.49s     Find the "Confirm sign out" Button
+    t =    19.54s     Check for interrupting elements affecting "Confirm sign out" Button
+    t =    19.58s     Synthesize event
+    t =    19.86s     Wait for com.enfoirer.jobgenie to idle
+    t =    20.22s Waiting 15.0s for "login.email" TextField to exist
+    t =    21.30s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =    21.30s         Checking existence of `"login.email" TextField`
+    t =    21.34s Terminate com.enfoirer.jobgenie:69298
+    t =    22.35s Open com.enfoirer.jobgenie
+    t =    22.35s     Launch com.enfoirer.jobgenie
+    t =    22.57s         Setting up automation session
+    t =    23.18s         Wait for com.enfoirer.jobgenie to idle
+    t =    24.48s Waiting 15.0s for "login.email" TextField to exist
+    t =    25.55s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =    25.55s         Checking existence of `"login.email" TextField`
+    t =    25.63s Tear Down
+Test Case '-[JobGenieUITests.PinUITests testWebUnpinAndNativeRepin]' passed (25.875 seconds).
+Test Suite 'PinUITests' passed at 2026-12-19 12:43:41.834.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.875 (25.876) seconds
+Test Suite 'JobGenieUITests.xctest' passed at 2026-12-19 12:43:41.834.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.875 (25.876) seconds
+Test Suite 'Selected tests' passed at 2026-12-19 12:43:41.835.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.875 (25.876) seconds
+2026-12-19 12:43:42.155 xcodebuild[69006:13691183] [MT] IDETestOperationsObserverDebug: 40.113 elapsed -- Testing started completed.
+2026-12-19 12:43:42.155 xcodebuild[69006:13691183] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 12:43:42.155 xcodebuild[69006:13691183] [MT] IDETestOperationsObserverDebug: 40.113 sec, +40.113 sec -- end
+
+Test session results, code coverage, and logs:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-Q2tOYe/pins-web-to-native.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

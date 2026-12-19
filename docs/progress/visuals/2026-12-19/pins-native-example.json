@@ -1,0 +1,10 @@
+{
+  "environment": "isolated iPhone simulator, Chrome, NextAuth and MongoDB",
+  "nativePinAndRelaunch": true,
+  "nativePinVisibleOnWeb": true,
+  "webUnpinVisibleOnNative": true,
+  "nativeRepin": true,
+  "signOutAndRelaunchClearSession": true,
+  "foreignRequestStatus": 404,
+  "historyUnchanged": true
+}

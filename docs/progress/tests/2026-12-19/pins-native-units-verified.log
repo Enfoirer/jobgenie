@@ -1,0 +1,423 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun [TEMP]/jobgenie-pin-ios/Build/Products/JobGenie_iphonesimulator26.0-arm64-x86_64.xctestrun -destination "platform=iOS Simulator,id=AEC0FF19-7304-413C-94F4-29008615E211" -parallel-testing-enabled NO "-only-testing:JobGenieTests"
+
+2026-12-19 12:44:05.062 xcodebuild[69507:13696389] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:44:05.066 xcodebuild[69507:13696389] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:44:06.332 xcodebuild[69507:13696389] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:44:07.226 xcodebuild[69507:13696389] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:44:07.381 xcodebuild[69507:13696389] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Test Suite 'All tests' started at 2026-12-19 12:44:19.184.
+Test Suite 'JobGenieTests.xctest' started at 2026-12-19 12:44:19.184.
+Test Suite 'AccountDeletionTests' started at 2026-12-19 12:44:19.185.
+Test Case '-[JobGenieTests.AccountDeletionTests testDeletionSendsOnlyConfirmationAndPasswordAndClearsSessionDataAndPreviewFiles]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testDeletionSendsOnlyConfirmationAndPasswordAndClearsSessionDataAndPreviewFiles]' passed (0.018 seconds).
+Test Case '-[JobGenieTests.AccountDeletionTests testForgettingPreferencesRemovesOnlyTheSpecifiedAccount]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testForgettingPreferencesRemovesOnlyTheSpecifiedAccount]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.AccountDeletionTests testInvalidAndDemoRequestsNeverReachAccountAPI]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testInvalidAndDemoRequestsNeverReachAccountAPI]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.AccountDeletionTests testLateDeletionResponseDoesNotSignOutReplacementAccount]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testLateDeletionResponseDoesNotSignOutReplacementAccount]' passed (0.033 seconds).
+Test Case '-[JobGenieTests.AccountDeletionTests testLateReadCannotRestoreDataAfterDeletion]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testLateReadCannotRestoreDataAfterDeletion]' passed (0.046 seconds).
+Test Case '-[JobGenieTests.AccountDeletionTests testValidationRequiresExactPhraseAndBcryptByteLimit]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testValidationRequiresExactPhraseAndBcryptByteLimit]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.AccountDeletionTests testWrongPasswordAndUnavailableServiceKeepAccountAndNeverRetryAutomatically]' started.
+Test Case '-[JobGenieTests.AccountDeletionTests testWrongPasswordAndUnavailableServiceKeepAccountAndNeverRetryAutomatically]' passed (0.001 seconds).
+Test Suite 'AccountDeletionTests' passed at 2026-12-19 12:44:19.291.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.105 (0.106) seconds
+Test Suite 'BulkTests' started at 2026-12-19 12:44:19.291.
+Test Case '-[JobGenieTests.BulkTests testArchiveRestorePreservesHistoryStatusAndReadReminder]' started.
+Test Case '-[JobGenieTests.BulkTests testArchiveRestorePreservesHistoryStatusAndReadReminder]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.BulkTests testBulkLimitsAndInvalidActionsDoNotMutate]' started.
+Test Case '-[JobGenieTests.BulkTests testBulkLimitsAndInvalidActionsDoNotMutate]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.BulkTests testBulkReviewLeavesUnresolvedEmailAndIgnoreDoesNotAddHistory]' started.
+Test Case '-[JobGenieTests.BulkTests testBulkReviewLeavesUnresolvedEmailAndIgnoreDoesNotAddHistory]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.BulkTests testLegacyJobAndArchivedJobDecode]' started.
+Test Case '-[JobGenieTests.BulkTests testLegacyJobAndArchivedJobDecode]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.BulkTests testLiveBulkContractDecodesPartialResultsAndLoadsArchivedJobs]' started.
+Test Case '-[JobGenieTests.BulkTests testLiveBulkContractDecodesPartialResultsAndLoadsArchivedJobs]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.BulkTests testPartialStatusResultAndRetryDoNotDuplicateHistory]' started.
+Test Case '-[JobGenieTests.BulkTests testPartialStatusResultAndRetryDoNotDuplicateHistory]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.BulkTests testResponseValidationRejectsMissingDuplicateAndForeignRecords]' started.
+Test Case '-[JobGenieTests.BulkTests testResponseValidationRejectsMissingDuplicateAndForeignRecords]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.BulkTests testUnauthorizedBulkClearsAccountData]' started.
+Test Case '-[JobGenieTests.BulkTests testUnauthorizedBulkClearsAccountData]' passed (0.001 seconds).
+Test Suite 'BulkTests' passed at 2026-12-19 12:44:19.309.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.016 (0.018) seconds
+Test Suite 'CoreTests' started at 2026-12-19 12:44:19.309.
+Test Case '-[JobGenieTests.CoreTests testBackendJobContractAndDates]' started.
+Test Case '-[JobGenieTests.CoreTests testBackendJobContractAndDates]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testCookieScopeExpiryAndChunkNames]' started.
+Test Case '-[JobGenieTests.CoreTests testCookieScopeExpiryAndChunkNames]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testDemoEditsStayLocalAndClearOnExit]' started.
+Test Case '-[JobGenieTests.CoreTests testDemoEditsStayLocalAndClearOnExit]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.CoreTests testDraftValidationAndNoProtectedFields]' started.
+Test Case '-[JobGenieTests.CoreTests testDraftValidationAndNoProtectedFields]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testExpiredSavedSessionClearsVaultWithoutNetwork]' started.
+Test Case '-[JobGenieTests.CoreTests testExpiredSavedSessionClearsVaultWithoutNetwork]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testFormEscapesPasswordsAndUnicode]' started.
+Test Case '-[JobGenieTests.CoreTests testFormEscapesPasswordsAndUnicode]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.CoreTests testRejectsHTMLAndUnsafeRoutes]' started.
+Test Case '-[JobGenieTests.CoreTests testRejectsHTMLAndUnsafeRoutes]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testRevokedSessionClearsPrivateData]' started.
+Test Case '-[JobGenieTests.CoreTests testRevokedSessionClearsPrivateData]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testScheduleBoundariesAndMissingTime]' started.
+Test Case '-[JobGenieTests.CoreTests testScheduleBoundariesAndMissingTime]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.CoreTests testSignOutClearsVaultEvenWithoutNetwork]' started.
+Test Case '-[JobGenieTests.CoreTests testSignOutClearsVaultEvenWithoutNetwork]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testSuccessfulReadUsesOriginAndSafeCookieStorage]' started.
+Test Case '-[JobGenieTests.CoreTests testSuccessfulReadUsesOriginAndSafeCookieStorage]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.CoreTests testUnauthorizedAndRateLimit]' started.
+Test Case '-[JobGenieTests.CoreTests testUnauthorizedAndRateLimit]' passed (0.001 seconds).
+Test Suite 'CoreTests' passed at 2026-12-19 12:44:19.324.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.013 (0.015) seconds
+Test Suite 'DataExportTests' started at 2026-12-19 12:44:19.324.
+Test Case '-[JobGenieTests.DataExportTests testAllKindsPreserveRawUTF8AndEncodeOnlyAllowedQueryOptions]' started.
+Test Case '-[JobGenieTests.DataExportTests testAllKindsPreserveRawUTF8AndEncodeOnlyAllowedQueryOptions]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.DataExportTests testCSVValidationRejectsJSONHTMLWrongDatasetInvalidUTF8AndMissingBOM]' started.
+Test Case '-[JobGenieTests.DataExportTests testCSVValidationRejectsJSONHTMLWrongDatasetInvalidUTF8AndMissingBOM]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.DataExportTests testDemoAndInvalidScopeNeverCallAccountExport]' started.
+Test Case '-[JobGenieTests.DataExportTests testDemoAndInvalidScopeNeverCallAccountExport]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.DataExportTests testFilenamesAndLanguageResourcesAreStableAndPrivate]' started.
+Test Case '-[JobGenieTests.DataExportTests testFilenamesAndLanguageResourcesAreStableAndPrivate]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.DataExportTests testLateExportCannotReturnDataAfterAccountSwitch]' started.
+Test Case '-[JobGenieTests.DataExportTests testLateExportCannotReturnDataAfterAccountSwitch]' passed (0.033 seconds).
+Test Case '-[JobGenieTests.DataExportTests testUnauthorizedExportClearsSessionAndOversizeKeepsAccountAvailable]' started.
+Test Case '-[JobGenieTests.DataExportTests testUnauthorizedExportClearsSessionAndOversizeKeepsAccountAvailable]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.DataExportTests testWrongResponseTypeDoesNotBecomeAnExportFile]' started.
+Test Case '-[JobGenieTests.DataExportTests testWrongResponseTypeDoesNotBecomeAnExportFile]' passed (0.001 seconds).
+Test Suite 'DataExportTests' passed at 2026-12-19 12:44:19.369.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.044 (0.045) seconds
+Test Suite 'FeedbackTests' started at 2026-12-19 12:44:19.369.
+Test Case '-[JobGenieTests.FeedbackTests testAccountScopedOfflineNeverSurvivesRestartAndNeverBlocksManualEntry]' started.
+2026-12-19 12:44:19.370780-0800 JobGenie[69806:13699206] [Default] Task <AC623467-AB1E-4315-A333-7D3EBBF5DE5B>.<1> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <AC623467-AB1E-4315-A333-7D3EBBF5DE5B>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <AC623467-AB1E-4315-A333-7D3EBBF5DE5B>.<1>}
+2026-12-19 12:44:19.373968-0800 JobGenie[69806:13699206] [Default] Task <AEA303DF-AD2E-4F19-BD41-41629DA0C067>.<2> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <AEA303DF-AD2E-4F19-BD41-41629DA0C067>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <AEA303DF-AD2E-4F19-BD41-41629DA0C067>.<2>}
+2026-12-19 12:44:19.374867-0800 JobGenie[69806:13699206] [Default] Task <D7A73C09-9FA1-4283-A9DA-2C31C72572F8>.<1> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <D7A73C09-9FA1-4283-A9DA-2C31C72572F8>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <D7A73C09-9FA1-4283-A9DA-2C31C72572F8>.<1>}
+2026-12-19 12:44:19.375056-0800 JobGenie[69806:13699206] [Default] Task <5DD42063-6C76-4AAF-83F6-50E538C708AE>.<2> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <5DD42063-6C76-4AAF-83F6-50E538C708AE>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <5DD42063-6C76-4AAF-83F6-50E538C708AE>.<2>}
+Test Case '-[JobGenieTests.FeedbackTests testAccountScopedOfflineNeverSurvivesRestartAndNeverBlocksManualEntry]' passed (0.007 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testChangedSurfaceDefersOfferAndAcknowledgesOnlyAfterPresentation]' started.
+Test Case '-[JobGenieTests.FeedbackTests testChangedSurfaceDefersOfferAndAcknowledgesOnlyAfterPresentation]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testDemoNeverMakesFeedbackNetworkCallsOrPersistsChoices]' started.
+Test Case '-[JobGenieTests.FeedbackTests testDemoNeverMakesFeedbackNetworkCallsOrPersistsChoices]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testFailedSubmissionKeepsFormOpenAndRetrySendsNoUserOrSourceOverride]' started.
+Test Case '-[JobGenieTests.FeedbackTests testFailedSubmissionKeepsFormOpenAndRetrySendsNoUserOrSourceOverride]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testFeedbackEnglishAndChineseResources]' started.
+Test Case '-[JobGenieTests.FeedbackTests testFeedbackEnglishAndChineseResources]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testIdleForegroundAndBlockedSurfaceBoundaries]' started.
+Test Case '-[JobGenieTests.FeedbackTests testIdleForegroundAndBlockedSurfaceBoundaries]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testLateAccountResponseCannotPopulateNextAccount]' started.
+Test Case '-[JobGenieTests.FeedbackTests testLateAccountResponseCannotPopulateNextAccount]' passed (0.205 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testLateReadCannotEraseConfirmedSubmission]' started.
+Test Case '-[JobGenieTests.FeedbackTests testLateReadCannotEraseConfirmedSubmission]' passed (0.326 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testLaterPersistsAndOfflinePreferenceSyncIsRetriedWithoutRatings]' started.
+2026-12-19 12:44:19.925416-0800 JobGenie[69806:13699205] [Default] Task <8E42E7F4-1B70-455D-8E4D-C665BB356A1A>.<1> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <8E42E7F4-1B70-455D-8E4D-C665BB356A1A>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <8E42E7F4-1B70-455D-8E4D-C665BB356A1A>.<1>}
+2026-12-19 12:44:19.927842-0800 JobGenie[69806:13699206] [Default] Task <F5B25F98-0616-4CA6-8911-A14998C1792B>.<2> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <F5B25F98-0616-4CA6-8911-A14998C1792B>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <F5B25F98-0616-4CA6-8911-A14998C1792B>.<2>}
+Test Case '-[JobGenieTests.FeedbackTests testLaterPersistsAndOfflinePreferenceSyncIsRetriedWithoutRatings]' passed (0.011 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testNoDefaultStarsAndUTF16CommentValidation]' started.
+Test Case '-[JobGenieTests.FeedbackTests testNoDefaultStarsAndUTF16CommentValidation]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testRealFeedbackAPI]' started.
+[HOME]/Documents/study and work/find_job/jobgenie/ios/JobGenieTests/FeedbackTests.swift:156: -[JobGenieTests.FeedbackTests testRealFeedbackAPI] : Test skipped - Run isolated feedback acceptance
+Test Case '-[JobGenieTests.FeedbackTests testRealFeedbackAPI]' skipped (0.005 seconds).
+Test Case '-[JobGenieTests.FeedbackTests testUnauthorizedClearsPresentationAndTriggersSessionCleanup]' started.
+Test Case '-[JobGenieTests.FeedbackTests testUnauthorizedClearsPresentationAndTriggersSessionCleanup]' passed (0.002 seconds).
+Test Suite 'FeedbackTests' passed at 2026-12-19 12:44:19.942.
+	 Executed 12 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.569 (0.573) seconds
+Test Suite 'FollowUpTests' started at 2026-12-19 12:44:19.942.
+Test Case '-[JobGenieTests.FollowUpTests testCompletionAndDeadlineFiltersAreIndependent]' started.
+Test Case '-[JobGenieTests.FollowUpTests testCompletionAndDeadlineFiltersAreIndependent]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testConfirmedDeletionRemainsRemovedWhenRefreshFails]' started.
+Test Case '-[JobGenieTests.FollowUpTests testConfirmedDeletionRemainsRemovedWhenRefreshFails]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testConflictKeepsConfirmedTaskAndDoesNotInventCompletion]' started.
+Test Case '-[JobGenieTests.FollowUpTests testConflictKeepsConfirmedTaskAndDoesNotInventCompletion]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testDemoTaskLifecycleNeverChangesApplicationStatusAndLogoutClearsTasks]' started.
+Test Case '-[JobGenieTests.FollowUpTests testDemoTaskLifecycleNeverChangesApplicationStatusAndLogoutClearsTasks]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testDraftBoundsAndExplicitNullDeadline]' started.
+Test Case '-[JobGenieTests.FollowUpTests testDraftBoundsAndExplicitNullDeadline]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testFailedReadIsNotSuccessfulEmptyAndUnauthorizedClearsPrivateTasks]' started.
+Test Case '-[JobGenieTests.FollowUpTests testFailedReadIsNotSuccessfulEmptyAndUnauthorizedClearsPrivateTasks]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testLateTaskReadCannotRestorePreviousAccount]' started.
+Test Case '-[JobGenieTests.FollowUpTests testLateTaskReadCannotRestorePreviousAccount]' passed (0.034 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testTaskLabelsHaveBothLanguages]' started.
+Test Case '-[JobGenieTests.FollowUpTests testTaskLabelsHaveBothLanguages]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.FollowUpTests testTaskReminderContractUsesTaskIdentityWithoutHistory]' started.
+Test Case '-[JobGenieTests.FollowUpTests testTaskReminderContractUsesTaskIdentityWithoutHistory]' passed (0.004 seconds).
+Test Suite 'FollowUpTests' passed at 2026-12-19 12:44:19.994.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.050 (0.052) seconds
+Test Suite 'HistoryTests' started at 2026-12-19 12:44:19.994.
+Test Case '-[JobGenieTests.HistoryTests testDemoReordersHistoryAndFallsBackAfterDeletion]' started.
+Test Case '-[JobGenieTests.HistoryTests testDemoReordersHistoryAndFallsBackAfterDeletion]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.HistoryTests testDraftOnlySendsEditableFieldsAndPreservesMilliseconds]' started.
+Test Case '-[JobGenieTests.HistoryTests testDraftOnlySendsEditableFieldsAndPreservesMilliseconds]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.HistoryTests testFailureDoesNotOptimisticallyChangeDataAnd401ClearsHistory]' started.
+Test Case '-[JobGenieTests.HistoryTests testFailureDoesNotOptimisticallyChangeDataAnd401ClearsHistory]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.HistoryTests testHistoryContractPreservesProvenanceAndEligibility]' started.
+Test Case '-[JobGenieTests.HistoryTests testHistoryContractPreservesProvenanceAndEligibility]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.HistoryTests testHistoryMessagesHaveEnglishTranslations]' started.
+Test Case '-[JobGenieTests.HistoryTests testHistoryMessagesHaveEnglishTranslations]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.HistoryTests testHistoryOnlyEditsAndDemoReset]' started.
+Test Case '-[JobGenieTests.HistoryTests testHistoryOnlyEditsAndDemoReset]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.HistoryTests testMissingRecordRefreshAndErrorMapping]' started.
+Test Case '-[JobGenieTests.HistoryTests testMissingRecordRefreshAndErrorMapping]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.HistoryTests testNativeRequestsUseCorrectMethodsAndServerStatus]' started.
+Test Case '-[JobGenieTests.HistoryTests testNativeRequestsUseCorrectMethodsAndServerStatus]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.HistoryTests testOlderListResponseCannotOverwriteConfirmedMutation]' started.
+Test Case '-[JobGenieTests.HistoryTests testOlderListResponseCannotOverwriteConfirmedMutation]' passed (0.305 seconds).
+Test Case '-[JobGenieTests.HistoryTests testOutOfOrderDetailLoadsAndSessionExitDoNotRestoreOldData]' started.
+Test Case '-[JobGenieTests.HistoryTests testOutOfOrderDetailLoadsAndSessionExitDoNotRestoreOldData]' passed (0.314 seconds).
+Test Suite 'HistoryTests' passed at 2026-12-19 12:44:20.635.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.638 (0.640) seconds
+Test Suite 'JobDocumentTests' started at 2026-12-19 12:44:20.635.
+Test Case '-[JobGenieTests.JobDocumentTests testDocumentDecodesSnapshotMetadata]' started.
+Test Case '-[JobGenieTests.JobDocumentTests testDocumentDecodesSnapshotMetadata]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.JobDocumentTests testInvalidIDsNeverReachNetwork]' started.
+Test Case '-[JobGenieTests.JobDocumentTests testInvalidIDsNeverReachNetwork]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.JobDocumentTests testRealApplicationDocuments]' started.
+[HOME]/Documents/study and work/find_job/jobgenie/ios/JobGenieTests/JobDocumentTests.swift:19: -[JobGenieTests.JobDocumentTests testRealApplicationDocuments] : Test skipped - Run isolated documents acceptance
+Test Case '-[JobGenieTests.JobDocumentTests testRealApplicationDocuments]' skipped (0.002 seconds).
+Test Suite 'JobDocumentTests' passed at 2026-12-19 12:44:20.645.
+	 Executed 3 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.008 (0.010) seconds
+Test Suite 'LocalizationTests' started at 2026-12-19 12:44:20.645.
+Test Case '-[JobGenieTests.LocalizationTests testDynamicMessagesTranslateAtRenderTime]' started.
+Test Case '-[JobGenieTests.LocalizationTests testDynamicMessagesTranslateAtRenderTime]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.LocalizationTests testLocalizedStatusResources]' started.
+Test Case '-[JobGenieTests.LocalizationTests testLocalizedStatusResources]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.LocalizationTests testPreferencePersistsAndInvalidValueUsesSystem]' started.
+Test Case '-[JobGenieTests.LocalizationTests testPreferencePersistsAndInvalidValueUsesSystem]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.LocalizationTests testSystemLanguageResolutionAndFallback]' started.
+Test Case '-[JobGenieTests.LocalizationTests testSystemLanguageResolutionAndFallback]' passed (0.000 seconds).
+Test Suite 'LocalizationTests' passed at 2026-12-19 12:44:20.654.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'MailTests' started at 2026-12-19 12:44:20.655.
+Test Case '-[JobGenieTests.MailTests testAuthorizationCancellationInvalidatesAttemptWithoutFinishing]' started.
+Test Case '-[JobGenieTests.MailTests testAuthorizationCancellationInvalidatesAttemptWithoutFinishing]' passed (0.024 seconds).
+Test Case '-[JobGenieTests.MailTests testAuthorizationCoordinatorFinishesAndRefreshesOnlyAfterValidatedCallback]' started.
+Test Case '-[JobGenieTests.MailTests testAuthorizationCoordinatorFinishesAndRefreshesOnlyAfterValidatedCallback]' passed (0.023 seconds).
+Test Case '-[JobGenieTests.MailTests testAuthorizationRejectsWrongProviderAndNonHTTPSURL]' started.
+Test Case '-[JobGenieTests.MailTests testAuthorizationRejectsWrongProviderAndNonHTTPSURL]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.MailTests testCancellationAfterFinishSubmissionDoesNotClaimBindingWasCancelled]' started.
+2026-12-19 12:44:20.706119-0800 JobGenie[69806:13699206] [Default] Task <C05655CC-AC86-46E1-9526-4D307EFFAF15>.<2> finished with error [1] Error Domain=Swift.CancellationError Code=1 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <C05655CC-AC86-46E1-9526-4D307EFFAF15>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <C05655CC-AC86-46E1-9526-4D307EFFAF15>.<2>}
+Test Case '-[JobGenieTests.MailTests testCancellationAfterFinishSubmissionDoesNotClaimBindingWasCancelled]' passed (0.023 seconds).
+Test Case '-[JobGenieTests.MailTests testDemoRetryConfirmAndIgnoreAreIsolatedAndDoNotDuplicate]' started.
+Test Case '-[JobGenieTests.MailTests testDemoRetryConfirmAndIgnoreAreIsolatedAndDoNotDuplicate]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.MailTests testFailedReviewKeepsPendingAndUnauthorizedClearsPrivateData]' started.
+Test Case '-[JobGenieTests.MailTests testFailedReviewKeepsPendingAndUnauthorizedClearsPrivateData]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.MailTests testLegacyAndUnknownBacklogDecodeWithoutInventingZero]' started.
+Test Case '-[JobGenieTests.MailTests testLegacyAndUnknownBacklogDecodeWithoutInventingZero]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.MailTests testMailEnglishTranslations]' started.
+Test Case '-[JobGenieTests.MailTests testMailEnglishTranslations]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.MailTests testPKCEKnownVectorRandomnessAndStrictCallback]' started.
+Test Case '-[JobGenieTests.MailTests testPKCEKnownVectorRandomnessAndStrictCallback]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.MailTests testReviewRequiresExplicitTargetAndWhitelistsFields]' started.
+Test Case '-[JobGenieTests.MailTests testReviewRequiresExplicitTargetAndWhitelistsFields]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.MailTests testSigningOutDuringAuthorizationNeverFinishesForAnotherSession]' started.
+Test Case '-[JobGenieTests.MailTests testSigningOutDuringAuthorizationNeverFinishesForAnotherSession]' passed (0.022 seconds).
+Test Case '-[JobGenieTests.MailTests testSyncConfirmedCountsSurviveFailedRefreshAndUsesPOST]' started.
+Test Case '-[JobGenieTests.MailTests testSyncConfirmedCountsSurviveFailedRefreshAndUsesPOST]' passed (0.004 seconds).
+Test Suite 'MailTests' passed at 2026-12-19 12:44:20.766.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.108 (0.111) seconds
+Test Suite 'MonitoringTests' started at 2026-12-19 12:44:20.766.
+Test Case '-[JobGenieTests.MonitoringTests testNetworkReportHasOnlySafeMetadataAndRepeatedFailureReusesReference]' started.
+2026-12-19 12:44:20.767211-0800 JobGenie[69806:13699205] [Default] Task <E849C958-3EE0-432D-8981-D15D3EB537D7>.<2> finished with error [-1001] Error Domain=NSURLErrorDomain Code=-1001 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <E849C958-3EE0-432D-8981-D15D3EB537D7>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <E849C958-3EE0-432D-8981-D15D3EB537D7>.<2>}
+2026-12-19 12:44:20.769841-0800 JobGenie[69806:13699203] [Default] Task <4F435B6C-3A84-46D4-B68C-8182C2DCE385>.<4> finished with error [-1001] Error Domain=NSURLErrorDomain Code=-1001 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <4F435B6C-3A84-46D4-B68C-8182C2DCE385>.<4>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <4F435B6C-3A84-46D4-B68C-8182C2DCE385>.<4>}
+2026-12-19 12:44:20.770151-0800 JobGenie[69806:13699211] [Default] Task <0073C320-D37E-4EEB-A5D1-BA6A1713A2C4>.<1> finished with error [-1001] Error Domain=NSURLErrorDomain Code=-1001 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <0073C320-D37E-4EEB-A5D1-BA6A1713A2C4>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <0073C320-D37E-4EEB-A5D1-BA6A1713A2C4>.<1>}
+Test Case '-[JobGenieTests.MonitoringTests testNetworkReportHasOnlySafeMetadataAndRepeatedFailureReusesReference]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.MonitoringTests testServerReferenceIsShownWithoutResponseBody]' started.
+Test Case '-[JobGenieTests.MonitoringTests testServerReferenceIsShownWithoutResponseBody]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.MonitoringTests testUntrustedReferenceIsRejectedAndLocalizationIsBilingual]' started.
+Test Case '-[JobGenieTests.MonitoringTests testUntrustedReferenceIsRejectedAndLocalizationIsBilingual]' passed (0.001 seconds).
+Test Suite 'MonitoringTests' passed at 2026-12-19 12:44:20.774.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.008 (0.008) seconds
+Test Suite 'OnboardingTests' started at 2026-12-19 12:44:20.774.
+Test Case '-[JobGenieTests.OnboardingTests testAutomaticGuideRequiresEligibilityAndSafeSurface]' started.
+Test Case '-[JobGenieTests.OnboardingTests testAutomaticGuideRequiresEligibilityAndSafeSurface]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testDemoUsesNoNetworkOrPersistentChoicesAndCreationIsConsumedOnce]' started.
+Test Case '-[JobGenieTests.OnboardingTests testDemoUsesNoNetworkOrPersistentChoicesAndCreationIsConsumedOnce]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testEmptyDataRequiresSuccessfulReadsAndResetsOnLogout]' started.
+Test Case '-[JobGenieTests.OnboardingTests testEmptyDataRequiresSuccessfulReadsAndResetsOnLogout]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testEnglishAndChineseGuideResources]' started.
+Test Case '-[JobGenieTests.OnboardingTests testEnglishAndChineseGuideResources]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testLateEligibilityCannotEraseLocalDismissalOrNextAccount]' started.
+Test Case '-[JobGenieTests.OnboardingTests testLateEligibilityCannotEraseLocalDismissalOrNextAccount]' passed (0.162 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testOfflineChoiceRetriesAfterRestartWithoutCrossingAccountOrService]' started.
+2026-12-19 12:44:20.952586-0800 JobGenie[69806:13699204] [Default] Task <688DBFE4-C30A-4FDF-ABD2-80EF0707E7BD>.<1> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <688DBFE4-C30A-4FDF-ABD2-80EF0707E7BD>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <688DBFE4-C30A-4FDF-ABD2-80EF0707E7BD>.<1>}
+2026-12-19 12:44:20.952681-0800 JobGenie[69806:13699204] [Default] Task <CA281A1A-AC4B-4B7F-9FE3-4AE2E73608C3>.<2> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <CA281A1A-AC4B-4B7F-9FE3-4AE2E73608C3>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <CA281A1A-AC4B-4B7F-9FE3-4AE2E73608C3>.<2>}
+Test Case '-[JobGenieTests.OnboardingTests testOfflineChoiceRetriesAfterRestartWithoutCrossingAccountOrService]' passed (0.008 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testRealIOSOnboardingAPI]' started.
+[HOME]/Documents/study and work/find_job/jobgenie/ios/JobGenieTests/OnboardingTests.swift:123: -[JobGenieTests.OnboardingTests testRealIOSOnboardingAPI] : Test skipped - Run isolated onboarding acceptance
+Test Case '-[JobGenieTests.OnboardingTests testRealIOSOnboardingAPI]' skipped (0.001 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testStatusRefreshKeepsManualGuideOpenAndRejectsInvalidOutput]' started.
+Test Case '-[JobGenieTests.OnboardingTests testStatusRefreshKeepsManualGuideOpenAndRejectsInvalidOutput]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testTerminalChoiceSurvivesRestartAndManualReplayDoesNotRewriteIt]' started.
+Test Case '-[JobGenieTests.OnboardingTests testTerminalChoiceSurvivesRestartAndManualReplayDoesNotRewriteIt]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.OnboardingTests testUnauthorizedClearsGuideAndCallsAccountCleanup]' started.
+Test Case '-[JobGenieTests.OnboardingTests testUnauthorizedClearsGuideAndCallsAccountCleanup]' passed (0.001 seconds).
+Test Suite 'OnboardingTests' passed at 2026-12-19 12:44:20.966.
+	 Executed 10 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.190 (0.192) seconds
+Test Suite 'PinTests' started at 2026-12-19 12:44:20.966.
+Test Case '-[JobGenieTests.PinTests testDemoPinEditUnpinAndResetPreserveHistory]' started.
+Test Case '-[JobGenieTests.PinTests testDemoPinEditUnpinAndResetPreserveHistory]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.PinTests testLatePinReplyCannotRestorePreviousAccount]' started.
+Test Case '-[JobGenieTests.PinTests testLatePinReplyCannotRestorePreviousAccount]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.PinTests testLegacyDecodeAndStableCreatedOrder]' started.
+Test Case '-[JobGenieTests.PinTests testLegacyDecodeAndStableCreatedOrder]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PinTests testNativeSendsOnlyExplicitBooleanAndUsesConfirmedResponse]' started.
+Test Case '-[JobGenieTests.PinTests testNativeSendsOnlyExplicitBooleanAndUsesConfirmedResponse]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.PinTests testPinLabelsAreLocalized]' started.
+Test Case '-[JobGenieTests.PinTests testPinLabelsAreLocalized]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PinTests testResponseMismatchAndUnauthorizedCannotChangePins]' started.
+Test Case '-[JobGenieTests.PinTests testResponseMismatchAndUnauthorizedCannotChangePins]' passed (0.002 seconds).
+Test Suite 'PinTests' passed at 2026-12-19 12:44:20.979.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.012 (0.013) seconds
+Test Suite 'PushTests' started at 2026-12-19 12:44:20.979.
+Test Case '-[JobGenieTests.PushTests testAccountSwitchDoesNotReuseOptInOrOpenOldNotification]' started.
+Test Case '-[JobGenieTests.PushTests testAccountSwitchDoesNotReuseOptInOrOpenOldNotification]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.PushTests testAuthorizationIsOnlyRequestedAfterExplicitEnable]' started.
+Test Case '-[JobGenieTests.PushTests testAuthorizationIsOnlyRequestedAfterExplicitEnable]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testCleaningUsesOnlyLiveUnreadRemindersAndLogoutClearsAll]' started.
+Test Case '-[JobGenieTests.PushTests testCleaningUsesOnlyLiveUnreadRemindersAndLogoutClearsAll]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testColdLaunchTapWaitsForRestoredAccount]' started.
+Test Case '-[JobGenieTests.PushTests testColdLaunchTapWaitsForRestoredAccount]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.PushTests testDemoAndUnconfiguredServerCannotRequestPermissionOrRegister]' started.
+Test Case '-[JobGenieTests.PushTests testDemoAndUnconfiguredServerCannotRequestPermissionOrRegister]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testDeniedPermissionDoesNotCreateADeviceBinding]' started.
+Test Case '-[JobGenieTests.PushTests testDeniedPermissionDoesNotCreateADeviceBinding]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testExpiredSystemPermissionDisablesPreviouslyEnabledDevice]' started.
+Test Case '-[JobGenieTests.PushTests testExpiredSystemPermissionDisablesPreviouslyEnabledDevice]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testKeychainFailureNeverReportsEnabled]' started.
+Test Case '-[JobGenieTests.PushTests testKeychainFailureNeverReportsEnabled]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testLateRegistrationCannotRestoreLoggedOutBinding]' started.
+Test Case '-[JobGenieTests.PushTests testLateRegistrationCannotRestoreLoggedOutBinding]' passed (0.213 seconds).
+Test Case '-[JobGenieTests.PushTests testOfflineLogoutClearsImmediatelyAndRetriesRevocationAfterRelaunch]' started.
+2026-12-19 12:44:21.209187-0800 JobGenie[69806:13699211] [Default] Task <5C6DFB52-D23E-449A-8326-C301E60BCF40>.<1> finished with error [-1009] Error Domain=NSURLErrorDomain Code=-1009 "(null)" UserInfo={_NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <5C6DFB52-D23E-449A-8326-C301E60BCF40>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <5C6DFB52-D23E-449A-8326-C301E60BCF40>.<1>}
+Test Case '-[JobGenieTests.PushTests testOfflineLogoutClearsImmediatelyAndRetriesRevocationAfterRelaunch]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.PushTests testRejectsMalformedPushMetadata]' started.
+Test Case '-[JobGenieTests.PushTests testRejectsMalformedPushMetadata]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.PushTests testRelaunchRestoresOptInForSameAccountWithoutNewPermissionPrompt]' started.
+Test Case '-[JobGenieTests.PushTests testRelaunchRestoresOptInForSameAccountWithoutNewPermissionPrompt]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testResolveRequiresMatchingBindingAndServerValidation]' started.
+Test Case '-[JobGenieTests.PushTests testResolveRequiresMatchingBindingAndServerValidation]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testTokenAndLanguageChangesAdvanceSequenceButDuplicateCallbackDoesNot]' started.
+Test Case '-[JobGenieTests.PushTests testTokenAndLanguageChangesAdvanceSequenceButDuplicateCallbackDoesNot]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.PushTests testUnauthorizedPushRequestsNotifySessionOwner]' started.
+Test Case '-[JobGenieTests.PushTests testUnauthorizedPushRequestsNotifySessionOwner]' passed (0.001 seconds).
+Test Suite 'PushTests' passed at 2026-12-19 12:44:21.217.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 0.235 (0.237) seconds
+Test Suite 'ReminderTests' started at 2026-12-19 12:44:21.217.
+Test Case '-[JobGenieTests.ReminderTests testConflictReloadsCanonicalRevisionAndUnauthorizedClearsSession]' started.
+Test Case '-[JobGenieTests.ReminderTests testConflictReloadsCanonicalRevisionAndUnauthorizedClearsSession]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.ReminderTests testContractAndActionWhitelist]' started.
+Test Case '-[JobGenieTests.ReminderTests testContractAndActionWhitelist]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ReminderTests testDemoReadSettingsAndCancellationPersistWithinSession]' started.
+Test Case '-[JobGenieTests.ReminderTests testDemoReadSettingsAndCancellationPersistWithinSession]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ReminderTests testDemoSnoozeIsIdempotentAndCannotUndoRead]' started.
+Test Case '-[JobGenieTests.ReminderTests testDemoSnoozeIsIdempotentAndCannotUndoRead]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ReminderTests testEnglishReminderTranslations]' started.
+Test Case '-[JobGenieTests.ReminderTests testEnglishReminderTranslations]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ReminderTests testFailedWriteKeepsItemAndConfirmedWriteSurvivesFailedRefresh]' started.
+Test Case '-[JobGenieTests.ReminderTests testFailedWriteKeepsItemAndConfirmedWriteSurvivesFailedRefresh]' passed (0.004 seconds).
+Test Case '-[JobGenieTests.ReminderTests testLogoutDiscardsDelayedResponseBeforeAnotherAccount]' started.
+Test Case '-[JobGenieTests.ReminderTests testLogoutDiscardsDelayedResponseBeforeAnotherAccount]' passed (0.023 seconds).
+Test Case '-[JobGenieTests.ReminderTests testOlderReadCannotOverwriteNewerRefresh]' started.
+Test Case '-[JobGenieTests.ReminderTests testOlderReadCannotOverwriteNewerRefresh]' passed (0.162 seconds).
+Test Case '-[JobGenieTests.ReminderTests testRepeatedRefreshAndEquivalentTimeDoNotDuplicateOrReopen]' started.
+Test Case '-[JobGenieTests.ReminderTests testRepeatedRefreshAndEquivalentTimeDoNotDuplicateOrReopen]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ReminderTests testRescheduleABAInvalidatesOldRevisionAndClearDeleteRemoveReminder]' started.
+Test Case '-[JobGenieTests.ReminderTests testRescheduleABAInvalidatesOldRevisionAndClearDeleteRemoveReminder]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.ReminderTests testServerTimeControlsVisibilityInsteadOfDeviceCalendar]' started.
+Test Case '-[JobGenieTests.ReminderTests testServerTimeControlsVisibilityInsteadOfDeviceCalendar]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.ReminderTests testSettingsConfirmedResponseSurvivesFailedRefresh]' started.
+Test Case '-[JobGenieTests.ReminderTests testSettingsConfirmedResponseSurvivesFailedRefresh]' passed (0.002 seconds).
+Test Suite 'ReminderTests' passed at 2026-12-19 12:44:21.425.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.206 (0.208) seconds
+Test Suite 'ResourceTests' started at 2026-12-19 12:44:21.425.
+Test Case '-[JobGenieTests.ResourceTests testBoundedFileReadAndProtectedPreviewFilename]' started.
+Test Case '-[JobGenieTests.ResourceTests testBoundedFileReadAndProtectedPreviewFilename]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.ResourceTests testCalendarRangeUsesLocalDaysAcrossDSTAndLimits]' started.
+Test Case '-[JobGenieTests.ResourceTests testCalendarRangeUsesLocalDaysAcrossDSTAndLimits]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.ResourceTests testDemoCurrentDistributionAndCohortAreDifferentAndNoInferredInterview]' started.
+Test Case '-[JobGenieTests.ResourceTests testDemoCurrentDistributionAndCohortAreDifferentAndNoInferredInterview]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.ResourceTests testDownloadRejectsHTMLAndUnauthorizedClearsResources]' started.
+Test Case '-[JobGenieTests.ResourceTests testDownloadRejectsHTMLAndUnauthorizedClearsResources]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.ResourceTests testFailedUploadDoesNotAddRecordAndSizeTypeErrorsAreSpecific]' started.
+Test Case '-[JobGenieTests.ResourceTests testFailedUploadDoesNotAddRecordAndSizeTypeErrorsAreSpecific]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ResourceTests testLogoutDropsDelayedFileListAndClearsAccountState]' started.
+Test Case '-[JobGenieTests.ResourceTests testLogoutDropsDelayedFileListAndClearsAccountState]' passed (0.023 seconds).
+Test Case '-[JobGenieTests.ResourceTests testNativeUploadAndBinaryDownloadIgnoreServerURL]' started.
+Test Case '-[JobGenieTests.ResourceTests testNativeUploadAndBinaryDownloadIgnoreServerURL]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.ResourceTests testPreviewCacheAndDemoFilesClearedOnSignOut]' started.
+Test Case '-[JobGenieTests.ResourceTests testPreviewCacheAndDemoFilesClearedOnSignOut]' passed (0.003 seconds).
+Test Case '-[JobGenieTests.ResourceTests testQueryEncodingPreservesIanaTimeZoneAndJSONContract]' started.
+Test Case '-[JobGenieTests.ResourceTests testQueryEncodingPreservesIanaTimeZoneAndJSONContract]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.ResourceTests testRealResourcesAPI]' started.
+[HOME]/Documents/study and work/find_job/jobgenie/ios/JobGenieTests/ResourceTests.swift:120: -[JobGenieTests.ResourceTests testRealResourcesAPI] : Test skipped - Run isolated resources acceptance
+Test Case '-[JobGenieTests.ResourceTests testRealResourcesAPI]' skipped (0.001 seconds).
+Test Case '-[JobGenieTests.ResourceTests testUploadWhitelistSizeAndMultipartInjection]' started.
+Test Case '-[JobGenieTests.ResourceTests testUploadWhitelistSizeAndMultipartInjection]' passed (0.001 seconds).
+Test Suite 'ResourceTests' passed at 2026-12-19 12:44:21.472.
+	 Executed 11 tests, with 1 test skipped and 0 failures (0 unexpected) in 0.046 (0.048) seconds
+Test Suite 'ScheduleTests' started at 2026-12-19 12:44:21.473.
+Test Case '-[JobGenieTests.ScheduleTests testConfirmedPatchSurvivesRefreshFailureAndHydratesUncachedJob]' started.
+Test Case '-[JobGenieTests.ScheduleTests testConfirmedPatchSurvivesRefreshFailureAndHydratesUncachedJob]' passed (0.005 seconds).
+Test Case '-[JobGenieTests.ScheduleTests testDemoSetRescheduleClearAndDeleteKeepHistoryAndStatus]' started.
+Test Case '-[JobGenieTests.ScheduleTests testDemoSetRescheduleClearAndDeleteKeepHistoryAndStatus]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.ScheduleTests testEnglishScheduleEditorTranslations]' started.
+Test Case '-[JobGenieTests.ScheduleTests testEnglishScheduleEditorTranslations]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ScheduleTests testMissingDatesFollowInterviewAndAssessmentRules]' started.
+Test Case '-[JobGenieTests.ScheduleTests testMissingDatesFollowInterviewAndAssessmentRules]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.ScheduleTests testPartialPatchAndExplicitClearPreserveOtherFields]' started.
+Test Case '-[JobGenieTests.ScheduleTests testPartialPatchAndExplicitClearPreserveOtherFields]' passed (0.001 seconds).
+Test Suite 'ScheduleTests' passed at 2026-12-19 12:44:21.482.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.009 (0.010) seconds
+Test Suite 'ShareTests' started at 2026-12-19 12:44:21.482.
+Test Case '-[JobGenieTests.ShareTests testLimitAndMalformedFilesDoNotLoseDrafts]' started.
+Test Case '-[JobGenieTests.ShareTests testLimitAndMalformedFilesDoNotLoseDrafts]' passed (0.061 seconds).
+Test Case '-[JobGenieTests.ShareTests testOnlyWebLinksWithoutCredentialsAreAccepted]' started.
+Test Case '-[JobGenieTests.ShareTests testOnlyWebLinksWithoutCredentialsAreAccepted]' passed (0.000 seconds).
+Test Case '-[JobGenieTests.ShareTests testPersistenceDeduplicationRemovalAndNoCredentials]' started.
+Test Case '-[JobGenieTests.ShareTests testPersistenceDeduplicationRemovalAndNoCredentials]' passed (0.001 seconds).
+Test Case '-[JobGenieTests.ShareTests testSharedContainerIsAvailableToHostApp]' started.
+Test Case '-[JobGenieTests.ShareTests testSharedContainerIsAvailableToHostApp]' passed (0.002 seconds).
+Test Case '-[JobGenieTests.ShareTests testTextExtractionRequiresOneDistinctWebLink]' started.
+Test Case '-[JobGenieTests.ShareTests testTextExtractionRequiresOneDistinctWebLink]' passed (0.006 seconds).
+Test Suite 'ShareTests' passed at 2026-12-19 12:44:21.554.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.071 (0.072) seconds
+Test Suite 'JobGenieTests.xctest' passed at 2026-12-19 12:44:21.554.
+	 Executed 151 tests, with 4 tests skipped and 0 failures (0 unexpected) in 2.333 (2.369) seconds
+Test Suite 'All tests' passed at 2026-12-19 12:44:21.554.
+	 Executed 151 tests, with 4 tests skipped and 0 failures (0 unexpected) in 2.333 (2.370) seconds
+2026-12-19 12:44:21.849 xcodebuild[69507:13696389] [MT] IDETestOperationsObserverDebug: 15.483 elapsed -- Testing started completed.
+2026-12-19 12:44:21.849 xcodebuild[69507:13696389] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 12:44:21.849 xcodebuild[69507:13696389] [MT] IDETestOperationsObserverDebug: 15.483 sec, +15.483 sec -- end
+
+Test session results, code coverage, and logs:
+	[HOME]/Library/Developer/Xcode/DerivedData/JobGenie-gqbebpsltouflucbjaeojodxpisv/Logs/Test/Test-JobGenie-2026.12.19_12-44-05--0800.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

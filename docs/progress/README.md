@@ -1,6 +1,6 @@
 # Project progress and development evidence
 
-Updated: 2026-12-13 (America/Los_Angeles).
+Updated: 2026-12-19 (America/Los_Angeles).
 
 [Project progress and Gantt chart](project-progress.xlsx) is the single maintained workbook, with **Progress Gantt** and **Update Log** sheets. This is the original workbook translated and renamed in place, not a second tracker. Task IDs, historical dates, results and source references are retained. The language conversion is recorded separately. The iOS app continues to support Chinese and English.
 
@@ -100,3 +100,7 @@ The JG-024 implementation Vercel check was subsequently observed as **success**.
 ## Small-group test preparation
 
 [JG-037](records/2026-12-13-JG-037.md) adds the short [tester guide](../pilot/user-guide.md), [operator checklist](../pilot/operator-checklist.md), exact-account role verification and private read-only feedback/error review. 24 targeted cases and two isolated browser runs passed. The implementation Vercel check succeeded. The designated existing production owner now has a verified admin role. A read-only review found zero feedback responses and zero unexpired error records; owner-page sign-in and the ordinary-account production pass remain open. Following renewed authorization on December 13, the original workbook includes JG-037 and two appended updates, with 37 tasks and all 181 previously supplied hours preserved. New hours remain blank. Saved-file and formula checks passed. Printable PDFs remain unchanged.
+
+## Application pinning
+
+[JG-038](records/2026-12-19-JG-038.md) adds persisted pin/unpin controls on web and bilingual iOS. Pins lead each status column/native list and preserve creation order within groups. Archive/restore retains the pin. 419 backend tests and 147 native units passed, with four native environment skips. Actual Chrome and two simulator UI cases passed persistence, relaunch, cross-client refresh, failures and ownership. Web and unsigned iPhone Release builds, lint and original workbook checks passed. The workbook now contains 38 milestones; new hours remain blank. Vercel reported a successful deployment of the implementation revision. Signed physical-device/TestFlight acceptance remains separate.

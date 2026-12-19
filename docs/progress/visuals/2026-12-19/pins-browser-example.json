@@ -1,0 +1,11 @@
+{
+  "environment": "isolated local Next.js and MongoDB",
+  "pinRefreshPersistence": true,
+  "unpinRestoresCreatedOrder": true,
+  "archiveRestorePreservesPin": true,
+  "historyUnchanged": true,
+  "foreignUpdateStatus": 404,
+  "invalidBooleanStatus": 400,
+  "failedWritePreservesState": true,
+  "mobileWidth": 390
+}

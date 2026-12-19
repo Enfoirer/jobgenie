@@ -1,0 +1,145 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun [TEMP]/jobgenie-pin-ios/Build/Products/native-1797712935462.xctestrun -destination "platform=iOS Simulator,id=AEC0FF19-7304-413C-94F4-29008615E211" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/PinUITests/testNativePinAndRelaunch" -resultBundlePath [TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-Q2tOYe/pins-native.xcresult
+
+2026-12-19 12:42:16.050 xcodebuild[68492:13685779] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-Q2tOYe/pins-native.xcresult
+
+2026-12-19 12:42:16.054 xcodebuild[68492:13685779] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:42:17.237 xcodebuild[68492:13685779] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:42:18.131 xcodebuild[68492:13685779] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:42:18.438 xcodebuild[68492:13685779] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-19 12:42:29.673802-0800 JobGenieUITests-Runner[68763:13688080] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-19 12:42:32.132.
+Test Suite 'JobGenieUITests.xctest' started at 2026-12-19 12:42:32.133.
+Test Suite 'PinUITests' started at 2026-12-19 12:42:32.133.
+Test Case '-[JobGenieUITests.PinUITests testNativePinAndRelaunch]' started.
+    t =     0.00s Start Test at 2026-12-19 12:42:32.133
+    t =     0.21s Set Up
+    t =     0.21s Open com.enfoirer.jobgenie
+    t =     0.21s     Launch com.enfoirer.jobgenie
+    t =     1.27s         Setting up automation session
+    t =     1.85s         Wait for com.enfoirer.jobgenie to idle
+    t =     3.02s Waiting 5.0s for "login.email" TextField to exist
+    t =     4.09s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     4.09s         Checking existence of `"login.email" TextField`
+    t =     4.18s Tap "login.email" TextField
+    t =     4.18s     Wait for com.enfoirer.jobgenie to idle
+    t =     4.18s     Find the "login.email" TextField
+    t =     4.20s     Check for interrupting elements affecting "login.email" TextField
+    t =     4.22s     Synthesize event
+    t =     4.62s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.04s Type 'ios-acceptance@exa...' into "login.email" TextField
+    t =     5.04s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.04s     Find the "login.email" TextField
+    t =     5.08s     Check for interrupting elements affecting "login.email" TextField
+    t =     5.11s     Synthesize event
+    t =     5.76s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.76s Tap "login.password" SecureTextField
+    t =     5.76s     Wait for com.enfoirer.jobgenie to idle
+    t =     5.76s     Find the "login.password" SecureTextField
+    t =     5.80s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     5.82s     Synthesize event
+    t =     6.11s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.39s Type 'ios-local-test-pas...' into "login.password" SecureTextField
+    t =     6.39s     Wait for com.enfoirer.jobgenie to idle
+    t =     6.39s     Find the "login.password" SecureTextField
+    t =     6.42s     Check for interrupting elements affecting "login.password" SecureTextField
+    t =     6.44s     Synthesize event
+    t =     7.03s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.03s Tap "login.submit" Button
+    t =     7.03s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.03s     Find the "login.submit" Button
+    t =     7.06s     Check for interrupting elements affecting "login.submit" Button
+    t =     7.09s     Synthesize event
+    t =     7.09s         Scroll element to visible
+    t =     7.10s         Find the "login.submit" Button
+    t =     7.13s         Computed hit point {201, 375.83333333333331} after scrolling to visible
+    t =     7.42s     Wait for com.enfoirer.jobgenie to idle
+    t =     7.88s Waiting 20.0s for "jobs.add" Button to exist
+    t =     8.95s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =     8.95s         Checking existence of `"jobs.add" Button`
+    t =     9.03s Find the Button (First Match)
+    t =     9.09s Checking existence of `Button (First Match)`
+    t =     9.15s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =     9.15s     Wait for com.enfoirer.jobgenie to idle
+    t =     9.15s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =     9.17s     Check for interrupting elements affecting "JobGenie" Application
+    t =     9.21s     Synthesize event
+    t =     9.63s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.67s Checking existence of `Button (First Match)`
+    t =    10.73s Find the Button (First Match)
+    t =    10.79s Checking existence of `"job.6b26ec2733fbd343e586f243" Button`
+    t =    10.85s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    10.91s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    10.96s Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.02s Tap "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.02s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.02s     Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.07s     Check for interrupting elements affecting "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.10s     Synthesize event
+    t =    11.40s     Wait for com.enfoirer.jobgenie to idle
+    t =    11.41s Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    11.45s Waiting 15.0s for Button (First Match) to exist
+    t =    12.52s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    12.52s         Checking existence of `Button (First Match)`
+    t =    12.60s Swipe down Target Application 'com.enfoirer.jobgenie'
+    t =    12.60s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.60s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    12.63s     Check for interrupting elements affecting "JobGenie" Application
+    t =    12.66s     Synthesize event
+    t =    13.08s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.15s Swipe down Target Application 'com.enfoirer.jobgenie'
+    t =    14.15s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.15s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    14.19s     Check for interrupting elements affecting "JobGenie" Application
+    t =    14.23s     Synthesize event
+    t =    14.65s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.13s Swipe down Target Application 'com.enfoirer.jobgenie'
+    t =    15.13s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.74s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    15.78s     Check for interrupting elements affecting "JobGenie" Application
+    t =    15.82s     Synthesize event
+    t =    16.24s     Wait for com.enfoirer.jobgenie to idle
+    t =    16.73s Find the Button (First Match)
+    t =    16.79s Find the Target Application 'com.enfoirer.jobgenie'
+    t =    16.90s Added attachment named 'Pinned application English'
+    t =    16.90s Terminate com.enfoirer.jobgenie:68796
+    t =    17.99s Open com.enfoirer.jobgenie
+    t =    18.00s     Launch com.enfoirer.jobgenie
+    t =    18.21s         Setting up automation session
+    t =    18.82s         Wait for com.enfoirer.jobgenie to idle
+    t =    19.97s Checking existence of `Button (First Match)`
+    t =    20.08s Find the Button (First Match)
+    t =    20.14s Checking existence of `"job.6b26ec2733fbd343e586f243" Button`
+    t =    20.19s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    20.25s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    20.30s Waiting 15.0s for "job.pin.6b26ec2733fbd343e586f243" Button to exist
+    t =    21.38s     Checking `Expect predicate `existsNoRetry == 1` for object "job.pin.6b26ec2733fbd343e586f243" Button`
+    t =    21.38s         Checking existence of `"job.pin.6b26ec2733fbd343e586f243" Button`
+    t =    21.44s Checking existence of `Button (First Match)`
+    t =    21.49s Find the Button (First Match)
+    t =    21.55s Checking existence of `"job.6b26ec2733fbd343e586f243" Button`
+    t =    21.60s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    21.66s Find the "job.6b26ec2733fbd343e586f243" Button
+    t =    21.71s Find the "job.pin.6b26ec2733fbd343e586f243" Button
+    t =    21.74s Find the Button (First Match)
+    t =    21.79s Tear Down
+Test Case '-[JobGenieUITests.PinUITests testNativePinAndRelaunch]' passed (22.044 seconds).
+Test Suite 'PinUITests' passed at 2026-12-19 12:42:54.178.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.044 (22.045) seconds
+Test Suite 'JobGenieUITests.xctest' passed at 2026-12-19 12:42:54.178.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.044 (22.045) seconds
+Test Suite 'Selected tests' passed at 2026-12-19 12:42:54.178.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.044 (22.046) seconds
+2026-12-19 12:42:54.507 xcodebuild[68492:13685779] [MT] IDETestOperationsObserverDebug: 37.239 elapsed -- Testing started completed.
+2026-12-19 12:42:54.507 xcodebuild[68492:13685779] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-19 12:42:54.507 xcodebuild[68492:13685779] [MT] IDETestOperationsObserverDebug: 37.239 sec, +37.239 sec -- end
+
+Test session results, code coverage, and logs:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-Q2tOYe/pins-native.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
