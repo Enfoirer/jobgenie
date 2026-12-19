@@ -124,6 +124,12 @@ final class APIClient {
         let response = try await send(id.map { "api/jobs/\($0)" } ?? "api/jobs", method: id == nil ? "POST" : "PATCH", body: data)
         return try decode(JobResponse.self, response).job
     }
+    func setPinned(_ pinned: Bool, jobID: String) async throws -> Job {
+        let data = try await send("api/jobs/\(jobID)", method: "PATCH", body: JSONEncoder().encode(["pinned": pinned]))
+        let job = try decode(JobResponse.self, data).job
+        guard job.id == jobID, job.isPinned == pinned else { throw APIError.invalidResponse }
+        return job
+    }
     func saveHistory(_ draft: HistoryDraft, jobID: String, entryID: String?) async throws -> HistoryMutationResponse {
         guard draft.validationMessage == nil else { throw APIError.invalidInput }
         let path = "api/jobs/\(jobID)/status-history" + (entryID.map { "/\($0)" } ?? "")

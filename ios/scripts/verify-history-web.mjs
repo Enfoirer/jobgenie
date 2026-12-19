@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
-export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks, exports }) {
+export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks, exports, pins }) {
   const profile = await mkdtemp(join(tmpdir(), 'jobgenie-native-web-'));
   let chrome, socket;
   const pending = new Map();
@@ -55,6 +55,21 @@ export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHisto
     await send('Page.navigate', { url: `${base}/login` });
     await wait(`(() => { const f=document.querySelector('form'); return f && Object.keys(f).some(k => k.startsWith('__reactProps') && typeof f[k].onSubmit === 'function'); })()`, 'login hydration');
     await fill('#email', 'ios-acceptance@example.test'); await fill('#password', 'ios-local-test-password'); await click('Sign in');
+    if (pins) {
+      const card = `document.querySelector('[data-rfd-draggable-id="${jobID}"]')`;
+      await wait(`location.pathname === '/dashboard/jobs'`, 'pin credential login completed');
+      try { await wait(`!!${card}?.querySelector('button[aria-pressed="true"]')`, 'native pin visible on web'); }
+      catch (error) {
+        await writeFile(join(work,'web-pin-failure.json'),JSON.stringify(await evaluate(`({path:location.pathname,text:document.body.innerText,card:!!${card}})`),null,2));
+        throw error;
+      }
+      assert.equal(await evaluate(`fetch('/api/jobs/${foreignJobID}',{method:'PATCH',headers:{'Content-Type':'application/json'},body:'{"pinned":true}'}).then(r=>r.status)`),404);
+      await evaluate(`${card}.querySelector('button[aria-pressed]').click()`);
+      await wait(`!!${card}?.querySelector('button[aria-pressed="false"]')`,'web unpin saved');
+      await send('Page.reload');await wait(`!!${card}?.querySelector('button[aria-pressed="false"]')`,'web unpin after reload');
+      await writeFile(join(work,'web-pin-round-trip.png'),Buffer.from((await send('Page.captureScreenshot',{format:'png'})).data,'base64'));
+      console.log('PASS native pin appears on web; web unpin persists; foreign pin request rejected.');return;
+    }
     if (exports) {
       await wait(`location.pathname === '/dashboard/jobs'`,'export credential login completed');
       await send('Page.navigate',{url:`${base}/dashboard/export`});

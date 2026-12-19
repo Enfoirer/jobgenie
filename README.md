@@ -195,3 +195,5 @@ for setup, isolated integration tests, current limits and the remaining roadmap.
 Choose **Follow system**, **简体中文**, or **English** on the sign-in screen or in
 **Account → Preferences → Language**. Language changes apply immediately and
 persist across launches; application data keeps its original text.
+
+Application pinning across web and iOS: [behavior and acceptance](docs/application-pins-acceptance.md).

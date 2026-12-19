@@ -21,7 +21,23 @@ struct Job: Codable, Identifiable, Equatable {
     var status: ApplicationStatus
     var dateApplied: Date
     var archivedAt: Date? = nil
-    enum CodingKeys: String, CodingKey { case id = "_id", company, position, location, notes, jobUrl, status, dateApplied, archivedAt }
+    var pinned: Bool? = nil
+    var createdAt: Date? = nil
+    var isPinned: Bool { pinned == true }
+    enum CodingKeys: String, CodingKey { case id = "_id", company, position, location, notes, jobUrl, status, dateApplied, archivedAt, pinned, createdAt }
+}
+extension Array where Element == Job {
+    var pinnedFirst: [Job] {
+        enumerated().sorted { a, b in
+            if a.element.isPinned != b.element.isPinned { return a.element.isPinned }
+            if a.element.createdAt != nil || b.element.createdAt != nil {
+                let left = a.element.createdAt ?? .distantPast, right = b.element.createdAt ?? .distantPast
+                if left != right { return left > right }
+                return a.element.id > b.element.id
+            }
+            return a.offset < b.offset
+        }.map(\.element)
+    }
 }
 struct JobDraft: Encodable {
     var company = ""

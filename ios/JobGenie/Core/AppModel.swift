@@ -10,6 +10,7 @@ final class AppModel: ObservableObject {
     @Published var authMessage: UserMessage?
     @Published var lastErrorReference: String?
     @Published var jobs: [Job] = []
+    @Published private(set) var pinBusy = false
     @Published private(set) var bulkBusy = false
     @Published var events: [ScheduleEvent] = []
     @Published var mailboxes: [Mailbox] = []
@@ -88,7 +89,7 @@ final class AppModel: ObservableObject {
         do {
             let signedIn = try await api.signIn(email: email, password: password, remember: remember)
             guard current == generation else { return }
-            user = signedIn; lastErrorReference = nil; generation = UUID(); onboarding.reset(); jobsLoaded = false; scheduleLoaded = false; resetResources(); resetReminders()
+            user = signedIn; lastErrorReference = nil; generation = UUID(); pinBusy = false; onboarding.reset(); jobsLoaded = false; scheduleLoaded = false; resetResources(); resetReminders()
         }
         catch { if current == generation { authMessage = message(error) } }
     }
@@ -98,7 +99,7 @@ final class AppModel: ObservableObject {
         onboarding.reset()
         do { try api.clearLocalSession() }
         catch { authMessage = message(error); return }
-        generation = UUID(); resetResources(); resetReminders(); isDemo = true; authMessage = nil
+        generation = UUID(); pinBusy = false; resetResources(); resetReminders(); isDemo = true; authMessage = nil
         user = SessionUser(id: "demo", name: "探索者", email: "demo@example.com")
         jobs = DemoData.jobs; events = DemoData.events; mailboxes = DemoData.mailboxes
         jobsLoaded = true; scheduleLoaded = true
@@ -124,7 +125,7 @@ final class AppModel: ObservableObject {
         resetResources()
         resetReminders()
         do { try await api.signOut(); authMessage = nil } catch { authMessage = message(error) }
-        user = nil; isDemo = false; bulkBusy = false; jobs = []; events = []; mailboxes = []
+        user = nil; isDemo = false; bulkBusy = false; pinBusy = false; jobs = []; events = []; mailboxes = []
         histories = [:]; historyMutations = []; detailRequests = [:]
         pendingMail = []; mailBusy = false; mailNotice = nil; mailRequest = UUID()
         jobsError = nil; scheduleError = nil; mailError = nil
@@ -397,7 +398,7 @@ final class AppModel: ObservableObject {
     func saveHistory(_ draft: HistoryDraft, jobID: String, entryID: String? = nil) async throws {
         guard user != nil else { throw APIError.unauthorized }
         guard draft.validationMessage == nil else { throw APIError.invalidInput }
-        guard !historyMutations.contains(jobID) else { throw APIError.conflict }
+        guard !pinBusy, !historyMutations.contains(jobID) else { throw APIError.conflict }
         let current = generation
         historyMutations.insert(jobID)
         defer { if current == generation { historyMutations.remove(jobID) } }
@@ -427,7 +428,7 @@ final class AppModel: ObservableObject {
     func saveSchedule(_ draft: ScheduleDraft, jobID: String, entryID: String) async throws {
         guard user != nil else { throw APIError.unauthorized }
         guard draft.isValid else { throw APIError.invalidInput }
-        guard !historyMutations.contains(jobID) else { throw APIError.conflict }
+        guard !pinBusy, !historyMutations.contains(jobID) else { throw APIError.conflict }
         let current = generation
         historyMutations.insert(jobID)
         defer { if current == generation { historyMutations.remove(jobID) } }
@@ -457,7 +458,7 @@ final class AppModel: ObservableObject {
     }
     func deleteHistory(jobID: String, entryID: String) async throws {
         guard user != nil else { throw APIError.unauthorized }
-        guard !historyMutations.contains(jobID) else { throw APIError.conflict }
+        guard !pinBusy, !historyMutations.contains(jobID) else { throw APIError.conflict }
         let current = generation
         historyMutations.insert(jobID)
         defer { if current == generation { historyMutations.remove(jobID) } }
@@ -511,14 +512,36 @@ final class AppModel: ObservableObject {
         }
         rebuildDemoReminders()
     }
+    func setPinned(_ pinned: Bool, jobID: String) async throws {
+        guard user != nil else { throw APIError.unauthorized }
+        guard !pinBusy, !bulkBusy, historyMutations.isEmpty else { throw APIError.conflict }
+        let current = generation
+        pinBusy = true
+        defer { if current == generation { pinBusy = false } }
+        do {
+            let job: Job
+            if isDemo {
+                guard var existing = jobs.first(where: { $0.id == jobID }) else { throw APIError.notFound }
+                existing.pinned = pinned; job = existing
+            } else { job = try await api.setPinned(pinned, jobID: jobID) }
+            guard current == generation else { throw CancellationError() }
+            detailRequests[jobID] = nil
+            applyJob(job)
+        } catch {
+            if current == generation && error as? APIError == .unauthorized { await expire() }
+            throw error
+        }
+    }
     func save(_ draft: JobDraft, id: String?) async throws {
+        guard !pinBusy else { throw APIError.conflict }
         let current = generation
         let job: Job
         if isDemo {
             let d = draft.normalized
             let old = jobs.first { $0.id == id }
             job = Job(id: id ?? UUID().uuidString, company: d.company, position: d.position, location: d.location, notes: d.notes, jobUrl: d.jobUrl,
-                      status: old?.status ?? .applied, dateApplied: old?.dateApplied ?? .now, archivedAt: old?.archivedAt)
+                      status: old?.status ?? .applied, dateApplied: old?.dateApplied ?? .now, archivedAt: old?.archivedAt,
+                      pinned: old?.pinned, createdAt: old?.createdAt)
         } else {
             do { job = try await api.save(draft, id: id) }
             catch { if error as? APIError == .unauthorized { await expire() }; throw error }
@@ -539,7 +562,7 @@ final class AppModel: ObservableObject {
     }
     func performBulk(ids: Set<String>, action: String, status: ApplicationStatus? = nil, pending: Bool = false) async throws -> BulkResponse {
         guard user != nil else { throw APIError.unauthorized }
-        guard !bulkBusy, !mailBusy, historyMutations.isEmpty else { throw APIError.conflict }
+        guard !bulkBusy, !mailBusy, !pinBusy, historyMutations.isEmpty else { throw APIError.conflict }
         guard !ids.isEmpty, ids.count <= 50,
               (pending ? ["accept", "ignore"] : ["archive", "restore", "status"]).contains(action),
               action != "status" || status != nil else { throw APIError.invalidInput }

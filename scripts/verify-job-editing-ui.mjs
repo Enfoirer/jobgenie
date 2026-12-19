@@ -32,6 +32,7 @@ import { verifyMonitoring } from './verify-monitoring-ui.mjs';
 import { verifyOnboarding } from './verify-onboarding-ui.mjs';
 import { verifyEmptyStates } from './verify-empty-states-ui.mjs';
 import { verifyGuideReplay } from './verify-guide-replay-ui.mjs';
+import { verifyPins } from './verify-pins-ui.mjs';
 
 const chromePath = process.env.CHROME_BIN || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const freePort = async () => {
@@ -155,7 +156,10 @@ try {
   await wait(`!!${card}`, 'authenticated board');
   console.log('PASS: real credential login and board load.');
 
-  if (process.argv.includes('--deletion-only')) {
+  if (process.argv.includes('--pins-only')) {
+    await verifyPins({user,foreignJob,send,evaluate,wait,base});
+    assert.deepEqual(exceptions,[]);
+  } else if (process.argv.includes('--deletion-only')) {
     await verifyDeletion({user,job,foreignJob,send,evaluate,wait,click,fill,base});
     assert.deepEqual(exceptions,[]);
   } else if (process.argv.includes('--exports-only')) {

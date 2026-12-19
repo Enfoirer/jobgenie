@@ -9,6 +9,7 @@ import StatusChangeModal from '@/components/StatusChangeModal';
 import JobTimeline from '@/components/JobTimeline';
 import EditJobModal from '@/components/EditJobModal';
 import BulkActions from '@/components/BulkActions';
+import { sortApplications } from '@/lib/jobs/ordering';
 
 export default function JobsPage() {
   const [jobsData, setJobsData] = useState({ jobs: [] });
@@ -24,7 +25,9 @@ export default function JobsPage() {
   const [selected, setSelected] = useState([]);
   const [bulkBusy, setBulkBusy] = useState(false);
   const [deleting, setDeleting] = useState(false);
-  const viewJobs = jobsData.jobs.filter((job) => Boolean(job.archivedAt) === archived);
+  const [pinBusy, setPinBusy] = useState(false);
+  const [pinError, setPinError] = useState(null);
+  const viewJobs = sortApplications(jobsData.jobs.filter((job) => Boolean(job.archivedAt) === archived));
   const selectable = viewJobs.filter((job) => !hideRejected || job.status !== 'rejected');
   const toggle = (id) => setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : ids.length < 50 ? [...ids, id] : ids);
 
@@ -43,7 +46,6 @@ export default function JobsPage() {
         }
         
         const data = await response.json();
-        console.log('Received jobs:', data);
         setJobsData(data);
       } catch (error) {
         console.error('Error fetching jobs:', error);
@@ -57,7 +59,7 @@ export default function JobsPage() {
   }, []);
 
   const handleDragEnd = async (result) => {
-    if (bulkBusy || selected.length) return;
+    if (bulkBusy || pinBusy || selected.length) return;
     const { destination, source, draggableId } = result;
 
     // If dropped outside a droppable area
@@ -87,6 +89,20 @@ export default function JobsPage() {
   const handleJobUpdate = (job) => {
     setJobsData((previous) => ({ ...previous, jobs: previous.jobs.map((entry) => entry._id === job._id ? job : entry) }));
     setSelectedJob(job);
+  };
+  const handlePin = async (job) => {
+    if (pinBusy || bulkBusy || deleting) return;
+    setPinBusy(true); setPinError(null);
+    try {
+      const response = await fetch(`/api/jobs/${job._id}`, {
+        method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pinned: job.pinned !== true }),
+      });
+      if (!response.ok) throw new Error('Unable to update pin');
+      const data = await response.json();
+      setJobsData((previous) => ({ ...previous, jobs: previous.jobs.map((entry) => entry._id === job._id ? data.job : entry) }));
+    } catch { setPinError('Unable to update the pin. Please try again.'); }
+    finally { setPinBusy(false); }
   };
 
   if (loading) {
@@ -168,7 +184,8 @@ export default function JobsPage() {
   }
 
   return (
-    <div className="space-y-6" data-feedback-busy={Boolean(selected.length || bulkBusy || deleting)}>
+    <div className="space-y-6" data-feedback-busy={Boolean(selected.length || bulkBusy || deleting || pinBusy)}>
+      {pinError && <p role="alert" className="text-sm text-red-700">{pinError}</p>}
       <div className="border-b border-gray-200 pb-3">
         <div className="flex flex-wrap justify-between items-center gap-3">
           <div>
@@ -212,7 +229,7 @@ export default function JobsPage() {
             setHideRejected(false); setSelected([]);
           }}>{emptyState.action}</button>}
       </section> : <>
-      <BulkActions records={selectable} selected={selected} onSelect={setSelected} busy={bulkBusy} onBusy={setBulkBusy}
+      <BulkActions records={selectable} selected={selected} onSelect={setSelected} busy={bulkBusy || pinBusy} onBusy={setBulkBusy}
         endpoint="/api/jobs/bulk" actions={[
           { value: archived ? 'restore' : 'archive', label: archived ? 'Restore applications' : 'Archive applications' },
           ...Object.keys(COLUMN_NAMES).map((status) => ({ value: status, action: 'status', status, label: `Set status: ${COLUMN_NAMES[status]}`, description: 'A history entry is added only when the status changes.' })),
@@ -254,7 +271,7 @@ export default function JobsPage() {
                     )}
                     
                     {columns[columnId].map((job, index) => (
-                      <Draggable isDragDisabled={bulkBusy || selected.length > 0} key={job._id} draggableId={job._id} index={index}>
+                      <Draggable isDragDisabled={bulkBusy || pinBusy || selected.length > 0} key={job._id} draggableId={job._id} index={index}>
                         {(provided, snapshot) => (
                           <div
                             ref={provided.innerRef}
@@ -275,6 +292,7 @@ export default function JobsPage() {
                             <div className="flex justify-between items-start">
                               <div>
                                 <h3 className="font-medium text-gray-800">{job.company}</h3>
+                                {job.pinned === true && <span className="text-xs font-medium text-blue-700">Pinned</span>}
                                 <p className="text-sm text-gray-600">{job.position}</p>
                                 <p className="text-xs text-gray-500 mt-1">{job.location}</p>
                                 {/^https?:\/\//i.test(job.jobUrl || '') && <a href={job.jobUrl} target="_blank" rel="noopener noreferrer"
@@ -290,9 +308,12 @@ export default function JobsPage() {
                             <div className="mt-3 pt-3 border-t border-gray-100 flex justify-between items-center">
                               <p className="text-xs text-gray-500">Applied: {new Date(job.dateApplied).toLocaleDateString()}</p>
                               <div className="flex flex-wrap justify-end gap-2">
-                                <button disabled={bulkBusy} onClick={(event) => { event.stopPropagation(); setSelectedJob(job); setShowEditModal(true); }}
+                                <button type="button" aria-label={`${job.pinned === true ? 'Unpin' : 'Pin'} ${job.company}`} aria-pressed={job.pinned === true}
+                                  disabled={bulkBusy || deleting || pinBusy} onClick={(event) => { event.stopPropagation(); handlePin(job); }}
+                                  className="min-h-11 px-1 text-xs text-blue-600 hover:text-blue-800">{job.pinned === true ? 'Unpin' : 'Pin'}</button>
+                                <button disabled={bulkBusy || pinBusy} onClick={(event) => { event.stopPropagation(); setSelectedJob(job); setShowEditModal(true); }}
                                   className="text-xs text-blue-600 hover:text-blue-800">Edit Job</button>
-                                <button disabled={bulkBusy}
+                                <button disabled={bulkBusy || pinBusy}
                                   onClick={(e) => {
                                     e.stopPropagation(); // Prevent opening timeline
                                     setSelectedJob(job);
@@ -303,7 +324,7 @@ export default function JobsPage() {
                                 >
                                   Update Status
                                 </button>
-                                <button disabled={bulkBusy}
+                                <button disabled={bulkBusy || pinBusy}
                                   onClick={(e) => {
                                     e.stopPropagation(); // Prevent opening timeline
                                     if (confirm('Are you sure you want to delete this job application?')) {

@@ -91,7 +91,24 @@ def visit(node):
 visit(data)
 with open(sys.argv[2],'wb') as f: plistlib.dump(data,f)
 `, join(products, files[0]), runFile, base]);
-  if (process.argv.includes('--deletion-only')) {
+  if (process.argv.includes('--pins-only')) {
+    await User.updateOne({_id:user._id},{$set:{iosOnboarding:{outcome:'skipped',finishedAt:new Date()},webOnboarding:{outcome:'skipped',finishedAt:new Date()}}});
+    const {job:alpha}=await createJob(user._id,{company:'Pin Alpha',position:'Engineer'});
+    const {job:beta}=await createJob(user._id,{company:'Pin Beta',position:'Designer'});
+    await Job.updateOne({_id:alpha._id},{$set:{createdAt:new Date('2026-01-01')}});
+    await Job.updateOne({_id:beta._id},{$set:{createdAt:new Date('2026-01-02')}});
+    const before=await StatusHistory.find({userId:user._id}).lean();
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/PinUITests/testNativePinAndRelaunch','-resultBundlePath',join(work,'pins-native.xcresult')]);
+    assert.equal((await Job.findById(alpha._id)).pinned,true);
+    await verifyHistoryWeb({base,jobID:String(alpha._id),foreignJobID:String(foreignJob._id),work,pins:true});
+    assert.equal((await Job.findById(alpha._id)).pinned,false);
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/PinUITests/testWebUnpinAndNativeRepin','-resultBundlePath',join(work,'pins-web-to-native.xcresult')]);
+    assert.equal((await Job.findById(alpha._id)).pinned,true);
+    assert.equal((await Job.findById(foreignJob._id)).pinned,false);
+    assert.deepEqual(await StatusHistory.find({userId:user._id}).lean(),before);
+    await writeFile(join(work,'pins-native-example.json'),JSON.stringify({environment:'isolated iPhone simulator, Chrome, NextAuth and MongoDB',nativePinAndRelaunch:true,nativePinVisibleOnWeb:true,webUnpinVisibleOnNative:true,nativeRepin:true,signOutAndRelaunchClearSession:true,foreignRequestStatus:404,historyUnchanged:true},null,2));
+    console.log('PASS native/web pin round trip, native relaunch, history preservation, owner isolation and signed-out relaunch.');
+  } else if (process.argv.includes('--deletion-only')) {
     await Promise.all(accountDataModels.map(model=>model.init()));
     for (const model of accountDataModels) await model.collection.insertOne({userId:user._id,jobId:user._id,accountId:user._id,messageId:'native-cleanup-fixture',kind:'resume',version:1,company:'Native deletion fixture',position:'Engineer',status:'applied',dateApplied:new Date(),createdAt:new Date(),fileData:Buffer.from('synthetic private bytes'),accessToken:'synthetic-token'});
     await FeedbackProfile.collection.insertOne({_id:user._id,campaign:'ios-product-v1',firstSeenAt:new Date(),activeDays:[],invitations:[]});

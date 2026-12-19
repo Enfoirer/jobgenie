@@ -30,7 +30,8 @@ final class ReminderTests: XCTestCase {
         StubProtocol.handler = { _ in (200, ["Content-Type":"application/json"], Self.response()) }
         await m.refreshReminders()
         XCTAssertEqual(m.reminderUnreadCount, 1)
-        XCTAssertEqual(Calendar(identifier: .gregorian).component(.year, from: m.reminderNow), 2030)
+        var utc = Calendar(identifier: .gregorian); utc.timeZone = TimeZone(secondsFromGMT: 0)!
+        XCTAssertEqual(utc.component(.year, from: m.reminderNow), 2030)
         StubProtocol.handler = { _ in (200, ["Content-Type":"application/json"], Self.response().replacing("2030-01-01T00:00:00Z", with: "2030-01-01T00:30:00Z")) }
         await m.refreshReminders()
         XCTAssertTrue(m.visibleReminders.isEmpty)

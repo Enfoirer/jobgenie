@@ -8,11 +8,12 @@ struct ApplicationsView: View {
     @State private var selecting = false
     @State private var selected: Set<String> = []
     @State private var archived = false
+    @State private var pinError: UserMessage?
     private var visibleJobs: [Job] { model.jobs.filter { ($0.archivedAt != nil) == archived } }
     private var filtered: [Job] {
         visibleJobs.filter { job in
             (filter == nil || job.status == filter) && (search.isEmpty || "\(job.company) \(job.position) \(job.location ?? "")".localizedCaseInsensitiveContains(search))
-        }
+        }.pinnedFirst
     }
     var body: some View {
         List {
@@ -43,6 +44,7 @@ struct ApplicationsView: View {
                 Section { BulkControls(selected: $selected, records: filtered.map { ($0.id, "\($0.company) · \($0.position)") }, archived: archived) }
             }
             if let error = model.jobsError { Section { ErrorBanner(message: error) { Task { await model.refreshJobs() } } } }
+            if let pinError { Section { ErrorBanner(message: pinError) { self.pinError = nil } } }
             Section("申请记录 · \(filtered.count)") {
                 if model.jobs.isEmpty && (model.jobsLoading || !model.jobsLoaded) && model.jobsError == nil { ProgressView("正在加载申请…") }
                 else if filtered.isEmpty && model.jobsError == nil {
@@ -76,12 +78,25 @@ struct ApplicationsView: View {
                                 CompanyMark(company: job.company)
                                 VStack(alignment: .leading, spacing: 7) {
                                     Text(job.company).font(.headline)
+                                    if job.isPinned { Label("已置顶", systemImage: "pin.fill").font(.caption).foregroundStyle(Brand.teal) }
                                     Text(job.position).font(.subheadline)
                                     if let location = job.location, !location.isEmpty { Text(location).font(.caption).foregroundStyle(.secondary) }
                                     StatusBadge(status: job.status)
                                 }
                             }.padding(.vertical, 6)
                         }.accessibilityIdentifier("job.\(job.id)").disabled(model.bulkBusy)
+                        Button {
+                            Task {
+                                do { try await model.setPinned(!job.isPinned, jobID: job.id); pinError = nil }
+                                catch is CancellationError { }
+                                catch { pinError = model.message(error) }
+                            }
+                        } label: {
+                            Image(systemName: job.isPinned ? "pin.slash" : "pin")
+                                .frame(minWidth: 44, minHeight: 44)
+                        }.buttonStyle(.borderless).accessibilityLabel(LocalizedStringKey(job.isPinned ? "取消置顶" : "置顶申请"))
+                            .accessibilityIdentifier("job.pin.\(job.id)")
+                            .disabled(model.pinBusy || model.bulkBusy || selecting)
                         }
                     }
                 }
@@ -97,8 +112,8 @@ struct ApplicationsView: View {
         .sheet(isPresented: $creating) { JobEditor(job: nil) }
         .refreshable { await model.refreshJobs() }
         .task { await model.refreshJobs() }
-        .feedbackSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading)
-        .onboardingSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading || !model.jobsLoaded || model.jobsError != nil)
+        .feedbackSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading || model.pinBusy)
+        .onboardingSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading || model.pinBusy || !model.jobsLoaded || model.jobsError != nil)
     }
     private func metric(_ title: LocalizedStringKey, count: Int) -> some View {
         VStack(alignment: .leading, spacing: 4) { Text(count, format: .number).font(.title.bold()).foregroundStyle(Brand.teal); Text(title).font(.caption).foregroundStyle(.secondary) }
@@ -118,7 +133,7 @@ struct JobDetailView: View {
     @State private var error: UserMessage?
     private var job: Job? { model.jobs.first { $0.id == jobID } }
     private var history: [HistoryEntry] { model.histories[jobID] ?? [] }
-    private var mutating: Bool { model.historyMutations.contains(jobID) }
+    private var mutating: Bool { model.historyMutations.contains(jobID) || model.pinBusy }
     var body: some View {
         Group {
             if let job {

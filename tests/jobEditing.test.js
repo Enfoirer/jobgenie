@@ -8,6 +8,35 @@ import StatusHistory from '../lib/models/StatusHistory.js';
 import { createJob, updateJob, getJob, deleteJob, listHistory, addHistory, changeHistory } from '../lib/jobs/jobMutations.js';
 import { applyEventToJob, emailEventKey } from '../lib/pipeline/jobUpdater.js';
 import { createJobRoute, readJobBody } from '../lib/jobs/routeHandler.js';
+import { sortApplications } from '../lib/jobs/ordering.js';
+
+test('pins persist, retry idempotently and leave status/history and unrelated metadata intact', async () => {
+  const job = await makeJob();
+  const before = await fresh(job), count = (await histories(job)).length;
+  for (let i = 0; i < 2; i++) assert.equal((await updateJob(user._id, job._id, { pinned: true })).job.pinned, true);
+  assert.equal((await getJob(user._id, job._id)).pinned, true);
+  await updateJob(user._id, job._id, { notes: 'Edited after pin' });
+  assert.equal((await fresh(job)).pinned, true);
+  assert.equal((await fresh(job)).status, before.status);
+  assert.equal((await fresh(job)).lastStatusEventAt.getTime(), before.lastStatusEventAt.getTime());
+  assert.equal((await histories(job)).length, count);
+  assert.equal((await updateJob(user._id, job._id, { pinned: false })).job.pinned, false);
+});
+test('pin updates reject coercion and cannot mutate another owner or a deleted account', async () => {
+  const job = await makeJob();
+  for (const pinned of ['true', 'false', 1, 0, null, {}, []]) await assert.rejects(updateJob(user._id, job._id, { pinned }), hasStatus(400));
+  await assert.rejects(updateJob(other._id, job._id, { pinned: true }), hasStatus(404));
+  assert.equal((await fresh(job)).pinned, false);
+  await User.deleteOne({ _id: user._id });
+  await assert.rejects(updateJob(user._id, job._id, { pinned: true }), hasStatus(404));
+  assert.equal((await fresh(job)).pinned, false);
+});
+test('pinned ordering handles legacy absent/false fields, stable ties and unpin restoration without mutation', () => {
+  const rows = [{ _id: 'a', createdAt: '2026-10-01' }, { _id: 'b', pinned: false, createdAt: '2026-10-03' }, { _id: 'c', pinned: true, createdAt: '2026-10-02' }, { _id: 'd', pinned: true, createdAt: '2026-10-02' }];
+  assert.deepEqual(sortApplications(rows).map(x => x._id), ['d','c','b','a']);
+  assert.deepEqual(rows.map(x => x._id), ['a','b','c','d']);
+  assert.deepEqual(sortApplications(rows.map(x => ({ ...x, pinned: false }))).map(x => x._id), ['b','d','c','a']);
+});
 
 let replica, user, other;
 const when = (day) => `2026-10-${String(day).padStart(2, '0')}T12:00:00Z`;
