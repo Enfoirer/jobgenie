@@ -1,0 +1,3 @@
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: [TEMP]/jobgenie-tags/tracker/updated.xlsx.inspect.ndjson
+PASS saved workbook reopens: 39 tasks, 181 original hours and new hours blank. Status/date edits recalculate count/bar; test changes discarded.

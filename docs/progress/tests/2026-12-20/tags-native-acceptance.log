@@ -1,0 +1,7 @@
+(node:92044) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[HOME]/Documents/study%20and%20work/find_job/jobgenie/lib/models/UploadedFile.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [HOME]/Documents/study and work/find_job/jobgenie/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS native tags appear on web; actual web tag editing persists Chinese data; foreign owner denied.
+PASS native tag editing/filter/relaunch, web/native round trip, native clear, unchanged pin/history and owner isolation.
+Results: [TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-HFy1pk

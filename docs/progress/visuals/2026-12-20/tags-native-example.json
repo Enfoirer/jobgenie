@@ -1,0 +1,10 @@
+{
+  "environment": "isolated iPhone simulator, Chrome, NextAuth and MongoDB",
+  "nativeEditAndPendingInput": true,
+  "filterAndRelaunch": true,
+  "nativeTagsVisibleOnWeb": true,
+  "webChineseTagVisibleOnNative": true,
+  "nativeClearAndRelaunch": true,
+  "pinAndHistoryPreserved": true,
+  "foreignWriteStatus": 404
+}

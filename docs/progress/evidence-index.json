@@ -4072,6 +4072,380 @@
       "sha256": "e394ad5edd753ba12019604fe70f1b35455fdce857b516b30856a2083a9ef076",
       "redactions": [],
       "association": "Actual local validation of implementation 1e310ae1a4135870de97fd887f9ac080cfd5a74f. Synthetic isolated data; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-backend-targeted.log",
+      "outcome": "passed",
+      "description": "Initial 32-case application mutation and tag policy run.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:06:15.153265+00:00",
+      "originalSha256": "8157bc6381b2af765b4aa893be89543e1d4c163484df5f49b43f2dc0c9bda120",
+      "sha256": "2e102bd39dce4155db367d49b27d51baa99f12886570d0b4d927b538bb3c1a38",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-backend-targeted-final.log",
+      "outcome": "passed",
+      "description": "Final 32-case targeted run including archive/restore tag preservation.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:37.943420+00:00",
+      "originalSha256": "ffae8dd2533c9aba3863c30b3ffdb69f6884568aedaddffb4348e52c50324ded",
+      "sha256": "f7ba772ceabc2764d4593d728f5870ebed0c8a9f289868d722dd0c85840b3d27",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-backend-full.log",
+      "outcome": "passed",
+      "description": "423-case full backend regression run.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:07.963057+00:00",
+      "originalSha256": "e12cef25ffb3343de557bf6bb55cb26084b8f5d20f3f3f3e0e8aeb47117af88d",
+      "sha256": "6452d005238832ebe57251d2fdb4b0536569876038c0e95928c1f3423f5df8fb",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-web-build.log",
+      "outcome": "passed",
+      "description": "Initial successful production web compilation with synthetic local configuration.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:06:27.891429+00:00",
+      "originalSha256": "9c288d4c81597f023fedcf3f9c82d843fed5025fe0c2670c403fb9772bd706fd",
+      "sha256": "9c288d4c81597f023fedcf3f9c82d843fed5025fe0c2670c403fb9772bd706fd",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-web-build-final.log",
+      "outcome": "passed",
+      "description": "Final production web compilation after case-stable filter preservation.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:17.153895+00:00",
+      "originalSha256": "36bf61e17d7a312bb216827cee04a3647d763b5ba8c5c3f5cbda36813f58a27a",
+      "sha256": "36bf61e17d7a312bb216827cee04a3647d763b5ba8c5c3f5cbda36813f58a27a",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-native-units.log",
+      "outcome": "failed",
+      "description": "Initial native compile failed on an implicit catch-error/property name collision.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:06:30.093333+00:00",
+      "originalSha256": "8754563537963ccd9f29e5c44aa23974c9692857d555d893a858a422986d3c1e",
+      "sha256": "1d67b14fe00101cffdd3882e9c11335fa6febd6fb7b1e042ec255d3a0e298156",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-native-units-final.log",
+      "outcome": "passed",
+      "description": "Successful corrected native unit run.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:08:32.538265+00:00",
+      "originalSha256": "8147b74373fb4bfa573cd0ecdf68b4ebb0c33efc3399e4228fd11a7ddfd18ce3",
+      "sha256": "df470fdf18ec5b48a6e6d55f73731a81121f18e980be9907a9e3df9501e48016",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-native-units-verified.log",
+      "outcome": "passed",
+      "description": "Final 156-case native run: 152 passed and four environment skips.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:32.978501+00:00",
+      "originalSha256": "a0780bdbbc4179c21bc4e40f7830bdda73c51c3e5397f3383763210e0a320f51",
+      "sha256": "3bc9128d945665169a8342e440c18c5793d26ae288dfe2c801d11f51728844e1",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-native-release.log",
+      "outcome": "passed",
+      "description": "Unsigned arm64 iPhone Release compilation.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:34.796671+00:00",
+      "originalSha256": "b6db3cf56816a2d346999562aac6b73c7c263eedaaf788bfd0207edfe58e0a81",
+      "sha256": "0290204a0596156f00b141b9a31319ecb4cf0535e2a41b1cb2081efa5e038972",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-browser.log",
+      "outcome": "passed",
+      "description": "Initial real web create/edit/filter/clear acceptance.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:08:06.181446+00:00",
+      "originalSha256": "3f87e3db84ff6c3ee62537a45cce2e9aad834d110c9f265bf9ed0ae0995ce0e8",
+      "sha256": "c5d4922ef2c79951707e06ab3379218293cbefdeca00bd3c57937b81cf13cde6",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-browser-final.log",
+      "outcome": "passed",
+      "description": "Final real browser acceptance, including case-stable choices and mobile layout.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:52.186779+00:00",
+      "originalSha256": "bf8079034b76a3c47fc4d53c45e74a23d4fd821e45236cdc36a189d200bbef5d",
+      "sha256": "973e51d008299a88e7587fea97d1e40404608dbd45563d4876dad47fc9a851e4",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-native-acceptance.log",
+      "outcome": "passed",
+      "description": "Two real-backend native UI cases and actual Chrome round trip on one disposable database.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:11:41.009108+00:00",
+      "originalSha256": "e211b219dd0b14717dd0bc93ffa035a567e9c33bcc941fa3aa0c454bec962a6a",
+      "sha256": "a87b19c5d7f46f2f7ce021fe711cf69b7af2b1eac229f676a23b4edd40d8ca63",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-lint-final.log",
+      "outcome": "passed",
+      "description": "Final scoped JS/JSX lint exited successfully with no output.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:11:20.894189+00:00",
+      "originalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-xcodebuild-1797815393960.log",
+      "outcome": "passed",
+      "description": "Actual build-for-testing or native simulator UI output from successful shared-backend acceptance.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:53.961185+00:00",
+      "originalSha256": "1d106677ac076eadb78dce98e160fca647a9ba21c70aaa764b5a80dd3fb5d521",
+      "sha256": "5ec393fef92e551eb737c3b76c2ec21c150c46f0b0df4654d9924f125790dd08",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-xcodebuild-1797815449069.log",
+      "outcome": "passed",
+      "description": "Actual build-for-testing or native simulator UI output from successful shared-backend acceptance.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:10:49.070864+00:00",
+      "originalSha256": "ced216afff73f1d40b55af2784f161fa34c70652d98438a0fe18e5dcdcc69ff2",
+      "sha256": "04c18203897ca231a6854d25d46fb1ae6ba8213cb7c9ff618241633cad9d85ba",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-xcodebuild-1797815501004.log",
+      "outcome": "passed",
+      "description": "Actual build-for-testing or native simulator UI output from successful shared-backend acceptance.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:11:41.005416+00:00",
+      "originalSha256": "751144b07ba36d193b10928a9916c4dd87ffe661c6b42f903436beb1cee50446",
+      "sha256": "ea83915938c834a7b7dfedca9ed763e8fd78d17a5a4e9fefe2815d630094f2b5",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-tracker-recalculation.log",
+      "outcome": "passed",
+      "description": "Saved workbook reopen and in-memory status/date recalculation; temporary edits discarded.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:12:45.643996+00:00",
+      "originalSha256": "a4fc345198ab8b47b46cc859ca068dd8195a8cedd4fb16b73df762ce8983d58f",
+      "sha256": "192f869afcaee2073a6e77a61376b691c0a13d5fce4173aba2fc9c41faf4a559",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "test_log",
+      "file": "tests/2026-12-20/tags-tracker-preservation.log",
+      "outcome": "passed",
+      "description": "Original values, formulas, styles, links, hours, validation, panes, cached totals and worksheet schema verification.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:13:01.833804+00:00",
+      "originalSha256": "b94c68c6ecdd3e6540e8b8a2ebcc9c49398b568a0241eacc3b2a4858f5225418",
+      "sha256": "b94c68c6ecdd3e6540e8b8a2ebcc9c49398b568a0241eacc3b2a4858f5225418",
+      "redactions": [
+        "Local home/temp paths; credential assignments if present"
+      ],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-20/tags-desktop.png",
+      "outcome": "passed",
+      "description": "Actual desktop web tag display/filter and literal markup, 1440-pixel viewport.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:51.797238+00:00",
+      "originalSha256": "d5451a50b7fb41a603d590d784c8ba46dc7df4899f75a823316c9595d9293397",
+      "sha256": "d5451a50b7fb41a603d590d784c8ba46dc7df4899f75a823316c9595d9293397",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-20/tags-mobile.png",
+      "outcome": "passed",
+      "description": "Actual mobile web tags and filter, 390-pixel viewport.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:51.842855+00:00",
+      "originalSha256": "c21f485065fa11c837d230d015ef5f6985501e96283d589a2a73ea220ab20404",
+      "sha256": "c21f485065fa11c837d230d015ef5f6985501e96283d589a2a73ea220ab20404",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "api_example",
+      "file": "visuals/2026-12-20/tags-browser-example.json",
+      "outcome": "passed",
+      "description": "Actual isolated browser acceptance outcomes.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:09:52.186634+00:00",
+      "originalSha256": "958e5b828e0436e9324ed4d7d5b026b7cee327bf38dcc86ab86fd707b03d6902",
+      "sha256": "958e5b828e0436e9324ed4d7d5b026b7cee327bf38dcc86ab86fd707b03d6902",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "api_example",
+      "file": "visuals/2026-12-20/tags-native-example.json",
+      "outcome": "passed",
+      "description": "Actual native/web synchronization, filter/relaunch, clear and preservation outcomes.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:11:41.008787+00:00",
+      "originalSha256": "4c4e41e43ba06217dbaa051852ac910e5f1f8ce5b5f42f12b138caa30fd55485",
+      "sha256": "4c4e41e43ba06217dbaa051852ac910e5f1f8ce5b5f42f12b138caa30fd55485",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-20/ios-tags-english.png",
+      "outcome": "passed",
+      "description": "Actual English iPhone simulator application detail after native tag editing.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:11:20.803502+00:00",
+      "originalSha256": "ae0809d5ba41ae623499c24ffbebe4e2f3bf4e38bbbeadb88717edcb6ed89c42",
+      "sha256": "ae0809d5ba41ae623499c24ffbebe4e2f3bf4e38bbbeadb88717edcb6ed89c42",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-20/tags-progress.png",
+      "outcome": "passed",
+      "description": "Original workbook task rows with JG-039; Artifact Tool render.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:12:45.752048+00:00",
+      "originalSha256": "ba28d598f824eb3ba38ba338e73ceb2153886034aab152863f381a5bfc24fc21",
+      "sha256": "ba28d598f824eb3ba38ba338e73ceb2153886034aab152863f381a5bfc24fc21",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-20/tags-progress-calendar.png",
+      "outcome": "passed",
+      "description": "Daily Gantt extended through December 20; Artifact Tool render.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:12:45.806856+00:00",
+      "originalSha256": "6fb4dbf218f4545348120215cf4f8794788b7309257abf10dc850f2022de7962",
+      "sha256": "6fb4dbf218f4545348120215cf4f8794788b7309257abf10dc850f2022de7962",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
+    },
+    {
+      "task": "JG-039",
+      "kind": "screenshot",
+      "file": "visuals/2026-12-20/tags-progress-update.png",
+      "outcome": "passed",
+      "description": "Appended original Update Log entry; Artifact Tool render.",
+      "collectedAt": "2026-12-21T01:13:53.635169+00:00",
+      "observedSourceMtime": "2026-12-21T01:12:45.879630+00:00",
+      "originalSha256": "c7411274e3ef0e98dcf363156e6f85b49344ef9ddb41e71ec1670cd15c7381f0",
+      "sha256": "c7411274e3ef0e98dcf363156e6f85b49344ef9ddb41e71ec1670cd15c7381f0",
+      "redactions": [],
+      "association": "Actual local validation of implementation 811fdbc51611b84a84f58d512e2b1d6b40b2ed67. Synthetic isolated accounts and databases; no production user data."
     }
   ],
   "records": [
@@ -5310,6 +5684,58 @@
         }
       ],
       "deploymentObservation": "deployments/2026-12-19-pins-1e310ae.json"
+    },
+    {
+      "id": "JG-039",
+      "title": "Custom application tags across web and iOS",
+      "scope": "Owned tag arrays, normalized editing and exact client filtering, including legacy and pending-input behavior.",
+      "tests": "423 backend tests, 32 targeted mutation cases and 152 native units passed, with four native environment skips. Actual Chrome and two real-backend simulator UI cases passed. Web/unsigned Release builds, lint and original workbook checks passed.",
+      "boundary": "Filter state is local to the current view; other clients require refresh/reopen. Demo tags remain in memory. Signed-device/TestFlight acceptance and platform deployment remain separate.",
+      "commit": "https://github.com/Enfoirer/jobgenie/commit/811fdbc51611b84a84f58d512e2b1d6b40b2ed67",
+      "commitSha": "811fdbc51611b84a84f58d512e2b1d6b40b2ed67",
+      "commitAt": "2026-12-20T17:12:18-08:00",
+      "document": "https://github.com/Enfoirer/jobgenie/blob/811fdbc51611b84a84f58d512e2b1d6b40b2ed67/docs/application-tags-acceptance.md",
+      "sourceDocumentExistsAtCommit": true,
+      "preparedAt": "2026-12-21T01:13:53.635169+00:00",
+      "record": "records/2026-12-20-JG-039.md",
+      "rawLogs": [
+        "tests/2026-12-20/tags-backend-targeted.log",
+        "tests/2026-12-20/tags-backend-targeted-final.log",
+        "tests/2026-12-20/tags-backend-full.log",
+        "tests/2026-12-20/tags-web-build.log",
+        "tests/2026-12-20/tags-web-build-final.log",
+        "tests/2026-12-20/tags-native-units.log",
+        "tests/2026-12-20/tags-native-units-final.log",
+        "tests/2026-12-20/tags-native-units-verified.log",
+        "tests/2026-12-20/tags-native-release.log",
+        "tests/2026-12-20/tags-browser.log",
+        "tests/2026-12-20/tags-browser-final.log",
+        "tests/2026-12-20/tags-native-acceptance.log",
+        "tests/2026-12-20/tags-lint-final.log",
+        "tests/2026-12-20/tags-xcodebuild-1797815393960.log",
+        "tests/2026-12-20/tags-xcodebuild-1797815449069.log",
+        "tests/2026-12-20/tags-xcodebuild-1797815501004.log",
+        "tests/2026-12-20/tags-tracker-recalculation.log",
+        "tests/2026-12-20/tags-tracker-preservation.log"
+      ],
+      "visuals": [
+        "visuals/2026-12-20/tags-desktop.png",
+        "visuals/2026-12-20/tags-mobile.png",
+        "visuals/2026-12-20/tags-browser-example.json",
+        "visuals/2026-12-20/tags-native-example.json",
+        "visuals/2026-12-20/ios-tags-english.png",
+        "visuals/2026-12-20/tags-progress.png",
+        "visuals/2026-12-20/tags-progress-calendar.png",
+        "visuals/2026-12-20/tags-progress-update.png"
+      ],
+      "observedChecks": [
+        {
+          "context": "Vercel",
+          "state": "success",
+          "target_url": "https://vercel.com/xaviers-projects-d5b3f0e3/jobgenie/ELaKGZbPZFgrzEwwq7Gufbvc2S8P"
+        }
+      ],
+      "deploymentObservation": "deployments/2026-12-20-tags-811fdbc.json"
     }
   ],
   "translatedAt": "2026-11-04T15:15:24.093466+00:00",
@@ -5319,5 +5745,5 @@
     "historicalArtifacts": "Original-language test output and historical evidence remain unchanged; English descriptions explain their provenance.",
     "translation": "English records translated on the date in translatedAt. Existing dates, test results, artifact hashes and fixed historical commit links are preserved."
   },
-  "lastUpdatedAt": "2026-12-19T20:46:43.292771+00:00"
+  "lastUpdatedAt": "2026-12-21T01:14:28.436486+00:00"
 }

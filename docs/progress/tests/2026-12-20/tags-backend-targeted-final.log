@@ -1,0 +1,44 @@
+(node:91949) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://[HOME]/Documents/study%20and%20work/find_job/jobgenie/tests/jobEditing.test.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to [HOME]/Documents/study and work/find_job/jobgenie/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ tags normalize whitespace, Unicode and duplicate casing with strict limits (1087.29075ms)
+✔ tag filtering is exact, literal and backward compatible; choices are derived from supplied owned jobs (40.282958ms)
+✔ tag create/edit/clear persist and preserve pin, current state, history and archive membership (80.476584ms)
+✔ invalid and foreign-owner tag writes cannot mutate applications (34.255625ms)
+✔ pins persist, retry idempotently and leave status/history and unrelated metadata intact (61.009875ms)
+✔ pin updates reject coercion and cannot mutate another owner or a deleted account (32.983042ms)
+✔ pinned ordering handles legacy absent/false fields, stable ties and unpin restoration without mutation (18.275833ms)
+✔ creation atomically records an initial history and an optional posting URL (25.029084ms)
+✔ editing all five details persists on a fresh read without changing current state or adding history (40.237042ms)
+✔ invalid details and protected fields cannot change ownership or bypass validation (28.811791ms)
+✔ only the owner can read, edit, delete or add history to an application (31.274875ms)
+✔ history mutations bind both the owner and the exact parent application (54.595208ms)
+✔ updating the current status through job editing records the same status on the timeline (38.798083ms)
+✔ a backdated added status never overrides a newer timeline event (42.118167ms)
+✔ editing the latest history status immediately updates the persisted application (45.119333ms)
+✔ moving the newest history earlier selects the previously second-newest entry (48.524166ms)
+✔ moving an earlier entry to the newest date changes current state (40.471042ms)
+✔ equal history dates have deterministic creation and ID tie breakers (48.534958ms)
+✔ deleting newest, oldest and final history keeps the board consistent (71.346917ms)
+✔ notes-only history edits do not move timestamps or the current-state watermark (32.435583ms)
+✔ email provenance, identity and eligibility cannot be edited by a client (25.071792ms)
+✔ editing/deleting a history-only email cannot promote it or destroy its source evidence (56.829917ms)
+✔ deleting an applied email leaves a tombstone and replay cannot resurrect it (48.991959ms)
+✔ manual history changes establish a watermark that blocks older incoming email (40.003167ms)
+✔ invalid dates, status and IDs return validation errors without partial writes (25.866375ms)
+✔ a newly received email cannot contradict an active future-dated manual history (37.056292ms)
+✔ history schedules normalize to UTC and stay separate from event ordering (32.844583ms)
+✔ failure writing the recomputed job rolls back a history edit and deletion (33.927042ms)
+✔ history write failure rolls back application creation and a status-changing edit (28.25925ms)
+✔ concurrent manual history and email processing preserve the intentional current status (40.770875ms)
+✔ job API adapter enforces authentication before DB access and resolves async route params (40.277416ms)
+✔ job API reports invalid bodies and validation failures as 400 (33.597042ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2945.418375

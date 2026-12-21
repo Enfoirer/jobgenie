@@ -1,0 +1,14 @@
+{
+  "environment": "isolated Chrome, NextAuth and MongoDB",
+  "createWithPendingInput": true,
+  "editRemoveAndClear": true,
+  "literalMarkupAndChinese": true,
+  "tagFilterAndSelectionReset": true,
+  "foreignTagsAbsent": true,
+  "foreignWriteStatus": 404,
+  "invalidWriteStatus": 400,
+  "cancelAndFailurePreserveData": true,
+  "retryAndRefresh": true,
+  "historyUnchanged": true,
+  "mobileWidth": 390
+}

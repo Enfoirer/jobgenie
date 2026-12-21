@@ -1,0 +1,155 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun [TEMP]/jobgenie-tags-ios/Build/Products/native-1797815395797.xctestrun -destination "platform=iOS Simulator,id=AEC0FF19-7304-413C-94F4-29008615E211" -parallel-testing-enabled NO "-only-testing:JobGenieUITests/TagUITests/testWebTagsRefreshAndNativeClear" -resultBundlePath [TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-HFy1pk/tags-web-to-native.xcresult
+
+2026-12-20 17:10:51.964 xcodebuild[92746:15252990] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-HFy1pk/tags-web-to-native.xcresult
+
+2026-12-20 17:10:51.968 xcodebuild[92746:15252990] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-20 17:10:52.719 xcodebuild[92746:15252990] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-20 17:10:55.256 xcodebuild[92746:15252990] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-20 17:10:55.411 xcodebuild[92746:15252990] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-20 17:11:04.744270-0800 JobGenieUITests-Runner[92987:15255262] [Default] Running tests...
+2026-12-20 17:11:04.827772-0800 JobGenieUITests-Runner[92987:15255409] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-20 17:11:04.868338-0800 JobGenieUITests-Runner[92987:15255409] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-20 17:11:07.072.
+Test Suite 'JobGenieUITests.xctest' started at 2026-12-20 17:11:07.072.
+Test Suite 'TagUITests' started at 2026-12-20 17:11:07.072.
+Test Case '-[JobGenieUITests.TagUITests testWebTagsRefreshAndNativeClear]' started.
+    t =     0.00s Start Test at 2026-12-20 17:11:07.073
+    t =     0.10s Set Up
+    t =     0.11s Open com.enfoirer.jobgenie
+    t =     0.11s     Launch com.enfoirer.jobgenie
+    t =     0.95s         Setting up automation session
+    t =     1.60s         Wait for com.enfoirer.jobgenie to idle
+    t =     2.75s Waiting 5.0s for "login.email" TextField to exist
+    t =     3.83s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     3.83s         Checking existence of `"login.email" TextField`
+    t =     3.94s         Capturing element debug description
+    t =     4.81s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     4.81s         Checking existence of `"login.email" TextField`
+    t =     4.85s         Capturing element debug description
+    t =     5.82s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     5.82s         Checking existence of `"login.email" TextField`
+    t =     5.89s         Capturing element debug description
+    t =     6.75s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     6.75s         Checking existence of `"login.email" TextField`
+    t =     6.81s         Capturing element debug description
+    t =     7.76s     Checking `Expect predicate `existsNoRetry == 1` for object "login.email" TextField`
+    t =     7.76s         Checking existence of `"login.email" TextField`
+    t =     7.80s         Capturing element debug description
+    t =     7.80s     Checking existence of `"login.email" TextField`
+    t =     7.84s Collecting debug information to assist test failure triage
+    t =     7.84s     Requesting snapshot of accessibility hierarchy for app with pid 93041
+    t =     7.91s Waiting 20.0s for "jobs.add" Button to exist
+    t =     8.97s     Checking `Expect predicate `existsNoRetry == 1` for object "jobs.add" Button`
+    t =     8.97s         Checking existence of `"jobs.add" Button`
+    t =     9.02s Checking existence of `Button (First Match)`
+    t =     9.07s Find the Button (First Match)
+    t =     9.13s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =     9.13s     Wait for com.enfoirer.jobgenie to idle
+    t =     9.13s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =     9.16s     Check for interrupting elements affecting "JobGenie" Application
+    t =     9.19s     Synthesize event
+    t =     9.72s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.79s Checking existence of `"job.6b287c6390a068480170abb8" Button`
+    t =    10.84s Find the "job.6b287c6390a068480170abb8" Button
+    t =    10.90s Tap "job.6b287c6390a068480170abb8" Button
+    t =    10.90s     Wait for com.enfoirer.jobgenie to idle
+    t =    10.90s     Find the "job.6b287c6390a068480170abb8" Button
+    t =    10.95s     Check for interrupting elements affecting "job.6b287c6390a068480170abb8" Button
+    t =    10.98s     Synthesize event
+    t =    11.27s     Wait for com.enfoirer.jobgenie to idle
+    t =    12.17s Waiting 10.0s for "job.edit" Button to exist
+    t =    13.26s     Checking `Expect predicate `existsNoRetry == 1` for object "job.edit" Button`
+    t =    13.26s         Checking existence of `"job.edit" Button`
+    t =    13.33s Waiting 15.0s for "内推" StaticText to exist
+    t =    14.40s     Checking `Expect predicate `existsNoRetry == 1` for object "内推" StaticText`
+    t =    14.40s         Checking existence of `"内推" StaticText`
+    t =    14.45s Checking existence of `"Remote" StaticText`
+    t =    14.49s Checking existence of `"Priority" StaticText`
+    t =    14.53s Tap "job.edit" Button
+    t =    14.53s     Wait for com.enfoirer.jobgenie to idle
+    t =    14.53s     Find the "job.edit" Button
+    t =    14.58s     Check for interrupting elements affecting "job.edit" Button
+    t =    14.61s     Synthesize event
+    t =    14.91s     Wait for com.enfoirer.jobgenie to idle
+    t =    15.72s Waiting 10.0s for "editor.save" Button to exist
+    t =    16.80s     Checking `Expect predicate `existsNoRetry == 1` for object "editor.save" Button`
+    t =    16.80s         Checking existence of `"editor.save" Button`
+    t =    16.89s Checking existence of `"editor.tagInput" TextField`
+    t =    16.96s Find the "editor.tagInput" TextField
+    t =    17.04s Checking existence of `"editor.removeTag.Remote" Button`
+    t =    17.11s Find the "editor.removeTag.Remote" Button
+    t =    17.19s Tap "editor.removeTag.Remote" Button
+    t =    17.19s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.19s     Find the "editor.removeTag.Remote" Button
+    t =    17.25s     Check for interrupting elements affecting "editor.removeTag.Remote" Button
+    t =    17.31s     Synthesize event
+    t =    17.60s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.60s Checking existence of `"editor.removeTag.内推" Button`
+    t =    17.69s Find the "editor.removeTag.内推" Button
+    t =    17.76s Tap "editor.removeTag.内推" Button
+    t =    17.76s     Wait for com.enfoirer.jobgenie to idle
+    t =    17.76s     Find the "editor.removeTag.内推" Button
+    t =    17.83s     Check for interrupting elements affecting "editor.removeTag.内推" Button
+    t =    17.89s     Synthesize event
+    t =    18.18s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.19s Tap "editor.save" Button
+    t =    18.19s     Wait for com.enfoirer.jobgenie to idle
+    t =    18.20s     Find the "editor.save" Button
+    t =    18.28s     Check for interrupting elements affecting "editor.save" Button
+    t =    18.34s     Synthesize event
+    t =    18.63s     Wait for com.enfoirer.jobgenie to idle
+    t =    19.43s Waiting 15.0s for "editor.save" Button to not exist
+    t =    20.51s     Checking `Expect predicate `existsNoRetry == 0` for object "editor.save" Button`
+    t =    20.51s         Checking existence of `"editor.save" Button`
+    t =    20.55s Waiting 10.0s for "No tags" StaticText to exist
+    t =    21.63s     Checking `Expect predicate `existsNoRetry == 1` for object "No tags" StaticText`
+    t =    21.63s         Checking existence of `"No tags" StaticText`
+    t =    21.70s Terminate com.enfoirer.jobgenie:93041
+    t =    22.79s Open com.enfoirer.jobgenie
+    t =    22.79s     Launch com.enfoirer.jobgenie
+    t =    23.01s         Setting up automation session
+    t =    23.64s         Wait for com.enfoirer.jobgenie to idle
+    t =    24.78s Checking existence of `Button (First Match)`
+    t =    24.90s Find the Button (First Match)
+    t =    24.96s Swipe up Target Application 'com.enfoirer.jobgenie'
+    t =    24.96s     Wait for com.enfoirer.jobgenie to idle
+    t =    24.97s     Find the Target Application 'com.enfoirer.jobgenie'
+    t =    25.00s     Check for interrupting elements affecting "JobGenie" Application
+    t =    25.03s     Synthesize event
+    t =    25.45s     Wait for com.enfoirer.jobgenie to idle
+    t =    26.57s Checking existence of `"job.6b287c6390a068480170abb8" Button`
+    t =    26.65s Find the "job.6b287c6390a068480170abb8" Button
+    t =    26.71s Tap "job.6b287c6390a068480170abb8" Button
+    t =    26.71s     Wait for com.enfoirer.jobgenie to idle
+    t =    26.71s     Find the "job.6b287c6390a068480170abb8" Button
+    t =    26.77s     Check for interrupting elements affecting "job.6b287c6390a068480170abb8" Button
+    t =    26.80s     Synthesize event
+    t =    27.09s     Wait for com.enfoirer.jobgenie to idle
+    t =    27.92s Waiting 10.0s for "job.edit" Button to exist
+    t =    28.98s     Checking `Expect predicate `existsNoRetry == 1` for object "job.edit" Button`
+    t =    28.98s         Checking existence of `"job.edit" Button`
+    t =    29.06s Waiting 15.0s for "No tags" StaticText to exist
+    t =    30.14s     Checking `Expect predicate `existsNoRetry == 1` for object "No tags" StaticText`
+    t =    30.14s         Checking existence of `"No tags" StaticText`
+    t =    30.21s Tear Down
+Test Case '-[JobGenieUITests.TagUITests testWebTagsRefreshAndNativeClear]' passed (30.483 seconds).
+Test Suite 'TagUITests' passed at 2026-12-20 17:11:37.556.
+	 Executed 1 test, with 0 failures (0 unexpected) in 30.483 (30.484) seconds
+Test Suite 'JobGenieUITests.xctest' passed at 2026-12-20 17:11:37.557.
+	 Executed 1 test, with 0 failures (0 unexpected) in 30.483 (30.485) seconds
+Test Suite 'Selected tests' passed at 2026-12-20 17:11:37.558.
+	 Executed 1 test, with 0 failures (0 unexpected) in 30.483 (30.486) seconds
+2026-12-20 17:11:37.871 xcodebuild[92746:15252990] [MT] IDETestOperationsObserverDebug: 45.119 elapsed -- Testing started completed.
+2026-12-20 17:11:37.872 xcodebuild[92746:15252990] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-20 17:11:37.872 xcodebuild[92746:15252990] [MT] IDETestOperationsObserverDebug: 45.119 sec, +45.119 sec -- end
+
+Test session results, code coverage, and logs:
+	[TEMP]/lg/rhqqbjcs5937170mt9c3p2c40000gn/T/jobgenie-ios-acceptance-HFy1pk/tags-web-to-native.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

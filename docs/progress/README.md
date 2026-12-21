@@ -1,6 +1,6 @@
 # Project progress and development evidence
 
-Updated: 2026-12-19 (America/Los_Angeles).
+Updated: 2026-12-20 (America/Los_Angeles).
 
 [Project progress and Gantt chart](project-progress.xlsx) is the single maintained workbook, with **Progress Gantt** and **Update Log** sheets. This is the original workbook translated and renamed in place, not a second tracker. Task IDs, historical dates, results and source references are retained. The language conversion is recorded separately. The iOS app continues to support Chinese and English.
 
@@ -104,3 +104,7 @@ The JG-024 implementation Vercel check was subsequently observed as **success**.
 ## Application pinning
 
 [JG-038](records/2026-12-19-JG-038.md) adds persisted pin/unpin controls on web and bilingual iOS. Pins lead each status column/native list and preserve creation order within groups. Archive/restore retains the pin. 419 backend tests and 147 native units passed, with four native environment skips. Actual Chrome and two simulator UI cases passed persistence, relaunch, cross-client refresh, failures and ownership. Web and unsigned iPhone Release builds, lint and original workbook checks passed. The workbook now contains 38 milestones; new hours remain blank. Vercel reported a successful deployment of the implementation revision. Signed physical-device/TestFlight acceptance remains separate.
+
+## Custom application tags
+
+[JG-039](records/2026-12-20-JG-039.md) adds shared per-application tag editing and exact filtering on web and bilingual iOS. Labels preserve user text, pins, archives and history. 423 backend tests and 152 native units passed, with four environment skips. Actual browser and two simulator UI cases passed create/edit/clear, filtering, pending input, relaunch, cross-client refresh, failures and ownership. Web and unsigned iPhone Release builds, lint and workbook checks passed. The original tracker now has 39 tasks and no inferred new hours. Printable PDFs were unchanged. Vercel reported a successful implementation deployment and an anonymous production application request returned 401. Signed physical-device/TestFlight acceptance remains separate.
