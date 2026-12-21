@@ -120,6 +120,7 @@ final class APIClient {
     }
     func get<T: Decodable>(_ path: String) async throws -> T { try decode(T.self, await send(path)) }
     func save(_ draft: JobDraft, id: String?) async throws -> Job {
+        guard draft.validationMessage == nil else { throw APIError.invalidInput }
         let data = try JSONEncoder().encode(draft.normalized)
         let response = try await send(id.map { "api/jobs/\($0)" } ?? "api/jobs", method: id == nil ? "POST" : "PATCH", body: data)
         return try decode(JobResponse.self, response).job

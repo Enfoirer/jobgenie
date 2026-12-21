@@ -5,10 +5,46 @@ import { MongoMemoryReplSet } from 'mongodb-memory-server';
 import User from '../lib/models/User.js';
 import Job from '../lib/models/Job.js';
 import StatusHistory from '../lib/models/StatusHistory.js';
-import { createJob, updateJob, getJob, deleteJob, listHistory, addHistory, changeHistory } from '../lib/jobs/jobMutations.js';
+import { createJob, updateJob, getJob, deleteJob, listHistory, addHistory, changeHistory, archiveJob } from '../lib/jobs/jobMutations.js';
 import { applyEventToJob, emailEventKey } from '../lib/pipeline/jobUpdater.js';
 import { createJobRoute, readJobBody } from '../lib/jobs/routeHandler.js';
 import { sortApplications } from '../lib/jobs/ordering.js';
+import { normalizeTags, appendTag, applicationTags, matchesTag } from '../lib/jobs/tags.js';
+
+test('tags normalize whitespace, Unicode and duplicate casing with strict limits', () => {
+  assert.deepEqual(normalizeTags([' Referral ', 'referral', '远程', 'Cafe\u0301', 'Café', 'Remote  Work', '👩‍💻']), ['Referral','远程','Café','Remote Work','👩‍💻']);
+  for (const input of [null, {}, 'Remote', [null], [1], [''], ['a\nb'], ['a\u0085b'], ['a'.repeat(31)], Array(11).fill('Remote'), ['😀'.repeat(16)]]) assert.throws(() => normalizeTags(input));
+  assert.equal(normalizeTags(['😀'.repeat(15)])[0].length,30);
+  assert.deepEqual(appendTag(Array.from({length:10},(_,i)=>`Tag${i}`),'tag0'),Array.from({length:10},(_,i)=>`Tag${i}`));
+});
+test('tag filtering is exact, literal and backward compatible; choices are derived from supplied owned jobs', () => {
+  const jobs=[{tags:['Remote','重点','<b>Hi</b>']},{tags:['REMOTE','Remote Work']},{}];
+  assert.equal(applicationTags(jobs).filter(t=>t.toLowerCase()==='remote').length,1);
+  assert.equal(jobs.filter(job=>matchesTag(job,'remote')).length,2);
+  assert.equal(jobs.filter(job=>matchesTag(job,'Rem')).length,0);
+  assert.equal(matchesTag({},''),true);assert.equal(matchesTag({},'Remote'),false);
+  assert.equal(matchesTag(jobs[0],'<b>Hi</b>'),true);
+});
+test('tag create/edit/clear persist and preserve pin, current state, history and archive membership', async () => {
+  const {job}=await createJob(user._id,{company:'Tag Co',position:'Engineer',tags:[' Referral ','REFERRAL','远程'],pinned:true});
+  const before=await fresh(job), count=(await histories(job)).length;
+  assert.deepEqual((await fresh(job)).tags,['Referral','远程']);
+  await updateJob(user._id,job._id,{tags:['Priority']});
+  await updateJob(user._id,job._id,{notes:'Metadata after labels'});
+  const saved=await fresh(job);assert.deepEqual(saved.tags,['Priority']);assert.equal(saved.pinned,true);
+  assert.equal(saved.status,before.status);assert.equal(saved.lastStatusEventAt.getTime(),before.lastStatusEventAt.getTime());
+  assert.equal((await histories(job)).length,count);
+  await archiveJob(user._id,job._id,true);assert.deepEqual((await fresh(job)).tags,['Priority']);
+  await archiveJob(user._id,job._id,false);assert.deepEqual((await fresh(job)).tags,['Priority']);
+  await updateJob(user._id,job._id,{tags:[]});assert.deepEqual((await getJob(user._id,job._id)).tags.toObject(),[]);
+});
+test('invalid and foreign-owner tag writes cannot mutate applications', async () => {
+  const job=await makeJob();
+  await assert.rejects(updateJob(other._id,job._id,{tags:['Private']}),hasStatus(404));
+  await assert.rejects(updateJob(user._id,job._id,{tags:['valid',null]}),hasStatus(400));
+  assert.deepEqual((await fresh(job)).tags,[]);
+  await User.deleteOne({_id:user._id});await assert.rejects(updateJob(user._id,job._id,{tags:['Remote']}),hasStatus(404));
+});
 
 test('pins persist, retry idempotently and leave status/history and unrelated metadata intact', async () => {
   const job = await makeJob();

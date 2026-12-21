@@ -197,3 +197,5 @@ Choose **Follow system**, **简体中文**, or **English** on the sign-in screen
 persist across launches; application data keeps its original text.
 
 Application pinning across web and iOS: [behavior and acceptance](docs/application-pins-acceptance.md).
+
+Custom application tags across web and iOS: [behavior and acceptance](docs/application-tags-acceptance.md).

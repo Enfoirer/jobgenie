@@ -5,11 +5,15 @@ import { useEffect, useState } from 'react';
 import { dayKey } from '@/lib/schedule/events';
 import { useRouter } from 'next/navigation';
 import { APPLICATION_SOURCES, COLUMNS, COLUMN_NAMES } from '@/lib/mockData';
+import TagEditor from '@/components/TagEditor';
+import { appendTag } from '@/lib/jobs/tags';
 
 export default function AddJobPage() {
   const router = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState('');
+  const [tags, setTags] = useState([]);
+  const [tagInput, setTagInput] = useState('');
   const [formData, setFormData] = useState({
     company: '',
     position: '',
@@ -36,7 +40,6 @@ export default function AddJobPage() {
     setError('');
 
     try {
-      console.log('Submitting job application:', formData);
       
       // Submit to API
       const response = await fetch('/api/jobs', {
@@ -44,7 +47,7 @@ export default function AddJobPage() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ ...formData, dateApplied: new Date(`${formData.dateApplied}T00:00:00`).toISOString() }),
+        body: JSON.stringify({ ...formData, tags: appendTag(tags, tagInput), dateApplied: new Date(`${formData.dateApplied}T00:00:00`).toISOString() }),
       });
       
       console.log('Response status:', response.status);
@@ -93,6 +96,7 @@ export default function AddJobPage() {
       )}
 
       <form onSubmit={handleSubmit} className="mt-6 space-y-6">
+        <TagEditor tags={tags} onChange={setTags} input={tagInput} onInput={setTagInput} disabled={isSubmitting} />
         <label className="block text-sm font-medium text-gray-700">Job URL (optional)
           <input type="url" name="jobUrl" value={formData.jobUrl} onChange={handleChange} maxLength={2048}
             placeholder="https://example.com/jobs/123" className="mt-1 block w-full rounded-md border-gray-300" />

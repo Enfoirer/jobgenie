@@ -4,6 +4,7 @@ struct ApplicationsView: View {
     @EnvironmentObject private var model: AppModel
     @State private var search = ""
     @State private var filter: ApplicationStatus?
+    @State private var tagFilter: String?
     @State private var creating = false
     @State private var selecting = false
     @State private var selected: Set<String> = []
@@ -12,7 +13,7 @@ struct ApplicationsView: View {
     private var visibleJobs: [Job] { model.jobs.filter { ($0.archivedAt != nil) == archived } }
     private var filtered: [Job] {
         visibleJobs.filter { job in
-            (filter == nil || job.status == filter) && (search.isEmpty || "\(job.company) \(job.position) \(job.location ?? "")".localizedCaseInsensitiveContains(search))
+            (filter == nil || job.status == filter) && ApplicationTags.matches(job, selected: tagFilter) && (search.isEmpty || "\(job.company) \(job.position) \(job.location ?? "")".localizedCaseInsensitiveContains(search))
         }.pinnedFirst
     }
     var body: some View {
@@ -39,6 +40,10 @@ struct ApplicationsView: View {
                     Text("全部状态").tag(ApplicationStatus?.none)
                     ForEach(ApplicationStatus.allCases) { status in Text(LocalizedStringKey(status.title)).tag(Optional(status)) }
                 }.accessibilityIdentifier("jobs.filter").disabled(model.bulkBusy)
+                Picker("标签", selection: $tagFilter) {
+                    Text("全部标签").tag(String?.none)
+                    ForEach(ApplicationTags.choices(model.jobs, keeping: tagFilter), id: \.self) { tag in Text(verbatim: tag).tag(Optional(tag)) }
+                }.accessibilityIdentifier("jobs.tagFilter").disabled(model.bulkBusy)
             }
             if selecting {
                 Section { BulkControls(selected: $selected, records: filtered.map { ($0.id, "\($0.company) · \($0.position)") }, archived: archived) }
@@ -56,11 +61,11 @@ struct ApplicationsView: View {
                         } actions: {
                             Button { creating = true } label: { Text("创建第一份申请").frame(minHeight: 44) }.buttonStyle(.borderedProminent).accessibilityIdentifier("jobs.empty.create")
                         }
-                    } else if !search.isEmpty || filter != nil {
+                    } else if !search.isEmpty || filter != nil || tagFilter != nil {
                         ContentUnavailableView {
                             Label("没有匹配的申请", systemImage: "magnifyingglass")
                         } description: { Text("调整搜索或状态筛选以查看已有申请。") } actions: {
-                            Button { search = ""; filter = nil; selected = [] } label: { Text("清除筛选条件").frame(minHeight: 44) }.accessibilityIdentifier("jobs.empty.clearFilters")
+                            Button { search = ""; filter = nil; tagFilter = nil; selected = [] } label: { Text("清除筛选条件").frame(minHeight: 44) }.accessibilityIdentifier("jobs.empty.clearFilters")
                         }
                     } else {
                         ContentUnavailableView {
@@ -79,6 +84,7 @@ struct ApplicationsView: View {
                                 VStack(alignment: .leading, spacing: 7) {
                                     Text(job.company).font(.headline)
                                     if job.isPinned { Label("已置顶", systemImage: "pin.fill").font(.caption).foregroundStyle(Brand.teal) }
+                                    if !job.labels.isEmpty { Text(verbatim: job.labels.joined(separator: ", ")).font(.caption).foregroundStyle(Brand.teal).fixedSize(horizontal: false, vertical: true) }
                                     Text(job.position).font(.subheadline)
                                     if let location = job.location, !location.isEmpty { Text(location).font(.caption).foregroundStyle(.secondary) }
                                     StatusBadge(status: job.status)
@@ -107,13 +113,15 @@ struct ApplicationsView: View {
         .toolbar { Button { creating = true } label: { Image(systemName: "plus") }.accessibilityLabel("添加申请").accessibilityIdentifier("jobs.add").disabled(model.bulkBusy) }
         .onChange(of: archived) { _, _ in selected = []; model.feedback.interacted() }
         .onChange(of: filter) { _, _ in selected = []; model.feedback.interacted() }
+        .onChange(of: tagFilter) { _, _ in selected = []; model.feedback.interacted() }
+        .onChange(of: model.user?.id) { _, _ in tagFilter = nil; selected = [] }
         .onChange(of: search) { _, _ in selected = []; model.feedback.interacted() }
         .onChange(of: selecting) { _, value in if !value { selected = [] } }
         .sheet(isPresented: $creating) { JobEditor(job: nil) }
         .refreshable { await model.refreshJobs() }
         .task { await model.refreshJobs() }
-        .feedbackSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading || model.pinBusy)
-        .onboardingSurface(blocked: creating || selecting || !search.isEmpty || model.jobsLoading || model.pinBusy || !model.jobsLoaded || model.jobsError != nil)
+        .feedbackSurface(blocked: creating || selecting || !search.isEmpty || tagFilter != nil || model.jobsLoading || model.pinBusy)
+        .onboardingSurface(blocked: creating || selecting || !search.isEmpty || tagFilter != nil || model.jobsLoading || model.pinBusy || !model.jobsLoaded || model.jobsError != nil)
     }
     private func metric(_ title: LocalizedStringKey, count: Int) -> some View {
         VStack(alignment: .leading, spacing: 4) { Text(count, format: .number).font(.title.bold()).foregroundStyle(Brand.teal); Text(title).font(.caption).foregroundStyle(.secondary) }
@@ -145,6 +153,10 @@ struct JobDetailView: View {
                         if let location = job.location, !location.isEmpty { Label(location, systemImage: "mappin.and.ellipse") }
                         LabeledContent("申请日期") { Text(job.dateApplied, format: .dateTime.year().month(.abbreviated).day()).accessibilityIdentifier("job.appliedDate") }
                         if let raw = job.jobUrl, let url = JobDraft.safeURL(raw) { Link(destination: url) { Label("查看岗位链接", systemImage: "arrow.up.right.square") } }
+                    }
+                    Section("标签") {
+                        if job.labels.isEmpty { Text("暂无标签").foregroundStyle(.secondary) }
+                        ForEach(job.labels, id: \.self) { tag in Text(verbatim: tag) }
                     }
                     Section { NavigationLink { FollowUpTasksView(jobID: jobID) } label: { Label("跟进任务", systemImage: "checklist") }.accessibilityIdentifier("job.tasks") }
                     Section { NavigationLink { JobDocumentsView(jobID: jobID) } label: { Label("申请材料与版本", systemImage: "doc.on.doc") }.accessibilityIdentifier("job.documents") }
@@ -236,6 +248,7 @@ struct JobEditor: View {
     private var onSaved: (() -> Void)? = nil
     private var fromShare = false
     @State private var draft: JobDraft
+    @State private var tagInput = ""
     @State private var saving = false
     @State private var error: UserMessage?
     init(job: Job?) { self.job = job; _draft = State(initialValue: JobDraft(job: job)) }
@@ -258,6 +271,9 @@ struct JobEditor: View {
                     TextField("岗位链接 · https://", text: $draft.jobUrl).accessibilityIdentifier("editor.url").keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
                     TextField("备注", text: $draft.notes, axis: .vertical).lineLimit(4...10).accessibilityIdentifier("editor.notes")
                 }
+                Section("标签") {
+                    ApplicationTagEditor(tags: $draft.tags, input: $tagInput)
+                }
                 if let error { Section { ErrorBanner(message: error) } }
                 Section { Text(LocalizedStringKey(job == nil ? "新申请的初始状态为“已申请”。" : "此处编辑申请信息；状态沿用已有时间线。")) .font(.footnote).foregroundStyle(.secondary) }
             }.disabled(saving)
@@ -269,6 +285,8 @@ struct JobEditor: View {
         }
     }
     private func save() async {
+        do { draft.tags = try ApplicationTags.appending(tagInput, to: draft.tags); tagInput = "" }
+        catch { self.error = .text(ApplicationTags.limitMessage); return }
         if let message = draft.validationMessage { error = .text(message); return }
         saving = true; error = nil
         defer { saving = false }
@@ -278,5 +296,32 @@ struct JobEditor: View {
             guard generation == model.sessionGeneration else { return }
             onSaved?(); dismiss()
         } catch { self.error = model.message(error) }
+    }
+}
+
+private struct ApplicationTagEditor: View {
+    @Binding var tags: [String]
+    @Binding var input: String
+    @State private var error = false
+    var body: some View {
+        HStack {
+            TextField("新标签", text: $input).accessibilityIdentifier("editor.tagInput")
+                .textInputAutocapitalization(.never).autocorrectionDisabled().submitLabel(.done).onSubmit(add)
+            Button("添加标签", action: add).accessibilityIdentifier("editor.addTag").buttonStyle(.borderless)
+        }
+        Text("最多 10 个标签，每个不超过 30 个字符。").font(.footnote).foregroundStyle(.secondary)
+        ForEach(tags, id: \.self) { tag in
+            HStack {
+                Text(verbatim: tag)
+                Spacer()
+                Button { tags.removeAll { $0 == tag } } label: { Image(systemName: "xmark.circle").frame(minWidth: 44, minHeight: 44) }
+                    .buttonStyle(.borderless).accessibilityLabel(Text("删除标签 \(tag)")).accessibilityIdentifier("editor.removeTag.\(tag)")
+            }
+        }
+        if error { Text(LocalizedStringKey(ApplicationTags.limitMessage)).foregroundStyle(.red) }
+    }
+    private func add() {
+        do { tags = try ApplicationTags.appending(input, to: tags); input = ""; error = false }
+        catch { self.error = true }
     }
 }

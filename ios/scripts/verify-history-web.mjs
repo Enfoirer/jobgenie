@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 
-export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks, exports, pins }) {
+export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHistoryID, work, reminder, resources, onboarding, tasks, exports, pins, tags }) {
   const profile = await mkdtemp(join(tmpdir(), 'jobgenie-native-web-'));
   let chrome, socket;
   const pending = new Map();
@@ -55,6 +55,22 @@ export async function verifyHistoryWeb({ base, jobID, foreignJobID, foreignHisto
     await send('Page.navigate', { url: `${base}/login` });
     await wait(`(() => { const f=document.querySelector('form'); return f && Object.keys(f).some(k => k.startsWith('__reactProps') && typeof f[k].onSubmit === 'function'); })()`, 'login hydration');
     await fill('#email', 'ios-acceptance@example.test'); await fill('#password', 'ios-local-test-password'); await click('Sign in');
+    if (tags) {
+      const card=`document.querySelector('[data-rfd-draggable-id="${jobID}"]')`;
+      await wait(`!!${card}?.querySelector('[aria-label="Tags"]')`,'native tags visible on web');
+      assert.deepEqual(await evaluate(`fetch('/api/jobs/${jobID}').then(r=>r.json()).then(d=>d.job.tags)`),['Remote','Priority']);
+      await evaluate(`[...${card}.querySelectorAll('button')].find(b=>b.textContent==='Edit Job').click()`);
+      await wait(`!!document.querySelector('#application-tag-input')`,'web tag editor');
+      await evaluate(`document.querySelector('button[aria-label="Remove tag Priority"]').click()`);
+      await fill('#application-tag-input','内推');await click('Save Changes');
+      await wait(`!document.querySelector('#application-tag-input')`,'web tag update saved');
+      await send('Page.reload');await wait(`!!${card}?.querySelector('[aria-label="Tags"]')`,'web tag refresh');
+      assert.deepEqual(await evaluate(`fetch('/api/jobs/${jobID}').then(r=>r.json()).then(d=>d.job.tags)`),['Remote','内推']);
+      assert.equal(await evaluate(`fetch('/api/jobs/${foreignJobID}',{method:'PATCH',headers:{'Content-Type':'application/json'},body:'{"tags":["Forged"]}'}).then(r=>r.status)`),404);
+      await evaluate(`${card}.scrollIntoView({block:'center'})`);
+      await writeFile(join(work,'web-tags-round-trip.png'),Buffer.from((await send('Page.captureScreenshot',{format:'png'})).data,'base64'));
+      console.log('PASS native tags appear on web; actual web tag editing persists Chinese data; foreign owner denied.');return;
+    }
     if (pins) {
       const card = `document.querySelector('[data-rfd-draggable-id="${jobID}"]')`;
       await wait(`location.pathname === '/dashboard/jobs'`, 'pin credential login completed');

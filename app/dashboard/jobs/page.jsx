@@ -10,6 +10,7 @@ import JobTimeline from '@/components/JobTimeline';
 import EditJobModal from '@/components/EditJobModal';
 import BulkActions from '@/components/BulkActions';
 import { sortApplications } from '@/lib/jobs/ordering';
+import { applicationTags, matchesTag, tagKey } from '@/lib/jobs/tags';
 
 export default function JobsPage() {
   const [jobsData, setJobsData] = useState({ jobs: [] });
@@ -27,8 +28,15 @@ export default function JobsPage() {
   const [deleting, setDeleting] = useState(false);
   const [pinBusy, setPinBusy] = useState(false);
   const [pinError, setPinError] = useState(null);
+  const [tagFilter, setTagFilter] = useState('');
   const viewJobs = sortApplications(jobsData.jobs.filter((job) => Boolean(job.archivedAt) === archived));
-  const selectable = viewJobs.filter((job) => !hideRejected || job.status !== 'rejected');
+  const filteredJobs = viewJobs.filter((job) => matchesTag(job, tagFilter));
+  const tagOptions = applicationTags(jobsData.jobs);
+  if (tagFilter) {
+    const index = tagOptions.findIndex((tag) => tagKey(tag) === tagKey(tagFilter));
+    if (index < 0) tagOptions.push(tagFilter); else tagOptions[index] = tagFilter;
+  }
+  const selectable = filteredJobs.filter((job) => !hideRejected || job.status !== 'rejected');
   const toggle = (id) => setSelected((ids) => ids.includes(id) ? ids.filter((value) => value !== id) : ids.length < 50 ? [...ids, id] : ids);
 
 
@@ -139,10 +147,10 @@ export default function JobsPage() {
 
   // Group jobs by status
   const columns = {
-    [COLUMNS.APPLIED]: viewJobs.filter(job => job.status === COLUMNS.APPLIED),
-    [COLUMNS.INTERVIEWING]: viewJobs.filter(job => job.status === COLUMNS.INTERVIEWING),
-    [COLUMNS.OFFER]: viewJobs.filter(job => job.status === COLUMNS.OFFER),
-    [COLUMNS.REJECTED]: viewJobs.filter(job => job.status === COLUMNS.REJECTED),
+    [COLUMNS.APPLIED]: filteredJobs.filter(job => job.status === COLUMNS.APPLIED),
+    [COLUMNS.INTERVIEWING]: filteredJobs.filter(job => job.status === COLUMNS.INTERVIEWING),
+    [COLUMNS.OFFER]: filteredJobs.filter(job => job.status === COLUMNS.OFFER),
+    [COLUMNS.REJECTED]: filteredJobs.filter(job => job.status === COLUMNS.REJECTED),
   };
 
   // Filter out rejected column if hideRejected is true
@@ -153,8 +161,8 @@ export default function JobsPage() {
   // Count total applications
   const totalApplications = viewJobs.length;
   const visibleApplications = hideRejected 
-    ? viewJobs.filter(job => job.status !== COLUMNS.REJECTED).length
-    : totalApplications;
+    ? filteredJobs.filter(job => job.status !== COLUMNS.REJECTED).length
+    : filteredJobs.length;
 
   let emptyState;
   if (jobsData.jobs.length === 0) {
@@ -163,6 +171,8 @@ export default function JobsPage() {
       description: 'Add the company and role you applied for. You can then track progress, save interview times and link the documents you used.',
       action: 'Create your first application',
     };
+  } else if (tagFilter) {
+    emptyState = { title: 'No applications match this filter', description: 'Clear the tag filter or show rejected applications to see more results.', action: 'Clear filters' };
   } else if (viewJobs.length > 0) {
     emptyState = {
       title: 'No applications match this filter',
@@ -209,12 +219,20 @@ export default function JobsPage() {
         <div className="mt-2">
           <span className="text-sm text-gray-500">
             Showing {visibleApplications} of {totalApplications} applications
-            {hideRejected && totalApplications !== visibleApplications && 
+            {hideRejected && !tagFilter && totalApplications !== visibleApplications &&
               ` (${totalApplications - visibleApplications} rejected hidden)`
             }
           </span>
         </div>
       </div>
+      {jobsData.jobs.length > 0 && <div className="flex flex-wrap items-center gap-3">
+        <label className="flex min-w-0 max-w-full flex-wrap items-center gap-2 text-sm text-gray-700">Filter by tag
+          <select aria-label="Filter by tag" value={tagFilter} disabled={bulkBusy} className="ml-2 max-w-full rounded border-gray-300" onChange={(event) => { setTagFilter(event.target.value); setSelected([]); }}>
+            <option value="">All tags</option>{tagOptions.map((tag) => <option key={tagKey(tag)} value={tag}>{tag}</option>)}
+          </select>
+        </label>
+        {tagFilter && <button type="button" disabled={bulkBusy} onClick={() => { setTagFilter(''); setSelected([]); }} className="min-h-11 text-sm text-blue-700">Clear tag filter</button>}
+      </div>}
       
       {jobsData.jobs.length > 0 && <div className="flex flex-wrap items-center gap-3">
         <label><input type="checkbox" checked={archived} disabled={bulkBusy} onChange={(event) => { setArchived(event.target.checked); setSelected([]); }} /> Show archived applications</label>
@@ -225,8 +243,8 @@ export default function JobsPage() {
         <p className="mt-3 max-w-xl text-sm leading-relaxed text-gray-600">{emptyState.description}</p>
         {jobsData.jobs.length === 0 ? <Link href="/dashboard/add" className="mt-6 inline-flex min-h-11 items-center rounded bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700">{emptyState.action}</Link>
           : <button type="button" className="mt-6 min-h-11 rounded border px-4 py-2 text-sm font-medium text-blue-700 hover:bg-blue-50" onClick={() => {
-            if (viewJobs.length === 0) setArchived(!archived);
-            setHideRejected(false); setSelected([]);
+            if (viewJobs.length === 0 && !tagFilter) setArchived(!archived);
+            setHideRejected(false); setTagFilter(''); setSelected([]);
           }}>{emptyState.action}</button>}
       </section> : <>
       <BulkActions records={selectable} selected={selected} onSelect={setSelected} busy={bulkBusy || pinBusy} onBusy={setBulkBusy}
@@ -290,9 +308,10 @@ export default function JobsPage() {
                               <input aria-label={`Select ${job.company}`} type="checkbox" checked={selected.includes(job._id)} disabled={bulkBusy || (!selected.includes(job._id) && selected.length >= 50)} onChange={() => toggle(job._id)} /> Select
                             </label>
                             <div className="flex justify-between items-start">
-                              <div>
+                              <div className="min-w-0 flex-1">
                                 <h3 className="font-medium text-gray-800">{job.company}</h3>
                                 {job.pinned === true && <span className="text-xs font-medium text-blue-700">Pinned</span>}
+                                {!!job.tags?.length && <div aria-label="Tags" className="mt-2 flex flex-wrap gap-1">{job.tags.map((tag) => <span key={tag} className="max-w-full break-words rounded bg-blue-50 px-2 py-1 text-xs text-blue-800">{tag}</span>)}</div>}
                                 <p className="text-sm text-gray-600">{job.position}</p>
                                 <p className="text-xs text-gray-500 mt-1">{job.location}</p>
                                 {/^https?:\/\//i.test(job.jobUrl || '') && <a href={job.jobUrl} target="_blank" rel="noopener noreferrer"

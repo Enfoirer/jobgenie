@@ -23,8 +23,10 @@ struct Job: Codable, Identifiable, Equatable {
     var archivedAt: Date? = nil
     var pinned: Bool? = nil
     var createdAt: Date? = nil
+    var tags: [String]? = nil
+    var labels: [String] { tags ?? [] }
     var isPinned: Bool { pinned == true }
-    enum CodingKeys: String, CodingKey { case id = "_id", company, position, location, notes, jobUrl, status, dateApplied, archivedAt, pinned, createdAt }
+    enum CodingKeys: String, CodingKey { case id = "_id", company, position, location, notes, jobUrl, status, dateApplied, archivedAt, pinned, createdAt, tags }
 }
 extension Array where Element == Job {
     var pinnedFirst: [Job] {
@@ -45,8 +47,9 @@ struct JobDraft: Encodable {
     var location = ""
     var notes = ""
     var jobUrl = ""
+    var tags: [String] = []
     init(job: Job? = nil) {
-        if let job { company = job.company; position = job.position; location = job.location ?? ""; notes = job.notes ?? ""; jobUrl = job.jobUrl ?? "" }
+        if let job { company = job.company; position = job.position; location = job.location ?? ""; notes = job.notes ?? ""; jobUrl = job.jobUrl ?? ""; tags = job.labels }
     }
     var normalized: Self {
         var copy = self
@@ -55,10 +58,12 @@ struct JobDraft: Encodable {
         copy.location = location.trimmingCharacters(in: .whitespacesAndNewlines)
         copy.notes = notes.trimmingCharacters(in: .whitespacesAndNewlines)
         copy.jobUrl = jobUrl.trimmingCharacters(in: .whitespacesAndNewlines)
+        copy.tags = (try? ApplicationTags.normalize(tags)) ?? tags
         return copy
     }
     var validationMessage: String? {
         let d = normalized
+        if (try? ApplicationTags.normalize(tags)) == nil { return ApplicationTags.limitMessage }
         if d.company.isEmpty || d.position.isEmpty { return "请填写公司和职位。" }
         if d.company.count > 200 || d.position.count > 200 || d.location.count > 200 { return "公司、职位和地点不能超过 200 个字符。" }
         if d.notes.count > 10000 { return "备注不能超过 10,000 个字符。" }

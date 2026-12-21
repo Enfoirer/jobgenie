@@ -54,8 +54,8 @@ final class CoreTests: XCTestCase {
         XCTAssertNotNil(draft.validationMessage)
         draft.jobUrl = "https://example.com/jobs"
         XCTAssertNil(draft.validationMessage)
-        let object = try JSONSerialization.jsonObject(with: JSONEncoder().encode(draft.normalized)) as! [String: String]
-        XCTAssertEqual(object["company"], "Acme")
+        let object = try JSONSerialization.jsonObject(with: JSONEncoder().encode(draft.normalized)) as! [String: Any]
+        XCTAssertEqual(object["company"] as? String, "Acme")
         XCTAssertNil(object["status"]); XCTAssertNil(object["userId"])
     }
     func testFormEscapesPasswordsAndUnicode() {

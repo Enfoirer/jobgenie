@@ -91,7 +91,21 @@ def visit(node):
 visit(data)
 with open(sys.argv[2],'wb') as f: plistlib.dump(data,f)
 `, join(products, files[0]), runFile, base]);
-  if (process.argv.includes('--pins-only')) {
+  if (process.argv.includes('--tags-only')) {
+    await User.updateOne({_id:user._id},{$set:{iosOnboarding:{outcome:'skipped',finishedAt:new Date()},webOnboarding:{outcome:'skipped',finishedAt:new Date()}}});
+    const {job:tagged}=await createJob(user._id,{company:'Tagged Application',position:'Engineer',tags:['Referral'],pinned:true});
+    await createJob(user._id,{company:'Untagged Application',position:'Designer'});
+    const before=await StatusHistory.find({userId:user._id}).lean();
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/TagUITests/testNativeTagsEditFilterAndRelaunch','-resultBundlePath',join(work,'tags-native.xcresult')]);
+    assert.deepEqual((await Job.findById(tagged._id)).tags.toObject(),['Remote','Priority']);
+    await verifyHistoryWeb({base,jobID:String(tagged._id),foreignJobID:String(foreignJob._id),work,tags:true});
+    await run('xcodebuild',['test-without-building','-xctestrun',runFile,'-destination',`platform=iOS Simulator,id=${device}`,'-parallel-testing-enabled','NO','-only-testing:JobGenieUITests/TagUITests/testWebTagsRefreshAndNativeClear','-resultBundlePath',join(work,'tags-web-to-native.xcresult')]);
+    const result=await Job.findById(tagged._id);assert.deepEqual(result.tags.toObject(),[]);assert.equal(result.pinned,true);
+    assert.deepEqual(await StatusHistory.find({userId:user._id}).lean(),before);
+    assert.deepEqual((await Job.findById(foreignJob._id)).tags.toObject(),[]);
+    await writeFile(join(work,'tags-native-example.json'),JSON.stringify({environment:'isolated iPhone simulator, Chrome, NextAuth and MongoDB',nativeEditAndPendingInput:true,filterAndRelaunch:true,nativeTagsVisibleOnWeb:true,webChineseTagVisibleOnNative:true,nativeClearAndRelaunch:true,pinAndHistoryPreserved:true,foreignWriteStatus:404},null,2));
+    console.log('PASS native tag editing/filter/relaunch, web/native round trip, native clear, unchanged pin/history and owner isolation.');
+  } else if (process.argv.includes('--pins-only')) {
     await User.updateOne({_id:user._id},{$set:{iosOnboarding:{outcome:'skipped',finishedAt:new Date()},webOnboarding:{outcome:'skipped',finishedAt:new Date()}}});
     const {job:alpha}=await createJob(user._id,{company:'Pin Alpha',position:'Engineer'});
     const {job:beta}=await createJob(user._id,{company:'Pin Beta',position:'Designer'});

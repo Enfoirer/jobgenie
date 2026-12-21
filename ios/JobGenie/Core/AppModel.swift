@@ -534,6 +534,7 @@ final class AppModel: ObservableObject {
     }
     func save(_ draft: JobDraft, id: String?) async throws {
         guard !pinBusy else { throw APIError.conflict }
+        guard draft.validationMessage == nil else { throw APIError.invalidInput }
         let current = generation
         let job: Job
         if isDemo {
@@ -541,7 +542,7 @@ final class AppModel: ObservableObject {
             let old = jobs.first { $0.id == id }
             job = Job(id: id ?? UUID().uuidString, company: d.company, position: d.position, location: d.location, notes: d.notes, jobUrl: d.jobUrl,
                       status: old?.status ?? .applied, dateApplied: old?.dateApplied ?? .now, archivedAt: old?.archivedAt,
-                      pinned: old?.pinned, createdAt: old?.createdAt)
+                      pinned: old?.pinned, createdAt: old?.createdAt, tags: d.tags)
         } else {
             do { job = try await api.save(draft, id: id) }
             catch { if error as? APIError == .unauthorized { await expire() }; throw error }
